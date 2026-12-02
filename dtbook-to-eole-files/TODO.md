@@ -43,3 +43,13 @@ The script additionally produces, in the output folder:
   (its dc:identifier-named result subfolder is relocated to "${output-name}_daisy202")
 
 See plan.md section 7 for the implementation notes.
+
+## Update (implemented): BRF (ASCII braille) exports of the PEF files
+
+Each produced PEF is also converted into two BRF files (braille patterns replaced by ASCII braille
+characters, one line per PEF row, one form feed per PEF page), in the output folder:
+- "${output-name}_NUM_INT_US.brf" and "${output-name}_NUM_INT_FR.brf" from "${output-name}_NUM_INT.pef"
+- "${output-name}_NUM_ABR_US.brf" and "${output-name}_NUM_ABR_FR.brf" from "${output-name}_NUM_ABR.pef"
+
+The `_US` files use the US ASCII braille code (UTF-8/ASCII encoded), the `_FR` files the FR ASCII
+braille code (windows-1252 encoded). See plan.md section 9 for the implementation notes.

@@ -1,0 +1,1899 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE dtbook PUBLIC '-//NISO//DTD dtbook 2005-3//EN' 'http://www.daisy.org/z3986/2005/dtbook-2005-3.dtd' [] >
+<dtbook xmlns="http://www.daisy.org/z3986/2005/dtbook/" version="2005-3" xml:lang="fr-FR">
+	<head>
+		<meta name="dtb:uid" content="3689402708780266596"/>
+		<meta name="dc:Identifier" content="urn:uuid:3689402708780266596"/>
+		<meta name="dtb:generator" content="DAISY Pipeline - Word to DTBook 1.1.4-SNAPSHOT"/>
+		<meta name="dc:Title" content="Louis Braille, mai-juin 2026"/>
+		<meta name="dc:Creator" content="Collectif sous la direction de Françoise Magna (directrice de publication) et Pascale Isel (superviseure)."/>
+		<meta name="dc:Date" content="2026-11-27"/>
+		<meta name="dc:Description" content="Édité depuis 1929, le Louis Braille rend compte des actions menées par l’association Valentin Haüy. La revue s’intéresse à la situation sociale, professionnelle et l’autonomie des aveugles et malvoyants en France, en Europe et dans le monde. Elle annonce également les nouveaux articles en vente au Service du matériel spécialisé. Par ailleurs, elle présente les nouveaux livres audios et en braille disponibles à la médiathèque Valentin Haüy."/>
+		<meta name="dc:Source" content="urn:isbn:2650—4545"/>
+		<meta name="dc:Language" content="fr-FR"/>
+		<meta name="dc:Language" content="pt-BR"/>
+		<meta name="dc:Rights" content="Cette adaptation est réalisée et diffusée par l’Association Valentin Haüy dans le cadre de l’exception au droit d’auteur en faveur des personnes en situation de handicap prévue aux articles L. 122-5, L. 122-5-1 et L. 122-5-2 et R. 122-13 à 22 du code de la propriété intellectuelle. Cette adaptation ne peut être utilisée que par la personne qui l’a empruntée et ne doit en aucune manière être transmise à un tiers de quelque façon que ce soit. Ce livre vous est lu par les voix d’Acapela Group."/>
+		<meta name="schema:accessibilityFeature" content="structuralNavigation"/>
+		<meta name="schema:accessibilityFeature" content="displayTransformability"/>
+		<meta name="schema:accessibilityFeature" content="readingOrder"/>
+		<meta name="schema:accessibilityFeature" content="unlocked"/>
+		<meta name="schema:accessMode" content="textual"/>
+		<meta name="schema:accessModeSufficient" content="textual"/>
+		<meta name="schema:accessibilityHazard" content="none"/>
+	</head>
+	<book showin="blp">
+		<frontmatter><doctitle id="doctitle"><pagenum id="pagenum_1">1</pagenum><sent id="id_1">Louis Braille, mai-juin 2026</sent></doctitle><docauthor><sent id="id_2">Collectif sous la direction de Françoise Magna (directrice de publication) et Pascale Isel (superviseure).</sent></docauthor><level1 id="mentions_avh"><p id="mentions_legales"><sent id="legals_avh_1">Cette adaptation est réalisée et diffusée par l’Association Valentin Haüy dans le cadre de l’exception au droit d’auteur en faveur des personnes en situation de handicap prévue aux articles L. 122-5, L. 122-5-1 et L. 122-5-2 et R. 122-13 à 22 du code de la propriété intellectuelle.</sent><sent id="legals_avh_2">Cette adaptation ne peut être utilisée que par la personne qui l’a empruntée et ne doit en aucune manière être transmise à un tiers de quelque façon que ce soit.</sent></p><p id="mentions_audio"><sent id="legals_audio_1">Ce livre vous est lu par les voix d’Acapela Group.</sent></p></level1>
+			
+			
+		</frontmatter>
+		<bodymatter id="bodymatter_0001">
+			<level1>
+				<p><sent id="id_3">Le Louis Braille</sent></p>
+				<p><sent id="id_4">Mai-juin 2026</sent></p>
+				<p><sent id="id_5">N° C384 - 144<sup>ème</sup> année</sent>
+				</p>
+				<p><sent id="id_6">Revue éditée par l'association Valentin Haüy</sent></p>
+				<p><sent id="id_7">5 rue Duroc, 75343 Paris Cedex 07</sent></p>
+				<p><sent id="id_8">Tél.: 01 87 67 97 41</sent></p>
+				<p><sent id="id_9">Internet: <a external="true" href="file:///D:/LOUIS%20BRAILLE%20SEPTEMBRE-OCTOBRE/ENVOI%20MAIL/www.avh.asso.fr">www.avh.asso.fr</a></sent>
+				</p>
+				<p><sent id="id_10">Courriel: <a external="true" href="file:///D:/LOUIS%20BRAILLE%20SEPTEMBRE-OCTOBRE/ENVOI%20MAIL/abonnements@avh.asso.fr">abonnements@avh.asso.fr</a></sent>
+				</p>
+				<p>
+					<sent id="id_11">CCP:</sent>
+					<sent id="id_12">Paris 283 14 G</sent>
+				</p>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_2">2</pagenum><sent id="id_13">Tarifs annuels:</sent></h1>
+				<p><sent id="id_14">Abonnement simple: 42 €</sent></p>
+				<p><sent id="id_15">Abonnement simple + calendrier: 45 €</sent></p>
+				<p><sent id="id_16">Abonnement couplé « papier-numérique » ou « papier-CD » + calendrier: 66 €</sent></p>
+				<p><pagenum id="pagenum_3">3</pagenum><sent id="id_17">Supports disponibles: braille abrégé, braille intégral, CD audio DAISY, courriel, gros caractères</sent></p>
+				<p>
+					<sent id="id_18">Directrice de la Publication:</sent>
+					<sent id="id_19">Françoise MAGNA,</sent>
+				</p>
+				<p><sent id="id_20">Membre du conseil d’Administration</sent></p>
+				<p>
+					<sent id="id_21">Superviseure de la publication:</sent>
+					<sent id="id_22">Pascale Isel</sent>
+				</p>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_4">4</pagenum><sent id="id_23">Pour contacter la rédaction</sent></h1>
+				<p><sent id="id_24">Par courrier:</sent></p>
+				<p><sent id="id_25">Association Valentin Haüy</sent></p>
+				<p><sent id="id_26">Service Abonnements, Le Louis Braille</sent></p>
+				<p><sent id="id_27">5 rue Duroc, 75343 Paris Cedex 07</sent></p>
+				<p><sent id="id_28">Par Email: <a external="true" href="file:///D:/LOUIS%20BRAILLE%20SEPTEMBRE-OCTOBRE/ENVOI%20MAIL/lelouisbraille@avh.asso.fr">lelouisbraille@avh.asso.fr</a></sent>
+				</p>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_5">5</pagenum><sent id="id_29">Éditorial</sent></h1>
+				<p><sent id="id_30">Chères lectrices, chers lecteurs du Louis Braille,</sent></p>
+				<p>
+					<sent id="id_31">Les élections municipales étant passées, il est temps d’indiquer aux élus, anciens ou nouveaux, où trouver diverses informations en lien avec l’accessibilité.</sent>
+					<sent id="id_32">N’hésitez pas à diffuser largement ce texte auprès de vos élus.</sent>
+				</p>
+				<p>
+					<sent id="id_33">Comme chaque année, c’est la période de la déclaration des revenus.</sent>
+					<sent id="id_34">Mais cette année comporte une nouveauté qui vous est signalée dans un article à lire attentivement car vous êtes, peut-être, concerné(e).</sent>
+				</p>
+				<p>
+					<sent id="id_35">Vous apprendrez qu’un homme aveugle a reçu un prix Nobel de physique en 1912 grâce à une invention qui fut bien utile aux navigateurs…</sent>
+					<sent id="id_36">et que, cette année, un jeune tunisien déficient visuel a été sacré champion du monde de calcul mental à Taïwan.</sent>
+				</p>
+				<p><pagenum id="pagenum_6">6</pagenum><sent id="id_37">Le concours annuel du « poinçon magique » organisé par l’AVH a inspiré nos amis belges à l’occasion de la Foire du livre à Bruxelles.</sent></p>
+				<p><sent id="id_38">Comme dans les numéros précédents, vous pourrez lire des articles sur la vie de l’AVH, et, en particulier, sur le centre Odette Witkowska qui fête ses dix ans, et sur ses bénévoles avec le témoignage de l’une d’entre eux.</sent></p>
+				<p><sent id="id_39">De même, ce numéro vous donne des idées de sorties culturelles, des informations pratiques, médicales et en lien avec l’accessibilité.</sent></p>
+				<p><sent id="id_40">Avec toute mon amitié,</sent></p>
+				<p><sent id="id_41">Françoise Magna</sent></p>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_7">7</pagenum><sent id="id_42">Vie de l’AVH</sent></h1>
+				<level2>
+					<h2><pagenum id="pagenum_8">8</pagenum><sent id="id_43">Le 17 mars, journée internationale du travail social</sent></h2>
+					<p><sent id="id_44">À l’occasion de la Journée internationale du travail social, l’association Valentin Haüy met en lumière le rôle essentiel de son service social.</sent></p>
+					<p><sent id="id_45">À travers le témoignage de Pauline Lafaurie, Conseillère en économie sociale et familiale et responsable du service social découvrez comment cet accompagnement permet aux personnes aveugles et malvoyantes de mieux comprendre leurs droits.</sent></p>
+					<level3>
+						<h3><pagenum id="pagenum_9">9</pagenum><sent id="id_46">Un accompagnement humain au cœur des parcours de vie</sent></h3>
+						<p>
+							<sent id="id_47">Le service social de l’association Valentin Haüy joue un rôle clé dans l’accompagnement des personnes aveugles ou malvoyantes.</sent>
+							<sent id="id_48">Bien plus qu’un simple appui administratif, il offre un espace d’écoute, de compréhension et de construction.</sent>
+						</p>
+						<p><sent id="id_49">Comme l’explique Pauline Lafaurie, Conseillère en économie sociale et familiale et responsable du service social, cet accompagnement permet aux bénéficiaires de mettre des mots sur leur handicap, de mieux connaître leurs droits et de réaliser les démarches nécessaires pour y accéder.</sent></p>
+						<p><sent id="id_50">L’objectif est de permettre à chacun de construire un projet de vie adapté, autonome et digne, dans un contexte où les démarches administratives peuvent rapidement devenir un obstacle.</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_10">10</pagenum><sent id="id_51">Des besoins croissants et des réalités marquantes</sent></h3>
+						<p><sent id="id_52">Chaque année, le service social et juridique de l’Association accompagne des centaines de personnes, en apportant écoute, conseils et expertise selon les besoins de chacun.</sent></p>
+						<p><sent id="id_53">En 2024, plus de 230 bénéficiaires ont été accompagnés, près de 600 personnes ont été soutenues.</sent></p>
+						<p><sent id="id_54">Ces chiffres traduisent l’ampleur des besoins, mais aussi l’importance d’un accompagnement personnalisé et durable.</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_11">11</pagenum>
+							<sent id="id_55">Le numérique: un progrès…</sent>
+							<sent id="id_56">mais encore des obstacles</sent>
+						</h3>
+						<p>
+							<sent id="id_57">Aujourd’hui, le numérique occupe une place centrale dans les démarches administratives.</sent>
+							<sent id="id_58">Pourtant, il reste une source importante d’inégalités.</sent>
+						</p>
+						<p><sent id="id_59">Selon l’Étude Homère (2023):</sent></p>
+						<list start="1" type="ol">
+							<li><p><sent id="id_60">-65% des personnes aveugles ou malvoyantes utilisent Internet quotidiennement</sent></p>
+							</li>
+							<li><p><pagenum id="pagenum_12">12</pagenum><sent id="id_61">-Mais seulement 10% peuvent réaliser leurs démarches administratives en ligne de façon autonome,</sent></p>
+							</li>
+							<li><p><sent id="id_62">-60% préfèrent un contact humain pour effectuer leurs démarches.</sent></p>
+							</li>
+						</list>
+						<p><sent id="id_63">Ces données mettent en évidence une réalité forte: malgré les avancées technologiques, l’accompagnement humain reste indispensable.</sent></p>
+						<p><sent id="id_64">L’étude révèle également que:</sent></p>
+						<list start="4" type="ol">
+							<li><p><sent id="id_65">-Près de 60% des personnes déficientes visuelles ont plus de 60 ans,</sent></p>
+							</li>
+							<li><p><sent id="id_66">-Près de 50% des plus de 60 ans n’ont reçu aucune prise en charge.</sent></p>
+							</li>
+						</list>
+						<p>
+							<sent id="id_67">Le handicap visuel est un handicap durable et évolutif, qui nécessite un suivi dans le temps.</sent>
+							<sent id="id_68">Pourtant, de nombreuses personnes restent encore sans accompagnement adapté.</sent>
+						</p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_13">13</pagenum><sent id="id_69">La complexité administrative, un frein aux droits</sent></h3>
+						<p><sent id="id_70">Au-delà du handicap visuel, la complexité des démarches administratives constitue un obstacle majeur pour de nombreux usagers.</sent></p>
+						<p><sent id="id_71">D’après l’Enquête du Défenseur des droits (2025):</sent></p>
+						<list start="6" type="ol">
+							<li><p><sent id="id_72">-23% des personnes déclarent avoir déjà renoncé à un droit au cours des cinq dernières années,</sent></p>
+							</li>
+							<li><p><sent id="id_73">-Moins d’une personne sur deux parvient à effectuer ses démarches administratives en ligne seule.</sent></p>
+							</li>
+						</list>
+						<p><sent id="id_74">On peut aisément imaginer que ces difficultés sont encore plus marquées pour les personnes aveugles ou malvoyantes.</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_14">14</pagenum><sent id="id_75">Donner accès aux droits, un enjeu fondamental</sent></h3>
+						<p>
+							<sent id="id_76">Face à ces constats, le rôle du service social est plus que jamais essentiel.</sent>
+							<sent id="id_77">Il permet de:</sent>
+						</p>
+						<list start="8" type="ol">
+							<li><p><sent id="id_78">-Faciliter l’accès aux droits,</sent></p>
+							</li>
+							<li><p><sent id="id_79">-Lutter contre le non-recours,</sent></p>
+							</li>
+							<li><p><sent id="id_80">-Rompre l’isolement,</sent></p>
+							</li>
+							<li><p><pagenum id="pagenum_15">15</pagenum><sent id="id_81">-Accompagner dans la durée.</sent></p>
+							</li>
+						</list>
+						<p><sent id="id_82">Cet engagement quotidien contribue à renforcer l’autonomie des personnes et à garantir une meilleure inclusion dans la société.</sent></p>
+						<p>
+							<sent id="id_83">NDLR:</sent>
+							<sent id="id_84">L’accompagnement des travailleurs sociaux ne se limite pas à Paris, plusieurs des antennes de l’association proposent des services de consultations juridiques, d’écrivains publics…</sent>
+							<sent id="id_85">Rapprochez-vous de votre comité local et n’hésitez pas à demander de l’aide pour vos démarches, à vous renseigner sur vos droits.</sent>
+							<sent id="id_86">Il n’est pas acceptable que tant de personnes y renoncent, faute d’information ou face à des situations compliquées ou des démarches difficilement accessibles.</sent>
+							<sent id="id_87">Se faire aider n’est ni une honte, ni un signe de faiblesse ou d’infériorité et accéder à ses droits est un droit qu’il faut défendre...</sent>
+						</p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_16">16</pagenum><sent id="id_88">Le témoignage de Pauline Lafaurie</sent></h3>
+						<p><sent id="id_89">Pour mieux comprendre les réalités du terrain et l’impact concret de cet accompagnement, nous vous invitons à découvrir le témoignage de Pauline.</sent></p>
+						<p><sent id="id_90">Sur la chaîne YouTube de l’AVH, la série «nos voix, nos vies, nos histoires» regroupe plusieurs témoignages, dont celui de Pauline Lafaurie, responsable du service social.</sent></p>
+						<p><sent id="id_91">Vous pouvez y accéder directement à l’adresse:</sent></p>
+						<p><a external="true" href="https://www.youtube.com/watch?v=U2zO8KNVOXY"><sent id="id_92">https://www.youtube.com/watch?v=U2zO8KNVOXY</sent></a>
+						</p>
+					</level3>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_17">17</pagenum><sent id="id_93">Quel parcours se cache derrière une bénévole engagée?</sent></h2>
+					<p>
+						<sent id="id_94">NDLR: c’est avec plaisir que nous partageons cette actualité publiée sur notre site; c’est l’occasion pour nous d’en apprendre un peu plus sur Laurence, qui nous a accompagnés pendant six ans en dirigeant notre revue et qui continue de nous lire.</sent>
+						<sent id="id_95">Bravo Laurence pour ce parcours riche, un exemple à suivre pour les plus jeunes!</sent>
+					</p>
+					<p><sent id="id_96">Dans le cadre de notre campagne autour de la Journée internationale des droits des femmes, l’association Valentin Haüy met à l’honneur le parcours inspirant de Laurence de Roquefeuil.</sent></p>
+					<p>
+						<sent id="id_97">Laurence a 73 ans, elle est grand-mère, bénévole depuis 2018 et administratrice depuis 2019 au sein de l’association.</sent>
+						<sent id="id_98">Avant cela, elle était statisticienne à la Caisse nationale d’assurance maladie, après un parcours universitaire remarquable: baccalauréat à 18 ans, maîtrise de sciences économiques, diplôme d'études approfondies (DEA) d’économétrie, puis entrée à l’École nationale de la statistique et de l'analyse de l'information (ENSAI).</sent>
+					</p>
+					<p><sent id="id_99">Aveugle, Laurence a toujours voulu prouver qu’avec un handicap visuel, on peut travailler, réussir et trouver sa place.</sent></p>
+					<p><sent id="id_100">Elle raconte notamment comment un chef de service, d’abord réservé est devenu l’un de ses plus grands soutiens.</sent></p>
+					<p><pagenum id="pagenum_18">18</pagenum><sent id="id_101">Marquée par l’exemple de sa mère, l’une des premières femmes psychiatres à exercer en France après-guerre, Laurence a grandi avec la conviction que le travail et l’engagement sont essentiels pour gagner sa place et faire avancer les droits des femmes.</sent></p>
+					<p><sent id="id_102">Profondément attachée à ces valeurs, elle affirme:</sent></p>
+					<p><sent id="id_103">« J’ai toujours voulu travailler et montrer qu’avec un handicap visuel, on peut se débrouiller et réussir. »</sent></p>
+					<p><sent id="id_104">NDLR: vous pouvez consulter le témoignage complet sur la chaîne Youtube de l’AVH à l’adresse suivante:</sent></p>
+					<p><a external="true" href="https://www.youtube.com/watch?v=ZHyoEXcYwl8"><sent id="id_105">https://www.youtube.com/watch?v=ZHyoEXcYwl8</sent></a>
+					</p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_19">19</pagenum><sent id="id_106">Rendez-vous aux jardins 2026: découvrir au-delà du regard</sent></h2>
+					<p><sent id="id_107">Les 5, 6 et 7 juin 2026, les Rendez-vous aux jardins inviteront le public à découvrir le patrimoine paysager principalement sur le territoire français et tout le territoire européen.</sent></p>
+					<p><sent id="id_108">Cette nouvelle édition, placée sous le thème « les 5 sens au jardin: la vue », prend une résonance toute particulière pour l’association Valentin Haüy.</sent></p>
+					<p><sent id="id_109">À l’occasion des Rendez-vous aux jardins, l’AVH s’associe au ministère de la Culture et au Comité des Parcs et Jardins de France sur le thème de cette édition: la vue.</sent></p>
+					<level3>
+						<h3><pagenum id="pagenum_20">20</pagenum><sent id="id_110">Le jardin, un univers pleinement sensoriel</sent></h3>
+						<p>
+							<sent id="id_111">En France, près de 2 millions de personnes vivent avec un handicap visuel.</sent>
+							<sent id="id_112">Pour elles, comme pour chacun d’entre nous, le jardin est une possibilité d’évasion et de découvertes.</sent>
+							<sent id="id_113">Comme le rappelle Sylvain Nivard, président de l’AVH, lui-même aveugle et grand amateur de jardins:</sent>
+						</p>
+						<p><sent id="id_114">« Le jardin, par essence, se prête à une approche élargie de la perception, qui ne se limite pas au seul regard mais est au contraire multisensorielle. »</sent></p>
+						<p>
+							<sent id="id_115">Lieu de contemplation, c'est aussi un espace de rencontres: avec les propriétaires, les visiteurs, les jardiniers, les botanistes, les paysagistes.</sent>
+							<sent id="id_116">Il devient un terrain d’échanges, de transmission et de partage.</sent>
+						</p>
+						<p><sent id="id_117">Au sein de l’AVH, le jardin est également un formidable levier d’insertion professionnelle et d’autonomie.</sent></p>
+						<list start="12" type="ol">
+							<li><p><sent id="id_118">-À Chilly-Mazarin (Essonne), notre Institut médico-professionnel forme des jeunes déficients visuels à l’horticulture et à l’entretien des espaces verts,</sent></p>
+							</li>
+							<li><p><sent id="id_119">-À Escolore (Puy-de-Dôme), notre ÉSAT (Établissements et Services d'Aide par le Travail) accompagne des adultes en situation de handicap visuel avec troubles associés dans leur projet professionnel: travail au jardin, conditionnement et vente de fruits et légumes.</sent></p>
+							</li>
+						</list>
+						<p><sent id="id_120">Travailler la terre, cultiver, récolter: autant d’activités qui développent compétences, confiance et indépendance.</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_21">21</pagenum><sent id="id_121">En amont des Rendez-Vous aux Jardins le ministère de la Culture a organisé une journée d’étude</sent></h3>
+						<p><pagenum id="pagenum_22">22</pagenum><sent id="id_122">Le 9 février 2026, nous avons été conviés par le ministère de la Culture à participer à une journée d’étude consacrée au thème «Les 5 sens au jardin: la vue».</sent></p>
+						<p><sent id="id_123">Catherine Gobet-Lalanne, déléguée du Président au mécénat, accompagnée de Denise Rovis du comité de Versailles, y sont intervenues pour mettre en lumière:</sent></p>
+						<list start="14" type="ol">
+							<li><p><sent id="id_124">-Les bienfaits du jardin pour les personnes aveugles ou malvoyantes,</sent></p>
+							</li>
+							<li><p><sent id="id_125">-L’importance de penser l’accessibilité dès la conception des parcours,</sent></p>
+							</li>
+							<li><p><sent id="id_126">-La richesse culturelle que représente l’ouverture à tous les publics.</sent></p>
+							</li>
+						</list>
+						<p><sent id="id_127">Nous remercions le ministère de la Culture pour son accueil en particulier Marie-Hélène Bénetière pour l’organisation de cette journée et Christine de Rouville pour son engagement.</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_23">23</pagenum><sent id="id_128">Une invitation à découvrir autrement</sent></h3>
+						<p>
+							<sent id="id_129">Originaire du Cher, département où la culture du jardin occupe une place essentielle, notre président Sylvain Nivard, nourrit un attachement profond à ces lieux de nature et de poésie:</sent>
+							<sent id="id_130">«Je forme le vœu que les Rendez-vous aux Jardins 2026 soient, pour chacun, une invitation à découvrir le jardin autrement — par la vue, mais aussi par tous les autres sens.»</sent>
+						</p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_24">24</pagenum><sent id="id_131">Une participation des jardins européens</sent></h3>
+						<p>
+							<sent id="id_132">C’est en 2018, à l’occasion de l’Année européenne du patrimoine culturel, que les Rendez-vous aux jardins ont acquis une dimension européenne.</sent>
+							<sent id="id_133">En 2025, plus de 650 jardins, dans 23 autres pays européens, ont ainsi ouvert leurs portes aux mêmes dates et avec un visuel et un thème identiques à celui de la France.</sent>
+							<sent id="id_134">Parmi les pays engagés depuis plusieurs années: l’Allemagne, l'Andorre, la Belgique, la Croatie, l’Espagne, l’Italie, la Lituanie, le Luxembourg, Monaco, le Portugal, la République tchèque, la Roumanie, la Slovaquie, la Slovénie, la Suisse.</sent>
+							<sent id="id_135">À noter, l’ouverture de jardins en Autriche pour la première fois en 2025, ainsi que la participation de la Finlande à une date postérieure, début juillet.</sent>
+							<sent id="id_136">Les régions transfrontalières sont, par ailleurs, encouragées à créer des circuits de jardins de part et d’autre de leurs frontières afin de permettre à un large public de découvrir la richesse de notre patrimoine commun.</sent>
+						</p>
+						<p>
+							<sent id="id_137">Cette dimension européenne des jardins se traduit également par le programme HEREIN, créé par le Conseil de l’Europe en 2001 à la demande des États membres.</sent>
+							<sent id="id_138">Ce réseau de coopération unique dans le domaine du patrimoine culturel permet de suivre l’évolution des législations et pratiques patrimoniales en Europe et l’échange d’informations entre institutions et professionnels du patrimoine.</sent>
+						</p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_25">25</pagenum>
+							<sent id="id_139">À vos agendas:</sent>
+							<sent id="id_140">Rendez-vous aux jardins 2026, les 5, 6 et 7 juin partout en France</sent>
+						</h3>
+						<p>
+							<sent id="id_141">NDLR:</sent>
+							<sent id="id_142">C’est une belle occasion d’organiser une sortie nature, en famille, entre amis ou au sein d’une association.</sent>
+						</p>
+						<p><sent id="id_143">Pour consulter le site officiel du ministère de la Culture et découvrir les sites partenaires de cet événement, rendez-vous à l’adresse:</sent></p>
+						<p><a external="true" href="https://rendezvousauxjardins.culture.gouv.fr/"><pagenum id="pagenum_26">26</pagenum><sent id="id_144">https://rendezvousauxjardins.culture.gouv.fr/</sent></a>
+						</p>
+					</level3>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_27">27</pagenum><sent id="id_145">Vie des établissements: le foyer de vie du centre Odette Witkowska fête ses 10 ans</sent></h1>
+				<p><sent id="id_146">Cette année marque un anniversaire important pour l’association Valentin Haüy: les 10 ans du foyer de vie du Centre Odette Witkowska, situé à Lyon.</sent></p>
+				<level2>
+					<h2><pagenum id="pagenum_28">28</pagenum><sent id="id_147">Un lieu de vie adapté à différents besoins</sent></h2>
+					<p><sent id="id_148">Le centre dispose d’un foyer d’hébergement, d’un foyer de vie et d’un domicile collectif pour s’adapter aux différents besoins des locataires.</sent></p>
+					<p><sent id="id_149">Le foyer de vie s’adresse aux personnes qui ne peuvent pas ou plus travailler et qui souhaitent bénéficier d’un soutien au quotidien, tout en conservant une certaine autonomie dans leur vie et leur participation aux activités.</sent></p>
+					<p>
+						<sent id="id_150">Un service d’animation dédié propose des activités éducatives, culturelles, d’expression, de socialisation…</sent>
+						<sent id="id_151">Des professionnels qualifiés proposent des activités rééducatives.</sent>
+					</p>
+					<p><sent id="id_152">Ce foyer est bien plus qu’un simple lieu d’accueil; c’est un lieu de rencontres, de projets et d’épanouissement pour les personnes aveugles ou malvoyantes qui peuvent y développer leur autonomie et construire leur quotidien dans un environnement stimulant.</sent></p>
+					<p><sent id="id_153">Chaque jour, les équipes accompagnent les résidents dans leurs apprentissages, leurs initiatives et leurs projets de vie, en favorisant l’inclusion et la participation à la vie sociale, culturelle et citoyenne.</sent></p>
+					<p><sent id="id_154">Ces dix années ont été marquées par de nombreux moments de partage, des progrès, des défis relevés collectivement et surtout par des liens humains précieux qui font la richesse de ce foyer.</sent></p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_29">29</pagenum><sent id="id_155">Présentation du foyer de vie</sent></h2>
+					<p><sent id="id_156">Le foyer de vie non médicalisé (d’une capacité de 14 places) accueille les résidents dans un parc protégé à proximité du centre de Lyon.</sent></p>
+					<p>
+						<sent id="id_157">Il est adapté à des adultes qui ne peuvent pas (ou plus) travailler, qui recherchent un soutien au quotidien tout en étant suffisamment autonomes pour participer aux activités quotidiennes.</sent>
+						<sent id="id_158">Un service d’animation dédié propose des activités éducatives, culturelles, d’expression, de socialisation, des professionnels proposent des activités rééducatives.</sent>
+					</p>
+					<p>
+						<sent id="id_159">Des encadrants spécialisés sont présents jour et nuit.</sent>
+						<sent id="id_160">Le bâtiment du foyer de vie est construit avec les dernières normes en vigueur pour la déficience visuelle.</sent>
+						<sent id="id_161">La conception a été pensée de façon à ce que la circulation et le repérage au sein du foyer de vie soient les plus efficaces possible.</sent>
+						<sent id="id_162">Des codes couleurs et des contrastes permettent d’identifier les différents espaces collectifs et privatifs.</sent>
+					</p>
+					<p><sent id="id_163">Les chambres d’une superficie de 21m<sup>2</sup> environ sont meublées et équipées de sanitaires aux normes PMR.</sent>
+					</p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_30">30</pagenum><sent id="id_164">Les activités et missions du foyer</sent></h2>
+					<level3>
+						<h3><pagenum id="pagenum_31">31</pagenum><sent id="id_165">Aide et soutien vers l’autonomie</sent></h3>
+						<p><sent id="id_166">Aide pour les démarches administratives et budgétaires, soutien vers une autonomie dans les actes de la vie quotidienne (cuisine pédagogique, aide à la gestion du linge, aide à la prise de médicament).</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_32">32</pagenum><sent id="id_167">Restauration</sent></h3>
+						<p>
+							<pagenum id="pagenum_33">33</pagenum><sent id="id_168">Accès à une restauration cuisinée sur place, variée et locale.</sent>
+							<sent id="id_169">Cuisine pédagogique.</sent>
+						</p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_34">34</pagenum><sent id="id_170">Loisir et Culture</sent></h3>
+						<p><sent id="id_171">Un service d'animation dédié propose des activités sportives, culturelles ou artistiques, individuelles ou collectives concourant à encourager l'autonomie.</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_35">35</pagenum><sent id="id_172">Droit d’expression</sent></h3>
+						<p><sent id="id_173">Instance représentative des résidents, droit d’expression, accompagnement à la citoyenneté, participation à la vie de l’établissement.</sent></p>
+					</level3>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_36">36</pagenum><sent id="id_174">Les autres activités du centre</sent></h2>
+					<p><sent id="id_175">En 2022, nous avions consacré un long article au centre qui fêtait ses 70 ans, rappelons ici les autres activités et services disponibles:</sent></p>
+					<level3>
+						<h3><pagenum id="pagenum_37">37</pagenum><sent id="id_176">L’ÉSAT (établissement et service d’accompagnement par le travail</sent></h3>
+						<p><sent id="id_177">Ses activités:</sent></p>
+						<list start="17" type="ol">
+							<li><p><sent id="id_178">-Conditionnement (assemblage, ensachage, filmage),</sent></p>
+							</li>
+							<li><p><sent id="id_179">-Impression numérique, mise sous pli, affranchissement, routage,</sent></p>
+							</li>
+							<li><p><sent id="id_180">Impression braille,</sent></p>
+							</li>
+							<li><p><sent id="id_181">-Nettoyage et entretien des espaces verts (particuliers et entreprises),</sent></p>
+							</li>
+							<li><p><sent id="id_182">Torréfaction de café,</sent></p>
+							</li>
+							<li><p><sent id="id_183">-Mise à disposition en entreprise (pour des missions ponctuelles).</sent></p>
+							</li>
+						</list>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_38">38</pagenum><sent id="id_184">Le foyer d’hébergement</sent></h3>
+						<p>
+							<sent id="id_185">Il peut accueillir 45 travailleurs déficients visuels (qu’ils exercent en ÉSAT ou en milieu ordinaire).</sent>
+							<sent id="id_186">L’établissement n’est pas médicalisé mais des professionnels qualifiés dispensent des apprentissages et accompagnements de rééducation (locomotion, Activités de la Vie Quotidienne, ergothérapie).</sent>
+						</p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_39">39</pagenum><sent id="id_187">Le domicile collectif</sent></h3>
+						<p>
+							<sent id="id_188">Comme le foyer d’hébergement, le Domicile collectif est situé au cœur d’un parc arboré à proximité des transports en commun et de commerces de première nécessité.</sent>
+							<sent id="id_189">Il propose un habitat privé et un espace collectif permettant des rencontres entre voisins, des temps de partage, des activités proposées et organisées par les résidents et ou les équipes d’accompagnement.</sent>
+						</p>
+						<p>
+							<sent id="id_190">Pour intégrer ce dispositif il convient d’exercer une activité professionnelle, en ÉSAT ou en milieu ordinaire (avec une RQTH) et de savoir organiser au minimum sa journée (faire les courses, les repas, entretenir son logement, prendre soin de soi et alerter en cas de besoin).</sent>
+							<sent id="id_191">Cet établissement n’est pas médicalisé, mais des professionnels coordonnent votre projet personnalisé en lien avec les services de droit commun.</sent>
+						</p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_40">40</pagenum><sent id="id_192">Le SAVS (service d’accompagnement à la vie sociale)</sent></h3>
+						<p>
+							<pagenum id="pagenum_41">41</pagenum><sent id="id_193">Depuis 2007, le SAVS intervient auprès des déficients visuels sur l’ensemble de la Métropole lyonnaise.</sent>
+							<sent id="id_194">Situé au 132 rue de Sèze dans le 6<sup>ème</sup> arrondissement de Lyon, il est composé de 3 professionnels qui ont tissé un réseau partenarial spécifique et accompagnent les bénéficiaires sur les thématiques suivantes:</sent>
+						</p>
+						<p><sent id="id_195">-Le soutien relationnel,</sent></p>
+						<p><sent id="id_196">-L’accompagnement au logement,</sent></p>
+						<p><sent id="id_197">-Le soutien à la gestion administrative et financière,</sent></p>
+						<p><sent id="id_198">-Le soutien dans l’accompagnement des actes de la vie courante et domestique,</sent></p>
+						<p><sent id="id_199">-La locomotion,</sent></p>
+						<p><sent id="id_200">-Le soutien professionnel,</sent></p>
+						<p><sent id="id_201">-Le soutien à la parentalité.</sent></p>
+					</level3>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_42">42</pagenum><sent id="id_202">Contacts</sent></h2>
+					<p><sent id="id_203">Secrétariat Général de l’établissement:</sent></p>
+					<p><sent id="id_204">Tél: 04 72 16 23 16</sent></p>
+					<p><sent id="id_205">Secrétariat Commercial de l’ÉSAT:</sent></p>
+					<p><sent id="id_206">Tél: 04 72 16 23 10.</sent></p>
+					<p><sent id="id_207">Site internet: <a external="true" href="https://centre-witkowska-avh.org/">https://centre-witkowska-avh.org/</a></sent>
+					</p>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_43">43</pagenum><sent id="id_208">Vie des associations: informations de l’association HandiCapZéro</sent></h1>
+				<p>
+					<sent id="id_209">NDLR:</sent>
+					<sent id="id_210">On ne présente plus cette association et les multiples services qu’elle propose depuis près de 40 ans; voici les dernières informations en direct du service Communication.</sent>
+				</p>
+				<level2>
+					<h2><pagenum id="pagenum_44">44</pagenum>
+						<sent id="id_211">30 ans sur le Tour de France, ça se fête!</sent>
+						<sent id="id_212">Jouez et gagnez pour vivre l'étape des Champs-Élysées</sent>
+					</h2>
+					<p>
+						<sent id="id_213">Et oui ça fait 30 ans que le livre de route du Tour de France est mis à disposition, sans jamais manquer une édition!</sent>
+						<sent id="id_214">C'est en 1996 que le premier livre de route a été adapté en braille, la suite vous la connaissez: tous les formats d'accès au contenu, le même dispositif sur le Tour Auvergne Rhône-Alpes (ex Critérium du Dauphiné) et sur le Tour de France Femmes avec Zwift…</sent>
+					</p>
+					<p><pagenum id="pagenum_45">45</pagenum><sent id="id_215">Pour fêter cet anniversaire, le Tour de France vous invite, avec la personne de votre choix, à suivre les coureurs durant les derniers kilomètres de l'arrivée sur les Champs-Élysées le 26 juillet prochain.</sent></p>
+					<p>
+						<sent id="id_216">Pour remporter cette belle expérience, un jeu est ouvert dès aujourd'hui: répondez aux 8 questions sur l'histoire du Tour de France (clôture le 1<sup>er</sup> juin).</sent>
+						<sent id="id_217">Un tirage au sort parmi les bonnes réponses désignera le ou la gagnante le 15 juin prochain.</sent>
+						<sent id="id_218">Celle ou celui qui sera tiré au sort, sera contacté le jour même par téléphone.</sent>
+					</p>
+					<p><sent id="id_219">Pour participer, c'est simple: les questions sont accessibles en ligne à l’adresse:</sent></p>
+					<p><a external="true" href="https://www.handicapzero.org/tour-de-france-jouez-et-gagnez"><sent id="id_220">https://www.handicapzero.org/tour-de-france-jouez-et-gagnez</sent></a>
+					</p>
+					<p><sent id="id_221">Si vous n'êtes pas à l'aise avec le web, appelez HandiCapZéro au 0800 39 39 51 (service et appel gratuits) et vous pourrez remplir le questionnaire par téléphone.</sent></p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_46">46</pagenum><sent id="id_222">GiveVision recherche des testeurs malvoyants</sent></h2>
+					<p>
+						<sent id="id_223">GiveVision propose un service destiné aux lieux accueillant du public, permettant aux spectateurs malvoyants de profiter pleinement des événements en direct grâce à leur vision résiduelle.</sent>
+						<sent id="id_224">Certains d'entre vous ont déjà fait l'expérience de rencontres sportives avec ce casque à réalité augmentée: ça fonctionne comme des jumelles digitales déployées et approuvées lors d'événements majeurs, notamment aux Jeux Olympiques et Paralympiques, lors de rencontres de rugby et de football.</sent>
+						<sent id="id_225">Le dispositif est d'ailleurs disponible à l'Accor Arena pour tous les événements depuis plusieurs mois.</sent>
+					</p>
+					<p>
+						<sent id="id_226">Actuellement, GiveVision teste une nouvelle technologie et a besoin des retours d'expérience de spectateurs malvoyants.</sent>
+						<sent id="id_227">Les tests auront lieu lors d'événements sportifs à Paris dans les semaines à venir.</sent>
+					</p>
+					<p><sent id="id_228">Les futurs testeurs seront invités à assister à un événement sportif en direct (billets offerts) afin de tester l'équipement en conditions réelles.</sent></p>
+					<p><sent id="id_229">La participation est volontaire et le nombre de places est limité.</sent></p>
+					<p><sent id="id_230">Contactez GiveVision, Élodie Draperi au 06 68 03 56 60.</sent></p>
+					<p><sent id="id_231">Pour en savoir plus sur GiveVision, consultez le site à l’adresse:</sent></p>
+					<p><a external="true" href="https://www.givevision.net/fr"><sent id="id_232">https://www.givevision.net/fr</sent></a>
+					</p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_47">47</pagenum><sent id="id_233">Contacter HandiCapZéro</sent></h2>
+					<p><sent id="id_234">Pour découvrir (ou redécouvrir) les multiples activités proposées par l’association:</sent></p>
+					<p><pagenum id="pagenum_48">48</pagenum><sent id="id_235">Tél: 0800 39 39 51,</sent></p>
+					<p><sent id="id_236">service et appel gratuits,</sent></p>
+					<p><sent id="id_237">du lundi au jeudi de 9h à 12h30 et de 13h30 à 17h30, le vendredi de 9h à 12h30 et de 13h30 à 16h30.</sent></p>
+					<p><sent id="id_238">Site internet: <a external="true" href="http://www.handicapzero*.org">www.handicapzero*.org</a></sent>
+					</p>
+					<p><sent id="id_239">Vous pourrez créer votre espace personnel et paramétrer vos préférences concernant vos centres d’intérêt, l’affichage qui vous convient le mieux, etc.</sent></p>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_49">49</pagenum><sent id="id_240">Événement: retour sur la JETDV 2025</sent></h1>
+				<p><sent id="id_241">Par Pascale Isel</sent></p>
+				<level2>
+					<h2><pagenum id="pagenum_50">50</pagenum><sent id="id_242">Présentation</sent></h2>
+					<p><sent id="id_243">Les JETDV (Journées d’Étude Technologie et Déficience Visuelle), vous les connaissez; elles sont organisées chaque année par la Fédération des Aveugles et Amblyopes de France (FAAF) et regroupent des experts, professionnels, universitaires, bénévoles, du domaine de la déficience visuelle.</sent></p>
+					<p><sent id="id_244">La JETDV2025 a eu lieu le 2 décembre, en présentiel, dans les locaux de la Fédération Nationale de la Mutualité Française.</sent></p>
+					<p><sent id="id_245">Pour cette édition, j’ai eu une fois encore la « lourde tâche » de modérer les débats et de regrouper les questions du public, c’est toujours un plaisir…</sent></p>
+					<p><sent id="id_246">Le programme était riche et nous n’avons pas la place dans ce numéro pour détailler toutes les interventions, je vous en présente ici un résumé, mais vous pouvez consulter les rediffusions intégrales des conférences sur la chaîne YouTube de la FAAF; le plus simple est de taper la recherche « JETDV2025 »; n’hésitez pas à utiliser le Localisateur, ça fonctionne très bien.</sent></p>
+					<p><sent id="id_247">Lors des pauses et du déjeuner, des ateliers animés par les intervenants, ont permis aux participants de tester les matériels et logiciels présentés; ils ont rencontré un franc succès.</sent></p>
+					<p><sent id="id_248">Nous reviendrons dans les prochains numéros sur plusieurs de ces dossiers, qui méritent d’être développés.</sent></p>
+					<p><sent id="id_249">Vous pouvez également consulter le site de la FAAF à l’adresse:</sent></p>
+					<p><a external="true" href="https://aveuglesdefrance.org/wwp-actu/jetdv-2025/"><sent id="id_250">https://aveuglesdefrance.org/wwp-actu/jetdv-2025/</sent></a>
+					</p>
+					<p><sent id="id_251">où vous trouverez des liens vers les sites des différentes structures présentées.</sent></p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_51">51</pagenum><sent id="id_252">Le programme</sent></h2>
+					<level3>
+						<h3><pagenum id="pagenum_52">52</pagenum><sent id="id_253">L’accessibilité numérique des services</sent></h3>
+						<p><sent id="id_254">Après l’accueil et la présentation de la journée par Éric Chenut et Bruno Gendron (président de la FAAF), la première partie de la matinée était consacrée aux aspects législatifs et aux actions de la FAAF dans ce domaine:</sent></p>
+						<list start="23" type="ol">
+							<li><p><sent id="id_255">-Présentation de l’observatoire des sites de recherche d’emploi et de l’observatoire du respect des obligations d’accessibilité numérique, point d’étape sur les formations autour du numérique;</sent></p>
+							</li>
+							<li><p><sent id="id_256">-Les évolutions depuis l’entrée en vigueur de la directive sur l’accessibilité.</sent></p>
+							</li>
+						</list>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_53">53</pagenum><sent id="id_257">Les évolutions dans le domaine de la lecture et de l’enseignement</sent></h3>
+						<p><pagenum id="pagenum_54">54</pagenum><sent id="id_258">Après la pause, la première table ronde était consacrée aux évolutions technologiques dans l’apprentissage et les pratiques de lecture.</sent></p>
+						<p><sent id="id_259">Les sociétés AccesSolutions et EuroBraille ont présenté les logiciels qu’ils développent (respectivement AccesSuite et B.Suite), qui ont comme point commun d’intégrer de plus en plus l’IA (intelligence artificielle) pour améliorer (entre autres) l’analyse des images, la lecture des tableaux, la saisie et l’interprétation des formules mathématiques complexes, la transcription braille.</sent></p>
+						<p>
+							<sent id="id_260">Ensuite, il a été question de l’évolution des supports pour la lecture audio; la mauvaise nouvelle pour bon nombre de lecteurs déficients visuels, est que le CD est amené à disparaître à court ou moyen terme.</sent>
+							<sent id="id_261">Se pose alors la question de savoir par quoi il sera remplacé, particulièrement pour les personnes peu technophiles pour lesquelles les solutions de téléchargement en ligne ne sont pas adaptées.</sent>
+							<sent id="id_262">Des cartouches amovibles qu’on peut échanger avec une médiathèque pour disposer d’un grand nombre de livres sur un seul support ont été évoquées, de même que la possibilité de lire en audio depuis les enceintes connectées grand public ou des lecteurs audio spécialisés connectés à des médiathèques en ligne.</sent>
+						</p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_55">55</pagenum><sent id="id_263">Les technologies pour se déplacer</sent></h3>
+						<p><sent id="id_264">Après le déjeuner qui a été l’occasion de faire des connaissances, de retrouver des amis et d’échanger, nous avons débuté l’après-midi avec des interventions concernant les technologies utiles pendant nos déplacements:</sent></p>
+						<list start="25" type="ol">
+							<li><p><sent id="id_265">-Une instructrice en locomotion a présenté un outil qu’elle a développé, pour comparer les différentes applications GPS, qu’elles soient grand public ou spécialisées pour les déficients visuels;</sent></p>
+							</li>
+							<li><p><sent id="id_266">-Un représentant de la société Visioptronic a présenté deux appareils: le BMob (détecteur d’obstacles à utiliser en intérieur) et le TomPouce (détecteur d’obstacles fixé sur une canne).</sent></p>
+							</li>
+						</list>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_56">56</pagenum><sent id="id_267">L’intelligence artificielle pour les déficients visuels</sent></h3>
+						<p><sent id="id_268">Nous avons poursuivi avec un exposé consacré à l’IA, ses utilisations, les évolutions et les limites:</sent></p>
+						<list start="27" type="ol">
+							<li><p><sent id="id_269">-Aujourd’hui, l’IA est embarquée dans la plupart des appareils et logiciels et elle étend de façon significative leurs fonctionnalités;</sent></p>
+							</li>
+							<li><p><sent id="id_270">-Elle a fait son apparition dans nos lecteurs d’écran et permet une meilleure description des images, des graphiques, des interfaces;</sent></p>
+							</li>
+							<li><p><sent id="id_271">-Avec les lunettes connectées, c’est un nouvel usage qui s’invite dans notre quotidien;</sent></p>
+							</li>
+							<li><p><sent id="id_272">-Mais il faut garder à l’esprit les limites de cette technologie et entre autres le fait que lorsqu’on demande à une IA d’analyser une image (ou un document), les données sont envoyées sur des serveurs distants dont on nous dit qu’ils sont protégés, mais dont on sait que les données échangées servent aussi à améliorer la puissance d’analyse du système…</sent></p>
+							</li>
+							<li><p><sent id="id_273">-Pour finir, nous avons procédé à une expérience en posant la même question à plusieurs modèles d’IA, pour constater les différences dans les réponses et l’interprétation: en demandant des informations sur la FAAF, ChatGPT a fait un résumé de la page d’accueil du site internet, Gemini a fait une analyse plus approfondie du contenu du site et Groq s’est distingué par un langage familier avec des termes comme «asso» pour «association», le tutoiement systématique.</sent></p>
+							</li>
+						</list>
+						<p><sent id="id_274">En conclusion: ces outils ouvrent des perspectives très intéressantes mais il est impératif d’avoir bien conscience des enjeux et des limites, particulièrement pour la confidentialité.</sent></p>
+						<p><sent id="id_275">Nous aurons l’occasion d’y revenir car c’est un sujet majeur.</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_57">57</pagenum><sent id="id_276">Partager ses émotions au stade et au musée</sent></h3>
+						<p><sent id="id_277">Malheureusement, la représentante de giveVision était absente; il s’agit d’un système qui permet aux malvoyants d’avoir devant les yeux ce qui est projeté sur les écrans dans les stades ou les salles de spectacle, grâce à un casque de réalité augmentée; (Reportez-vous à l’article « informations d’HandiCapZéro » où il en est question.)</sent></p>
+						<p><sent id="id_278">Ensuite, nous avons eu une présentation de l’association AcceSens (anciennement Braille et Culture) dont l’objectif est de rendre le patrimoine culturel accessible, par différentes actions (documentations adaptées, conseil en accessibilité…)</sent></p>
+						<p><pagenum id="pagenum_58">58</pagenum><sent id="id_279">L’association a développé l’application HandiVisites (disponible pour iOS et Android), qui donne accès à des informations pratiques (pour différents handicaps), à des contenus audio, des documents en caractères agrandis…, avec actuellement plus de 200 sites partenaires.</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_59">59</pagenum><sent id="id_280">Les technologies dans l’univers du jeu</sent></h3>
+						<p><sent id="id_281">Pour terminer la journée sur une note ludique, deux intervenants (l’un pour l’association Capgame, l’autre pour Ludaccess), nous ont parlé de l’accessibilité des jeux vidéo, qu’ils soient « grand public » ou spécifiquement développés pour les déficients visuels.</sent></p>
+						<p><sent id="id_282">Il est à noter que les grands éditeurs de jeux intègrent de plus en plus de paramètres d’accessibilité pour les différents handicaps dans les nouveaux jeux, même si, pour les jeux très « visuels », l’accès peut être limité (voire impossible) pour les déficients visuels.</sent></p>
+						<p><sent id="id_283">Mais la communauté de joueurs s’agrandit, certains atteignent même des records étonnants.</sent></p>
+					</level3>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_60">60</pagenum><sent id="id_284">Conclusion</sent></h2>
+					<p><sent id="id_285">Pour conclure la journée, Bruno Gendron (après avoir remercié tous les intervenants et les participants), a souhaité mettre l’accent sur les lignes de conduite essentielles à suivre pour améliorer la vie des déficients visuels:</sent></p>
+					<list start="32" type="ol">
+						<li><p><sent id="id_286">-S’informer,</sent></p>
+						</li>
+						<li><p><sent id="id_287">-Se former,</sent></p>
+						</li>
+						<li><p><sent id="id_288">-Accompagner,</sent></p>
+						</li>
+						<li><p><sent id="id_289">-Impliquer,</sent></p>
+						</li>
+						<li><p><sent id="id_290">-Militer,</sent></p>
+						</li>
+						<li><p><sent id="id_291">-Se rencontrer,</sent></p>
+						</li>
+						<li><p><sent id="id_292">-Partager,</sent></p>
+						</li>
+						<li><p><sent id="id_293">-Échanger.</sent></p>
+						</li>
+					</list>
+					<p><sent id="id_294">C’est sur ces notes positives que nous nous sommes séparés après une journée riche en informations et en échanges.</sent></p>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_61">61</pagenum><sent id="id_295">International</sent></h1>
+				<level2>
+					<h2><pagenum id="pagenum_62">62</pagenum>
+						<sent id="id_296">Journée mondiale de la santé 2026:</sent>
+						<sent id="id_297">L’Union mondiale des aveugles appelle à des systèmes de santé inclusifs et accessibles pour tous</sent>
+					</h2>
+					<p><sent id="id_298">Communiqué de presse de l’Union mondiale des aveugles:</sent></p>
+					<p><sent id="id_299">Journée mondiale de la santé 2026</sent></p>
+					<p><sent id="id_300">7 avril 2026</sent></p>
+					<p>
+						<sent id="id_301">L’Union mondiale des aveugles (UMA) se joint à la communauté mondiale pour marquer la Journée mondiale de la santé 2026 sous le thème « Ensemble pour la santé.</sent>
+						<pagenum id="pagenum_63">63</pagenum><sent id="id_302">Soutenir la science », tel que désigné par l’Organisation mondiale de la Santé.</sent>
+					</p>
+					<p>
+						<sent id="id_303">Le thème de cette année met en évidence l’importance des approches fondées sur des données probantes et de la collaboration mondiale pour bâtir des systèmes de santé résilients.</sent>
+						<sent id="id_304">Pour l’Union mondiale des aveugles, il s’agit également d’un rappel clair que les systèmes de santé doivent être accessibles, inclusifs et adaptés aux besoins des personnes aveugles et malvoyantes.</sent>
+					</p>
+					<p>
+						<sent id="id_305">À travers le monde, des obstacles à des soins de santé équitables persistent.</sent>
+						<sent id="id_306">L’inaccessibilité de l’information médicale, des installations difficiles à naviguer et un manque de sensibilisation chez les professionnels de la santé continuent d’empêcher les personnes aveugles et malvoyantes d’accéder aux soins de manière sécuritaire, autonome et digne.</sent>
+					</p>
+					<p>
+						<sent id="id_307">L’Union mondiale des aveugles est fière d’être membre du Réseau pour l’équité en santé des personnes handicapées de l’OMS et d’avoir contribué à son développement en tant que membre du comité fondateur ayant aidé à concevoir et à lancer cette initiative.</sent>
+						<sent id="id_308">Le Réseau représente une étape importante vers l’avancement de systèmes de santé inclusifs pour les personnes handicapées grâce à la collaboration mondiale et à l’apprentissage partagé.</sent>
+					</p>
+					<p><sent id="id_309">Santosh Kumar Rungta, président de l’UMA, a déclaré:</sent></p>
+					<p>
+						<sent id="id_310">« Les systèmes de santé ne peuvent être véritablement efficaces que s’ils sont inclusifs.</sent>
+						<sent id="id_311">Les personnes aveugles et malvoyantes doivent pouvoir accéder à l’information, aux services et aux soins sur un pied d’égalité avec les autres.</sent>
+						<sent id="id_312">Nous exhortons les gouvernements et les autorités sanitaires à aller au-delà des engagements et à prendre des mesures concrètes afin de garantir que l’accessibilité soit intégrée à tous les niveaux de la prestation des soins de santé. »</sent>
+					</p>
+					<p><sent id="id_313">Cristina Chamorro Muñoz, première vice-présidente de l’UMA, a déclaré:</sent></p>
+					<p>
+						<sent id="id_314">« L’équité en santé exige plus que des politiques — elle exige une participation.</sent>
+						<sent id="id_315">Les personnes aveugles et malvoyantes, y compris les femmes et celles confrontées à de multiples formes de discrimination, doivent être activement impliquées dans l’élaboration des systèmes de santé.</sent>
+						<sent id="id_316">Des initiatives comme le Réseau pour l’équité en santé des personnes handicapées sont importantes, mais leur impact dépend d’actions soutenues et de mécanismes de responsabilisation. »</sent>
+					</p>
+					<p><sent id="id_317">L’Union mondiale des aveugles appelle les gouvernements, les systèmes de santé et les partenaires à:</sent></p>
+					<list start="40" type="ol">
+						<li><p><sent id="id_318">-Assurer que l’information médicale soit disponible dans des formats accessibles</sent></p>
+						</li>
+						<li><p><sent id="id_319">-Concevoir les établissements de santé et les systèmes numériques selon des principes de conception universelle</sent></p>
+						</li>
+						<li><p><pagenum id="pagenum_64">64</pagenum><sent id="id_320">-Inclure les personnes handicapées dans la prise de décision et la conception des systèmes</sent></p>
+						</li>
+						<li><p><sent id="id_321">-Investir dans la formation des professionnels de la santé sur l’inclusion des personnes handicapées</sent></p>
+						</li>
+						<li><p><sent id="id_322">-Renforcer la collecte de données et la responsabilisation en matière d’équité en santé</sent></p>
+						</li>
+					</list>
+					<p><sent id="id_323">Des soins de santé accessibles ne sont pas un privilège - c’est un droit humain fondamental.</sent></p>
+					<level3>
+						<h3><pagenum id="pagenum_65">65</pagenum><sent id="id_324">À propos de l’Union mondiale des aveugles</sent></h3>
+						<p><sent id="id_325">Site internet: <a external="true" href="http://www.wbu.ngo/fr">http://www.wbu.ngo/fr</a></sent>
+						</p>
+						<p>
+							<sent id="id_326">L’Union mondiale des aveugles est la principale organisation mondiale représentant environ 358 millions de personnes aveugles et malvoyantes dans le monde.</sent>
+							<sent id="id_327">Avec des membres dans plus de 190 pays, l’UMA défend l’égalité des droits, l’accessibilité et la pleine participation à tous les aspects de la vie.</sent>
+						</p>
+						<p><sent id="id_328">Ensemble vers l’inclusion!</sent></p>
+					</level3>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_66">66</pagenum><sent id="id_329">Un jeune élève tunisien, sacré champion du monde de calcul mental</sent></h2>
+					<p><sent id="id_330">Lu sur La Presse de Tunisie <a external="true" href="file:///D:/Les%20aventuriers%20du%20braille/AVH%20imprimerie/Louis%20Braille/2026/3.%20384%20-%20mai%20juin%202026/www.lapresse.tn">www.lapresse.tn</a></sent>
+					</p>
+					<p><sent id="id_331">le 20 janvier 2026 )</sent></p>
+					<p><sent id="id_332">Ahmed Ayadi sacré champion du monde de calcul mental à Taïwan</sent></p>
+					<p><sent id="id_333">Le jeune élève tunisien Ahmed Ayadi, inscrit en troisième année du secondaire, section Économie et Gestion, au Lycée des Aveugles de Sousse, a remporté la première place mondiale lors du concours international de calcul mental organisé à Taïwan.</sent></p>
+					<p><sent id="id_334">Dans une déclaration accordée à la Radio Nationale ce samedi 17 janvier 2026, Ahmed Ayadi a exprimé sa fierté de représenter la Tunisie à l’international, soulignant que ce succès est le fruit de mois de travail acharné et de préparation intensive, réalisés avec sa coach.</sent></p>
+					<p><sent id="id_335">Le jeune prodige a également évoqué sa participation à de multiples compétitions internationales, en Allemagne, en Turquie et en Algérie, ainsi que sa réussite aux Olympiades de mathématiques organisées sur l’île de Djerba, où il a décroché la première place.</sent></p>
+					<p><sent id="id_336">Cette victoire place la Tunisie sur la carte mondiale du calcul mental et met en lumière le travail pédagogique et l’accompagnement spécialisé offert par le Lycée des Aveugles de Sousse, qui continue de former des élèves à haut potentiel dans des disciplines académiques exigeantes.</sent></p>
+					<p><sent id="id_337">Ahmed Ayadi devient ainsi un exemple inspirant pour la jeunesse tunisienne, montrant que persévérance, rigueur et passion peuvent conduire à l’excellence sur la scène internationale.</sent></p>
+					<p>
+						<sent id="id_338">NDLR: nous ne pouvons qu’être admiratifs devant cet exploit, souhaitons à ce jeune homme toute la réussite dans ses études et son avenir professionnel!</sent>
+						<sent id="id_339">BRAVO!</sent>
+					</p>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_67">67</pagenum>
+					<sent id="id_340">Juri-brève:</sent>
+					<sent id="id_341">Déclaration de revenus, une nouvelle case à cocher</sent>
+				</h1>
+				<p><pagenum id="pagenum_68">68</pagenum><sent id="id_342">NDLR: cette information nous a été transmise par notre service social et peut concerner un certain nombre d’entre vous.</sent></p>
+				<p>
+					<sent id="id_343">À partir du jeudi 9 avril, 41,5 millions de foyers fiscaux devront remplir leur déclaration de revenus.</sent>
+					<sent id="id_344">Pour cette campagne, une nouveauté a été ajoutée, que ce soit sur la version papier et sur celle en ligne, indique RMC Conso.</sent>
+					<sent id="id_345">Si cette nouvelle case n’est pas correctement remplie, la DGFiP pourrait vous refuser un crédit d’impôt.</sent>
+				</p>
+				<p>
+					<sent id="id_346">Cela concerne les 5,15 millions de foyers qui déclarent des services à la personne ou l’emploi à domicile: la garde d’enfant, l’accompagnement de personnes âgées, des prestations de jardinage ou de bricolage…</sent>
+					<sent id="id_347">Cette année, en plus de détailler les dépenses, il sera demandé d’indiquer sur le formulaire n° 2042 RICI le nom de l’organisme, de l’entreprise, de l’association ou du salarié à domicile via le Cesu qui est intervenu.</sent>
+				</p>
+				<level2>
+					<h2><pagenum id="pagenum_69">69</pagenum><sent id="id_348">À quoi ça sert?</sent></h2>
+					<p><sent id="id_349">Cet ajout était prévu l’année dernière, mais à cause de l’adoption tardive de la loi de finances pour 2025, la mesure a été reportée, explique Money Vox.</sent></p>
+					<p>
+						<sent id="id_350">Cette modification doit permettre à l’administration fiscale d’avoir une meilleure vision de l’utilisation du crédit d’impôt lié aux services à la personne.</sent>
+						<sent id="id_351">L’État veut ainsi « évaluer de manière plus précise les dispositifs en place, mais également d’initier, si nécessaire, des ajustements législatifs pour garantir une meilleure utilisation de l’argent public ».</sent>
+						<sent id="id_352">Cet avantage fiscal est de 1 226 euros en moyenne par foyers fiscaux, soit un coût total de 6,5 milliards d’euros en 2025.</sent>
+					</p>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_70">70</pagenum><sent id="id_353">Société: 3133, le nouveau numéro national pour signaler une situation de maltraitance</sent></h1>
+				<p><sent id="id_354">Lu sur le site service-public.gouv.fr</sent></p>
+				<p>
+					<sent id="id_355">Vous êtes victime ou témoin de maltraitances envers une personne adulte vulnérable, âgée, en situation de handicap ou de précarité?</sent>
+					<sent id="id_356">Depuis le 1<sup>er</sup> mars 2026, le 3133 est le numéro national dédié à la lutte contre les maltraitances.</sent>
+					<sent id="id_357">Il remplace le 3977. Ce numéro est gratuit et accessible 7 jours sur 7, de 9h à 20h.</sent>
+				</p>
+				<p>
+					<sent id="id_358">La maltraitance envers les personnes vulnérables – personnes âgées, en situation de handicap ou de précarité – est une réalité préoccupante qui peut prendre différentes formes: violences physiques, psychologiques, financières ou liées à de la négligence.</sent>
+					<sent id="id_359">Elle se manifeste souvent par un abus de pouvoir ou un défaut de soins, que ce soit à domicile ou en institution.</sent>
+					<sent id="id_360">Ces actes portent gravement atteinte à la dignité et aux droits fondamentaux des personnes particulièrement vulnérables.</sent>
+					<sent id="id_361">La sensibilisation et le signalement sont essentiels pour briser le silence et protéger les victimes.</sent>
+				</p>
+				<level2>
+					<h2><pagenum id="pagenum_71">71</pagenum><sent id="id_362">Qui peut appeler le 3133?</sent></h2>
+					<p>
+						<pagenum id="pagenum_72">72</pagenum><sent id="id_363">Le 3133 peut être composé par tous.</sent>
+						<sent id="id_364">Il est ouvert à toute personne victime ou témoin d’une situation de maltraitance:</sent>
+					</p>
+					<list start="45" type="ol">
+						<li><p><sent id="id_365">-une personne âgée;</sent></p>
+						</li>
+						<li><p><sent id="id_366">-une personne majeure en situation de handicap;</sent></p>
+						</li>
+						<li><p><sent id="id_367">-une personne majeure en situation de précarité;</sent></p>
+						</li>
+						<li><p><sent id="id_368">-un proche, un aidant ou toute personne témoin ou inquiète pour une personne vulnérable.</sent></p>
+						</li>
+					</list>
+					<p><sent id="id_369">Pour planifier un appel avec le 3133 ou demander à être rappelé, complétez le formulaire, à l’adresse:</sent></p>
+					<p><a external="true" href="https://qualisocial.typeform.com/to/trgIJ6RL"><sent id="id_370">https://qualisocial.typeform.com/to/trgIJ6RL</sent></a>
+					</p>
+					<p><sent id="id_371">Pour les personnes sourdes ou malentendantes, le numéro est également accessible via ce lien:</sent></p>
+					<p><sent id="id_372">https://app.acce-o.fr/client/3133</sent></p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_73">73</pagenum><sent id="id_373">Qu’est-ce qu’une situation de vulnérabilité?</sent></h2>
+					<p><sent id="id_374">Une personne se sent ou est en situation de vulnérabilité lorsqu’elle se trouve en difficulté voire dans l’impossibilité de se défendre ou de faire cesser une maltraitance à son égard ou de faire valoir ses droits du fait de son état de santé, d’une situation de handicap, d’un environnement inadapté ou violent, d’une situation de précarité ou d’une relation d’emprise.</sent></p>
+					<p>
+						<sent id="id_375">Appeler le 3133 permet de bénéficier d'une écoute professionnelle, d'un accompagnement personnalisé et d'une orientation vers une réponse adaptée à votre situation.</sent>
+						<sent id="id_376">Ce numéro est à votre disposition même en cas de doute.</sent>
+						<sent id="id_377">Il participe au repérage des maltraitances afin d’y apporter des solutions au plus tôt.</sent>
+					</p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_74">74</pagenum><sent id="id_378">Que se passe-t-il lorsque j’appelle le 3133?</sent></h2>
+					<p>
+						<sent id="id_379">Un professionnel formé m’écoute et analyse la situation.</sent>
+						<sent id="id_380">En fonction des faits:</sent>
+					</p>
+					<list start="49" type="ol">
+						<li><p><sent id="id_381">-la déclaration relève de faits de maltraitances, celle-ci est transmise à l’autorité compétente: l’agence régionale de santé, le conseil départemental ou la direction départementale de l’emploi, du travail et des solidarités;</sent></p>
+						</li>
+						<li><p><sent id="id_382">-dans les autres cas, je suis orienté vers les interlocuteurs adaptés à ma situation.</sent></p>
+						</li>
+					</list>
+					<p><pagenum id="pagenum_75">75</pagenum><sent id="id_383">Pour les situations de maltraitance, je suis informé de l’avancée de ma demande en recevant un retour d’information par mail.</sent></p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_76">76</pagenum><sent id="id_384">Quels sont les signaux qui alertent sur la souffrance d’une personne maltraitée?</sent></h2>
+					<p>
+						<sent id="id_385">Vous êtes un professionnel du soin ou de l’accompagnement social d’une personne vulnérable à domicile ou en établissement.</sent>
+						<sent id="id_386">Des signes peuvent vous alerter sur des faits de maltraitance:</sent>
+					</p>
+					<list start="51" type="ol">
+						<li><p><sent id="id_387">-changement de comportement, d’attitude: tristesse, détresse, etc.;</sent></p>
+						</li>
+						<li><p><sent id="id_388">-négligence: tenue négligée, logement mal entretenu, etc.;</sent></p>
+						</li>
+						<li><p><sent id="id_389">-blessures ou traces de coup.</sent></p>
+						</li>
+					</list>
+					<p><sent id="id_390">Vous avez des doutes ou peur de vous tromper, le 3133 vous accompagne dans votre démarche et vous apporte conseil si besoin.</sent></p>
+					<p><sent id="id_391">En cas de danger grave et imminent, contactez les services de première urgence:</sent></p>
+					<list start="54" type="ol">
+						<li>
+							<p>
+								<sent id="id_392">-17:</sent>
+								<sent id="id_393">Police ou gendarmerie,</sent>
+							</p>
+						</li>
+						<li>
+							<p>
+								<sent id="id_394">-18:</sent>
+								<sent id="id_395">Pompiers,</sent>
+							</p>
+						</li>
+						<li>
+							<p>
+								<sent id="id_396">-15:</sent>
+								<sent id="id_397">Samu,</sent>
+							</p>
+						</li>
+						<li><p><sent id="id_398">-112: numéro d’urgence européen,</sent></p>
+						</li>
+						<li><p><sent id="id_399">-114 par SMS: pour les personnes sourdes ou malentendantes.</sent></p>
+						</li>
+					</list>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_77">77</pagenum><sent id="id_400">La maltraitance: la qualifier pour mieux la combattre</sent></h2>
+					<p><sent id="id_401">Un vocabulaire spécifique a été établi pour définir la maltraitance:</sent></p>
+					<p><sent id="id_402">Il y a maltraitance d’une personne en situation de vulnérabilité lorsqu’un geste, une parole, une action ou un défaut d’action, compromet ou porte atteinte à son développement, à ses droits, à ses besoins fondamentaux, et ou à sa santé et que cette atteinte intervient dans une relation de confiance, de dépendance, de soin ou d’accompagnement.</sent></p>
+					<p>
+						<pagenum id="pagenum_78">78</pagenum><sent id="id_403">Les situations de maltraitance peuvent être ponctuelles ou durables, intentionnelles ou non; leur origine peut être individuelle, collective ou institutionnelle.</sent>
+						<sent id="id_404">Les violences et les négligences peuvent revêtir des formes multiples et associées au sein de ces situations.</sent>
+					</p>
+					<p><sent id="id_405">(Article L119-1, Code de l'action sociale et des familles)</sent></p>
+					<p>
+						<sent id="id_406">Les maltraitances surviennent souvent dans des relations de confiance, de dépendance, de soin ou d’accompagnement.</sent>
+						<sent id="id_407">Elles prennent plusieurs formes:</sent>
+					</p>
+					<level3>
+						<h3><pagenum id="pagenum_79">79</pagenum><sent id="id_408">La maltraitance physique</sent></h3>
+						<p>
+							<sent id="id_409">La maltraitance physique est la forme la plus visible de violence.</sent>
+							<sent id="id_410">Elle inclut les coups, les bousculades, les brûlures, les morsures, ou encore l'administration inappropriée de médicaments ou de substances.</sent>
+						</p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_80">80</pagenum><sent id="id_411">La maltraitance psychologique</sent></h3>
+						<p>
+							<sent id="id_412">Ce type de violence est plus difficile à détecter car elle ne laisse pas de traces physiques.</sent>
+							<sent id="id_413">Elle comprend:</sent>
+						</p>
+						<list start="59" type="ol">
+							<li><p><sent id="id_414">-les agressions verbales: insultes, cris, menaces;</sent></p>
+							</li>
+							<li><p><sent id="id_415">-le harcèlement: dévalorisation constante, humiliations;</sent></p>
+							</li>
+							<li><p><sent id="id_416">-l'isolement social (ou maltraitance civique): empêcher la personne de voir ses proches ou de communiquer avec l'extérieur;</sent></p>
+							</li>
+							<li><p><sent id="id_417">-le chantage affectif: culpabilisation.</sent></p>
+							</li>
+						</list>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_81">81</pagenum><sent id="id_418">Les violences sexuelles</sent></h3>
+						<p><sent id="id_419">Il s'agit de tout acte à caractère sexuel commis avec menace, contrainte, surprise ou violence (agressions sexuelles, viols, etc.), ou sur une personne qui n'est pas en mesure de donner son consentement (mineurs, personnes vulnérables).</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_82">82</pagenum><sent id="id_420">La négligence (ou maltraitance passive)</sent></h3>
+						<p>
+							<sent id="id_421">Elle survient lorsqu'un besoin fondamental n'est pas satisfait par la personne qui en a la responsabilité.</sent>
+							<sent id="id_422">On distingue:</sent>
+						</p>
+						<list start="63" type="ol">
+							<li><p><sent id="id_423">-la négligence physique: manque de nourriture, d'hygiène, d'habillement ou de soins médicaux et douleurs non prises en compte (maltraitance médicales);</sent></p>
+							</li>
+							<li><p><sent id="id_424">-la négligence émotionnelle: manque d'attention, d'affection ou de soutien moral.</sent></p>
+							</li>
+						</list>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_83">83</pagenum><sent id="id_425">La maltraitance financière ou matérielle</sent></h3>
+						<p><pagenum id="pagenum_84">84</pagenum><sent id="id_426">Elle inclut:</sent></p>
+						<list start="65" type="ol">
+							<li><p><sent id="id_427">-le vol d'argent ou de biens;</sent></p>
+							</li>
+							<li><p><sent id="id_428">-l'utilisation forcée ou détournée d'une procuration bancaire;</sent></p>
+							</li>
+							<li><p><sent id="id_429">-l'extorsion ou les pressions concernant un testament ou une succession.</sent></p>
+							</li>
+						</list>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_85">85</pagenum><sent id="id_430">La maltraitance institutionnelle</sent></h3>
+						<p><sent id="id_431">Elle se produit au sein de structures (écoles, hôpitaux, ÉHPAD, prisons) où des règles inadaptées, un manque de personnel ou des pratiques routinières finissent par porter atteinte aux droits et au bien-être des individus.</sent></p>
+					</level3>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_86">86</pagenum><sent id="id_432">La lutte contre les maltraitances est l’affaire de tous</sent></h2>
+					<p>
+						<sent id="id_433">Les phénomènes de maltraitance se manifestent fréquemment par une accumulation de faits.</sent>
+						<sent id="id_434">Parfois insidieux, certains comportements du quotidien finissent par isoler la personne vulnérable.</sent>
+					</p>
+					<p>
+						<sent id="id_435">Les maltraitances peuvent découler d’actes intentionnels ou sans intention de nuire.</sent>
+						<sent id="id_436">L'omission de soins, souvent liée à un déficit d'information, constitue une forme de maltraitance involontaire.</sent>
+						<sent id="id_437">Puisque ces situations peuvent survenir dans n'importe quel cadre (privé ou professionnel), une attention de tous les instants est requise pour prévenir et signaler ces abus.</sent>
+					</p>
+					<p>
+						<sent id="id_438">La lutte contre les maltraitances s’inscrit dans le cadre de la stratégie nationale dédiée dont l’un des objectifs est de renforcer significativement la prévention, le repérage et l’accompagnement des situations de maltraitance.</sent>
+						<sent id="id_439">L’utilisation des dispositifs d’alerte et d’écoute est essentielle pour arrêter les maltraitances.</sent>
+					</p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_87">87</pagenum><sent id="id_440">Pour rappel, textes de référence</sent></h2>
+					<list start="68" type="ol">
+						<li><p><sent id="id_441">-La loi 2016-1 691 du 9 décembre 2016 dite « loi Sapin » protège les lanceurs d’alertes;</sent></p>
+						</li>
+						<li><p><sent id="id_442">-la non-assistance à personne en danger est punie par la loi;</sent></p>
+						</li>
+						<li>
+							<p>
+								<sent id="id_443">-loi Bien vieillir:</sent>
+								<sent id="id_444">Article L119-1 - Code de l'action sociale et des familles.</sent>
+							</p>
+						</li>
+					</list>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_88">88</pagenum><sent id="id_445">Société</sent></h1>
+				<level2>
+					<h2><pagenum id="pagenum_89">89</pagenum><sent id="id_446">Des ressources pour les élus locaux</sent></h2>
+					<p><sent id="id_447">Les élections municipales sont passées, les nouvelles équipes se mettent en place, les commissions communales d’accessibilité ont été constituées et vont se mettre au travail.</sent></p>
+					<p>
+						<sent id="id_448">En tant que citoyen, nous avons tous un rôle à jouer.</sent>
+						<pagenum id="pagenum_90">90</pagenum><sent id="id_449">Il est important de relayer auprès des élus et des services des mairies (voirie, communication…) les difficultés rencontrées, les suggestions pour l’amélioration des déplacements ou des services plus accessibles.</sent>
+					</p>
+					<p><sent id="id_450">Pour accompagner les élus et les équipes, rappelons plusieurs ressources précieuses et souvent méconnues.</sent></p>
+					<level3>
+						<h3><pagenum id="pagenum_91">91</pagenum><sent id="id_451">La « boîte à outils » mise à disposition par le gouvernement en direction des élus locaux</sent></h3>
+						<p><sent id="id_452">Elle est disponible à l’adresse:</sent></p>
+						<p><a external="true" href="https://c37g5.r.a.d.sendibm1.com/mk/cl/f/sh/SMK1E8tHeG7uihVptWKt7ntCGukI/XfzlEX8eNZVk"><sent id="id_453">https://www.info.gouv.fr/accessibilite/ameliorer-l-accessibilite-en-tant-qu-elu-local</sent></a>
+						</p>
+						<p><sent id="id_454">À destination des élus (pas uniquement ceux chargés du handicap), ces pages regroupent des rappels des textes législatifs, des liens vers de multiples ressources, ainsi que des exemples de bonnes pratiques.</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_92">92</pagenum><sent id="id_455">Les fiches du CEREMA</sent></h3>
+						<p><sent id="id_456">(Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement).</sent></p>
+						<p>
+							<sent id="id_457">Sur cette page, 5 fiches téléchargeables couvrent tous les domaines de l’accessibilité: les essentiels de l’accessibilité, se déplacer, accéder et être accueilli, comprendre, participer.</sent>
+							<sent id="id_458">En complément, d’autres ressources (référentiels, textes officiels, ateliers, comptes-rendus, plate-forme documentaire…) permettent d’affiner et d’approfondir les besoins et les solutions possibles.</sent>
+						</p>
+						<p><sent id="id_459">L’adresse: <a external="true" href="https://c37g5.r.a.d.sendibm1.com/mk/cl/f/sh/SMK1E8tHeGEmAqKn4gUNDdBwFDKY/7Re1CdYNnUxo">https://www.cerema.fr/fr/actualites/elus-locaux-accessibilite-referentiel-connaissance</a></sent>
+						</p>
+						<p><sent id="id_460">Au-delà de l’accessibilité, ce site regorge d’informations intéressantes relatives à l’aménagement du territoire.</sent></p>
+					</level3>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_93">93</pagenum>
+						<sent id="id_461">Opinion:</sent>
+						<sent id="id_462">« Paiements numériques, quand l’innovation technologique devient un facteur d’exclusion »</sent>
+					</h2>
+					<p><sent id="id_463">par Manuel Pereira</sent></p>
+					<p><sent id="id_464">NDLR: cet article, rédigé par Manuel Pereira (responsable du pôle accessibilité Numérique de l’AVH), a été publié le 29 mars dernier sur le site <a external="true" href="http://www.latribune.fr">www.latribune.fr</a> par le journaliste Benjamin Genet.</sent>
+					</p>
+					<p>
+						<sent id="id_465">Dans une économie de plus en plus numérisée, où chaque geste de consommation passe par une interface, un terminal ou une application, l’accessibilité n’est pas une option, c’est un droit.</sent>
+						<sent id="id_466">Pourtant, en 2026, des milliers de personnes en situation de handicap visuel sont encore empêchées d’effectuer un acte aussi simple et quotidien que…</sent>
+						<sent id="id_467">payer.</sent>
+					</p>
+					<p>
+						<sent id="id_468">À l’occasion du Sommet Cartes Bancaires fin mars, l’association Valentin Haüy renouvelle son engagement auprès des acteurs bancaires, des industriels et des éditeurs de solutions de paiement pour rappeler une évidence: les dispositifs de paiement et de services bancaires doivent être accessibles à tous.</sent>
+						<sent id="id_469">L’heure est venue d’avancer concrètement: l’accessibilité doit faire partie intégrante de la qualité d’un service de paiement.</sent>
+					</p>
+					<p>
+						<sent id="id_470">Les terminaux de paiement électronique (TPE), les applications de paiement en ligne, les distributeurs automatiques de billets (DAB) ou encore les guichets automatiques bancaires (GAB) ont connu ces dernières années une transformation rapide.</sent>
+						<pagenum id="pagenum_94">94</pagenum><sent id="id_471">Par exemple, les TPE sont amenés à évoluer vers des écrans tactiles, les sites d’e-commerce se multiplient.</sent>
+					</p>
+					<p><sent id="id_472">Si l’innovation est bienvenue, elle est trop souvent réalisée au détriment des personnes aveugles et malvoyantes.</sent></p>
+					<p>
+						<sent id="id_473">Aujourd’hui encore, lorsqu’un TPE n’offre ni repères tactiles ni guidage vocal – comme c’est souvent le cas avec les écrans tactiles entièrement lisses – certaines personnes aveugles ou malvoyantes sont contraintes trop souvent de révéler leur code confidentiel à un tiers, de renoncer à un achat ou de devoir attendre une aide extérieure pour pouvoir payer.</sent>
+						<sent id="id_474">De même, lorsqu’une application de paiement en ligne n’est pas accessible, c’est le parcours d’achat d’un déficient visuel qui s’arrête.</sent>
+					</p>
+					<level3>
+						<h3><pagenum id="pagenum_95">95</pagenum><sent id="id_475">L’innovation ne peut pas se faire au détriment de l’accessibilité</sent></h3>
+						<p>
+							<sent id="id_476">Pourtant, depuis 2025, l’European Accessibility Act (EAA) impose des exigences fortes concernant l’accessibilité d’une large gamme de produits et services dont les TPE et les sites d’e-commerce.</sent>
+							<sent id="id_477">L’objectif européen est clair: harmoniser les standards, mettre fin aux disparités, et garantir que chaque citoyen puisse utiliser les outils essentiels à sa vie quotidienne.</sent>
+						</p>
+						<p><sent id="id_478">Cette directive européenne impose des interfaces en ligne perceptibles et utilisables sans vision, des parcours de paiement clairs et cohérents, des terminaux physiquement manipulables par tous et l’intégration de personnes en situation de handicap dès les phases de conception.</sent></p>
+						<p>
+							<sent id="id_479">Il ne s’agit plus d’une bonne pratique mais d’une obligation légale.</sent>
+							<sent id="id_480">Les industriels et les éditeurs de solutions de paiement qui s’y engagent aujourd’hui prennent une longueur d’avance.</sent>
+						</p>
+						<p>
+							<sent id="id_481">L’association Valentin Haüy joue depuis des décennies un rôle de référence dans l’évaluation et l’amélioration de l’accessibilité.</sent>
+							<sent id="id_482">À travers son Centre d’Évaluation et de Recherche sur les Technologies pour les Aveugles et les Malvoyants (CERTAM), elle teste, analyse et accompagne les industriels et les éditeurs de solutions de paiement pour rendre leurs solutions matérielles et logicielles - des TPE aux DAB et GAB - réellement utilisables par les personnes en situation de handicap visuel.</sent>
+						</p>
+					</level3>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_96">96</pagenum><sent id="id_483">Nouvelles technologies: nouvelle version du logiciel Guideconnect</sent></h1>
+				<p><sent id="id_484">Extrait de la fiche d’évaluation publiée par le CERTAM, consultable sur le site <a external="true" href="https://www.avh.asso.fr/implantations/certam/">https://www.avh.asso.fr/implantations/certam/</a></sent>
+				</p>
+				<level2>
+					<h2><pagenum id="pagenum_97">97</pagenum><sent id="id_485">Présentation</sent></h2>
+					<p>
+						<sent id="id_486">Successeur du logiciel Guide, GuideConnect est une solution qui propose un ensemble d’applications et de fonctionnalités prévues pour des usages domestiques.</sent>
+						<sent id="id_487">Avec une interface utilisateur à l’affichage adapté et des contenus vocalisés pour répondre aux besoins des personnes aveugles ou malvoyantes, les applications proposées sont présentées de manière simple et épurée avec des fonctionnalités limitées au strict nécessaire mais qui conservent cependant l’essentiel pour échanger de l’information avec un entourage informatisé.</sent>
+						<sent id="id_488">Conçu pour le système d’exploitation Windows 10 et 11, GuideConnect est compatible avec les interfaces tactiles.</sent>
+						<sent id="id_489">Enfin pour en simplifier davantage son usage les saisies textuelles peuvent être réalisées par dictée vocale et une télécommande dédiée est disponible en option.</sent>
+					</p>
+					<p><sent id="id_490">Version actuelle: 1.25</sent></p>
+					<p><sent id="id_491">Prix: 729 €</sent></p>
+					<p>
+						<pagenum id="pagenum_98">98</pagenum><sent id="id_492">Fabricant:</sent>
+						<sent id="id_493">Dolphin Computer Access Ltd</sent>
+					</p>
+					<p>
+						<sent id="id_494">Distributeur:</sent>
+						<sent id="id_495">CECIAA.</sent>
+					</p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_99">99</pagenum><sent id="id_496">Principales fonctionnalités</sent></h2>
+					<list start="71" type="ol">
+						<li><p><sent id="id_497">-Lancement automatique de l'application au démarrage de l'ordinateur,</sent></p>
+						</li>
+						<li>
+							<p>
+								<sent id="id_498">-Gestion simplifiée des principaux usages informatiques:</sent>
+								<sent id="id_499">E-Mail, rédaction de documents, numérisation, lecture de livres audio, etc.,</sent>
+							</p>
+						</li>
+						<li><p><sent id="id_500">-Utilisation par clavier physique, souris, gestuelles tactiles, télécommande,</sent></p>
+						</li>
+						<li><p><sent id="id_501">-Saisies textuelles par dictée vocale,</sent></p>
+						</li>
+						<li><p><sent id="id_502">-Adaptation de l'affichage aux capacités visuelles des personnes malvoyantes,</sent></p>
+						</li>
+						<li><p><sent id="id_503">-Vocalisation complète des applications,</sent></p>
+						</li>
+						<li><p><sent id="id_504">-Menu d'aide et menu d'action contextuels.</sent></p>
+						</li>
+					</list>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_100">100</pagenum><sent id="id_505">Remarques</sent></h2>
+					<list start="78" type="ol">
+						<li><p><sent id="id_506">-L’application « Appel vidéo » nécessite la création d’un compte Dolphin sur le site web du fabriquant;</sent></p>
+						</li>
+						<li><p><sent id="id_507">-Une version d’évaluation de 30 jours est disponible par téléchargement.</sent></p>
+						</li>
+						<li><p><sent id="id_508">-L’achat d’une licence donne droit à une activation par internet ou un code de déverrouillage pour activer le produit sans nécessiter sa réinstallation;</sent></p>
+						</li>
+						<li>
+							<p>
+								<sent id="id_509">-Les mises à jour et l’accès aux appels vidéo sont inclus dans le prix d’achat du logiciel pour la première année.</sent>
+								<sent id="id_510">Ensuite, une maintenance supplémentaire d’un an est proposée au prix de 150 €.</sent>
+							</p>
+						</li>
+					</list>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_101">101</pagenum><sent id="id_511">Points forts</sent></h2>
+					<list start="82" type="ol">
+						<li>
+							<p>
+								<sent id="id_512">-Utilisation possible sur divers systèmes:</sent>
+								<pagenum id="pagenum_102">102</pagenum><sent id="id_513">PC fixe ou portable, tablette ou, associé à un mini-PC, un téléviseur</sent>
+							</p>
+						</li>
+						<li><p><sent id="id_514">-Multiplicité des interactions possibles: clavier physique, gestuelles tactiles, télécommande dédiée,</sent></p>
+						</li>
+						<li><p><sent id="id_515">-Vocalisation, agrandissement, affichage bien adapté et qualitatif,</sent></p>
+						</li>
+						<li><p><sent id="id_516">-Pilotage et raccourcis-clavier complets et faciles à mémoriser,</sent></p>
+						</li>
+						<li><p><sent id="id_517">-En environnement sonore adapté, les saisies textuelles par la dictée vocale.</sent></p>
+						</li>
+					</list>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_103">103</pagenum><sent id="id_518">Points faibles</sent></h2>
+					<list start="87" type="ol">
+						<li><p><sent id="id_519">-Quelques messages audios ne sont pas traduits,</sent></p>
+						</li>
+						<li><p><sent id="id_520">-Absence de détection automatique des colonnes avec la fonction OCR de l’application « Scanner et Caméra »,</sent></p>
+						</li>
+						<li><p><sent id="id_521">-La vitesse de lecture des contenus externes comme les livres Daisy ou les Podcasts n’est pas modifiable,</sent></p>
+						</li>
+						<li><p><sent id="id_522">-Avec la calculatrice, si le point est utilisé comme séparateur décimal au lieu de la virgule, un résultat erroné est donné à la place d’un éventuel message d’erreur.</sent></p>
+						</li>
+					</list>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_104">104</pagenum><sent id="id_523">L'avis du CERTAM</sent></h2>
+					<p><sent id="id_524">La note du CERTAM: 4 sur 5</sent></p>
+					<p><sent id="id_525">Bien conçue pour les personnes malvoyantes, notamment celles ayant subi une perte de vision tardive et souvent rebutées par un apprentissage informatique adapté long et complexe, GuideConnect est une application simple qui couvre l’essentiel des besoins liés à un usage personnel de l’informatique.</sent></p>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_105">105</pagenum>
+					<sent id="id_526">Archives du Louis Braille:</sent>
+					<sent id="id_527">Un aveugle Prix Nobel</sent>
+				</h1>
+				<p><sent id="id_528">Le Louis Braille</sent></p>
+				<p><sent id="id_529">Mars 1992 – N° C102</sent></p>
+				<p><sent id="id_530">(Pages 68 à 75)</sent></p>
+				<p>
+					<sent id="id_531">Quand l’obscurité descend sur l’océan, celle-ci est percée par les phares de Gustav Dalen.</sent>
+					<sent id="id_532">C’est seulement l’aube qui éteint les milliers et les milliers de phares dans le monde entier.</sent>
+				</p>
+				<p>
+					<sent id="id_533">Fils de paysan qui devint ingénieur et inventeur, Gustav Dalen fut un homme remarquable, un génie.</sent>
+					<sent id="id_534">À l’automne de la même année où il se vit décerner le Prix Nobel, il perdit la vue dans un accident.</sent>
+				</p>
+				<p>
+					<pagenum id="pagenum_106">106</pagenum><sent id="id_535">Dalen naquit le 30 novembre 1869 dans une petite ferme à Stenstorp, dans le Västergötland, au sud de la Suède.</sent>
+					<sent id="id_536">Il devait devenir cultivateur comme son père et prendre plus tard la ferme.</sent>
+					<sent id="id_537">Or, il était plutôt pratique et plein d’esprit d’invention.</sent>
+					<sent id="id_538">Carl de Laval, célèbre inventeur du séparateur, l’encouragea un jour à tirer profit de ses talents.</sent>
+					<sent id="id_539">Cette suggestion, ainsi que le fait que sa fiancée ne voulait pas épouser un petit paysan, amenèrent Gustav Dalen à faire des études, d’abord à l’École Supérieure de Technologie de Göteborg, puis en Suisse.</sent>
+				</p>
+				<p>
+					<sent id="id_540">Ses études achevées, il trouva un emploi à l’Ab Gas Accumulator à Stockholm, connue aujourd’hui sous le sigle AGA.</sent>
+					<sent id="id_541">Le travail qu’il y faisait conduisit à la conclusion que l’acétylène était un carburant idéal pour les phares.</sent>
+					<sent id="id_542">Mais l’acétylène était dangereux dans son utilisation et, en même temps, cher.</sent>
+				</p>
+				<p>
+					<sent id="id_543">Après avoir essayé pendant un certain temps un feu continu, Dalen fit sa première invention importante: un phare émettant à intervalles réguliers des signaux lumineux constamment répétés.</sent>
+					<sent id="id_544">Il expérimenta ce système pendant six mois.</sent>
+					<sent id="id_545">Finalement, il essaya secrètement dans son appartement.</sent>
+					<sent id="id_546">Là il faisait fonctionner cet appareil pendant des semaines avant d’oser le présenter aux autres.</sent>
+					<sent id="id_547">L’appareil était d’une conception vraiment géniale: il amenait des chocs de gaz de courte durée à une source de lumière permanente laquelle réagissait avec une série d’éclairs intermittents mais intenses.</sent>
+				</p>
+				<p>
+					<sent id="id_548">Ce nouveau phare intermittent nécessitait seulement le dixième de la quantité de carburant qui était nécessaire à un phare allumé constamment à l’acétylène et que l’on pouvait, en plus, confondre avec une lumière venant de la côte, à cause de son émission continue.</sent>
+					<sent id="id_549">En peu d’années, le phare intermittent était reconnu dans le monde entier.</sent>
+					<sent id="id_550">Néanmoins, Dalen n’en était pas tout à fait content.</sent>
+					<sent id="id_551">Pourquoi le phare devait-il gaspiller du carburant pour le feu clignotant au grand jour.</sent>
+					<sent id="id_552">Il eut vite l’idée dont il se promettait de trouver la solution du problème: le lever et le coucher du soleil devait allumer et éteindre les phares.</sent>
+				</p>
+				<p>
+					<pagenum id="pagenum_107">107</pagenum><sent id="id_553">Il construisit une soupape commandée par le soleil.</sent>
+					<sent id="id_554">Dalen savait que les objets sombres absorbent la chaleur et que les corps plans ou brillants reflètent la lumière et la chaleur.</sent>
+					<sent id="id_555">C’est la raison pour laquelle les objets sombres s’échauffent quand ils sont éclairés, et les métaux se dilatent à la chaleur.</sent>
+					<sent id="id_556">Pourquoi donc ne pas combiner ces deux propriétés?</sent>
+				</p>
+				<p>
+					<sent id="id_557">Dalen plaça un bâton de cuivre noirci de suie entre trois bâtons polis et brillants.</sent>
+					<sent id="id_558">Le bout inférieur du bâton de cuivre reposait sur une soupape à gaz.</sent>
+					<sent id="id_559">Dès que le soleil se levait à l’horizon, la chaleur dilatait le bâton de cuivre, la soupape se fermait et le rayon de lumière du phare s’éteignait.</sent>
+					<sent id="id_560">Le soir, le bâton se rétrécissait tout en incitant la soupape à s’ouvrir, ce qui remettait le phare en service.</sent>
+				</p>
+				<p>
+					<sent id="id_561">La soupape solaire était si sensible qu’elle fonctionnait impeccablement même par ciel couvert, parce que la lumière faible traversant les nuages était suffisante pour son fonctionnement.</sent>
+					<sent id="id_562">L’invention suscita l’étonnement des experts, partout dans le monde.</sent>
+					<sent id="id_563">Le célèbre Edison disait:</sent>
+					<sent id="id_564">« Cela ne peut pas marcher », et l’Office des Brevets allemand qualifia l’invention d’"impossible" et refusa à Dalen le droit d’obtenir un brevet.</sent>
+					<sent id="id_565">Or, la soupape solaire fonctionnait.</sent>
+					<sent id="id_566">La consommation de gaz dans les phares de Dalen baissa de 50%.</sent>
+					<sent id="id_567">La première soupape solaire fut montée fin juin 1907, dans un phare situé dans les îlots, au large de Stockholm et pouvait être utilisée sans entretien pendant toute une année.</sent>
+				</p>
+				<p>
+					<sent id="id_568">Vint l’année 1912, l’année de l’accident qui fit de Gustav Dalen un aveugle.</sent>
+					<sent id="id_569">On était en train d’expérimenter dans une carrière, la sûreté d’un nouveau type de récipient de gaz, chauffé à feu ouvert.</sent>
+					<sent id="id_570">Dalen surveillait les appareils de mesure, à l’abri de quelques récifs.</sent>
+					<pagenum id="pagenum_108">108</pagenum><sent id="id_571">Quelque chose cependant n’était pas en ordre dans le dernier récipient.</sent>
+					<sent id="id_572">L’appareil de mesure indiquait une chute de pression.</sent>
+					<sent id="id_573">Dalen attendit une demi-heure, puis s’avança pour voir le récipient quand celui-ci explosa subitement, le gaz chaud se déversant sur Dalen.</sent>
+					<sent id="id_574">Ses assistants réussirent à étouffer de leurs mains nues le feu répandu sur les vêtements de Dalen, mais ses yeux ne purent être sauvés.</sent>
+					<sent id="id_575">Pas même son frère Albin, à l’époque l’un des ophtalmologues les plus éminents de Suède, ne put lui venir en aide, et Gustav Dalen demeura aveugle pour le reste de sa vie.</sent>
+					<sent id="id_576">Quelques semaines seulement après l’accident, il apprenait que le Prix Nobel de physique lui était décerné.</sent>
+					<sent id="id_577">Mais il était trop faible et trop épuisé pour participer lui-même à la cérémonie de remise du prix et de s’en réjouir, à ce moment-là.</sent>
+				</p>
+				<p>
+					<sent id="id_578">Rétabli après l’accident, Dalen a continué son travail et dirigé avec succès son entreprise pendant presque vingt-cinq ans, malgré la perte de la vue.</sent>
+					<sent id="id_579">Dans les années qui suivirent, il fit plus de cent nouvelles inventions, en coopération avec ses collaborateurs.</sent>
+					<sent id="id_580">Il aimait voyager, également après être devenu aveugle.</sent>
+					<sent id="id_581">En 1927, l’un de ses voyages le conduisit en Égypte.</sent>
+					<sent id="id_582">Ses inventions étaient, dans une large mesure, « nées », en route.</sent>
+					<sent id="id_583">Ainsi l’idée du fameux fourneau de cuisine AGA, par exemple, lui était venue quand il était allé en Autriche.</sent>
+					<sent id="id_584">C’était sa dernière invention.</sent>
+				</p>
+				<p>
+					<sent id="id_585">Gustav Dalen avait en ce qui concerne les chiffres une mémoire incroyable, qui lui rendait de bons services, vu sa cécité.</sent>
+					<sent id="id_586">Il savait par cœur un très grand nombre de numéros de téléphone, et il arrivait très rarement que quelqu’un doive consulter à sa place l’annuaire du téléphone.</sent>
+					<sent id="id_587">Il était Conseiller municipal.</sent>
+					<sent id="id_588">Sa femme lui lisait souvent, à haute voix, les chiffres du budget; il les retenait et pouvait sans problème prendre part aux débats du Conseil.</sent>
+				</p>
+				<p>
+					<pagenum id="pagenum_109">109</pagenum><sent id="id_589">Gustav Dalen mourut du cancer en décembre 1937. Dans les jours qui suivirent la nouvelle de sa mort, les bateaux de toutes les nations qui, entrant dans le port de Stockholm ou le quittant, passaient devant l’usine AGA, mettaient leurs drapeaux en berne.</sent>
+					<sent id="id_590">Par ce geste, les marins du monde entier exprimaient leur respect à cet homme qui avait rendu les mers plus sûres pour la navigation et qui avait utilisé le soleil pour indiquer le chemin dans l’obscurité.</sent>
+				</p>
+				<p><sent id="id_591">Extrait de « la revue européenne des aveugles »</sent></p>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_110">110</pagenum><sent id="id_592">Savoirs: les personnes nées aveugles seraient immunisées contre ce trouble mental, et la science peine à l'expliquer</sent></h1>
+				<p>
+					<sent id="id_593">Auteur:</sent>
+					<sent id="id_594">Nina Parage</sent>
+				</p>
+				<p><sent id="id_595">Lu sur le site psychologie.com, le 31 mars 2026</sent></p>
+				<p><sent id="id_596">NDLR: précédemment, nous avons déjà évoqué les facultés de plasticité du cerveau, qui s’adapte aux circonstances, les zones normalement dédiées à une fonction pouvant être « reconverties » pour un autre usage; cette étude apporte un nouvel éclairage dans ce sens.</sent></p>
+				<level2>
+					<h2><pagenum id="pagenum_111">111</pagenum><sent id="id_597">Présentation</sent></h2>
+					<p>
+						<sent id="id_598">Des chercheurs mettent en lumière un phénomène encore mal compris: les personnes nées aveugles semblent presque totalement épargnées par ce trouble psychique.</sent>
+						<sent id="id_599">Une énigme scientifique qui pourrait bien changer notre compréhension du cerveau.</sent>
+						<sent id="id_600">Comment l'expliquer?</sent>
+					</p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_112">112</pagenum><sent id="id_601">En bref</sent></h2>
+					<p><sent id="id_602">Les cas de schizophrénie chez les personnes aveugles de naissance sont quasi inexistants, selon plusieurs décennies de données.</sent></p>
+					<p><sent id="id_603">Le cerveau des aveugles congénitaux se réorganise différemment, ce qui pourrait renforcer certains mécanismes cognitifs.</sent></p>
+					<p><sent id="id_604">L’absence de vision limiterait les erreurs de perception à l’origine des hallucinations.</sent></p>
+					<p>
+						<sent id="id_605">Elle toucherait près de 1% de la population mondiale, et environ 600 000 personnes en France.</sent>
+						<sent id="id_606">La schizophrénie, maladie psychique chronique complexe se manifestant par une perception perturbée de la réalité, des hallucinations et un isolement social, est relativement documentée.</sent>
+						<sent id="id_607">Pour autant, les scientifiques sont loin d’avoir fait le tour du sujet!</sent>
+					</p>
+					<p><sent id="id_608">Une question reste encore en suspens: pourquoi les personnes nées aveugles semblent-elles immunisées contre cette maladie mentale?</sent></p>
+					<p><sent id="id_609">L’étude publiée dans Schizophrenia Bulletin par les chercheurs Thomas A. Pollak et Philip R. Corlett ont tenté de résoudre le mystère.</sent></p>
+					<p>
+						<pagenum id="pagenum_113">113</pagenum><sent id="id_610">Pour ce faire, les auteurs passent en revue plusieurs décennies de données cliniques et épidémiologiques.</sent>
+						<sent id="id_611">Le constat est clair: malgré l’existence de millions de personnes concernées dans le monde, il n’existe pratiquement aucun cas documenté de schizophrénie chez des individus atteints de cécité congénitale.</sent>
+						<sent id="id_612">Un phénomène suffisamment robuste pour intriguer la communauté scientifique, même si certains chercheurs appellent à la prudence en raison du faible nombre de cas étudiés.</sent>
+					</p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_114">114</pagenum><sent id="id_613">Un cerveau qui se développe autrement dès la naissance</sent></h2>
+					<p>
+						<sent id="id_614">Une première explication peut résider dans la façon dont la construction du cerveau diffère entre une personne malvoyante et une personne voyante.</sent>
+						<sent id="id_615">En effet, en fonction des cas, la construction cérébrale ne se développe pas du tout de la même manière.</sent>
+					</p>
+					<p>
+						<sent id="id_616">Du côté des personnes nées aveugles, le cerveau ne reste pas “en attente” de stimulation visuelle: il se réorganise profondément.</sent>
+						<sent id="id_617">Les zones habituellement dédiées à la vision, notamment le cortex occipital, sont mobilisées pour traiter d’autres informations (auditives, tactiles, voire langagières), comme le soulignent différentes études.</sent>
+						<sent id="id_618">Cette plasticité cérébrale précoce modifie durablement la manière dont les perceptions sont intégrées et interprétées.</sent>
+					</p>
+					<p>
+						<sent id="id_619">Or, la schizophrénie est souvent associée à des troubles de l’intégration sensorielle et à une mauvaise hiérarchisation des informations perçues.</sent>
+						<sent id="id_620">L’hypothèse avancée par les chercheurs est que ce recâblage du cerveau chez les aveugles de naissance renforcerait certains mécanismes de contrôle cognitif.</sent>
+						<sent id="id_621">En clair, leur cerveau serait mieux équipé pour distinguer ce qui relève de la perception réelle et ce qui pourrait être une construction interne, contournant alors un point central dans l’apparition des hallucinations.</sent>
+					</p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_115">115</pagenum><sent id="id_622">Absence de vision: une protection contre les hallucinations?</sent></h2>
+					<p><sent id="id_623">Autre piste majeure: le rôle spécifique de la vision dans la schizophrénie.</sent></p>
+					<p>
+						<sent id="id_624">Chez les personnes voyantes, une grande partie des symptômes (notamment les hallucinations) s’appuie sur des processus visuels et sur la manière dont le cerveau anticipe et interprète le monde.</sent>
+						<sent id="id_625">Ce système prédictif peut parfois dérailler, produisant des perceptions erronées mais vécues comme réelles.</sent>
+					</p>
+					<p>
+						<sent id="id_626">Chez les personnes aveugles de naissance, ce système fonctionne différemment.</sent>
+						<sent id="id_627">Privé d’images mentales visuelles, le cerveau s’appuie davantage sur des informations concrètes issues du toucher ou de l’audition, généralement plus fiables et moins sujettes à interprétation ambiguë.</sent>
+					</p>
+					<p><sent id="id_628">Résultat: les mécanismes cognitifs impliqués dans les hallucinations schizophréniques auraient moins de prise, réduisant drastiquement (voire annulant) le risque de développer ce trouble.</sent></p>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_116">116</pagenum><sent id="id_629">Culture et loisirs</sent></h1>
+				<level2>
+					<h2><pagenum id="pagenum_117">117</pagenum><sent id="id_630">Venez assister à la finale du concours Tous Éloquents</sent></h2>
+					<p><sent id="id_631">Au début, ils étaient 65, sur scène ils ne seront plus que 6.</sent></p>
+					<p><pagenum id="pagenum_118">118</pagenum><sent id="id_632">Le 9 juin 2026, sur la scène mythique du théâtre Mogador, vous découvrirez six finalistes extraordinaires.</sent></p>
+					<p>
+						<sent id="id_633">Pendant 3 mois, ils ont suivi des ateliers adaptés et un coaching individuel pour préparer un moment exceptionnel.</sent>
+						<sent id="id_634">Ils sont en situation de handicap (troubles du développement intellectuel, bégaiement, aphasie, déficience visuelle, surdité oralisante, autisme)…</sent>
+						<sent id="id_635">et ils montent sur scène pour faire entendre leur voix et briser les stéréotypes sur le handicap.</sent>
+					</p>
+					<p>
+						<sent id="id_636">Leurs discours seront émouvants, drôles, puissants, inattendus.</sent>
+						<sent id="id_637">Et ils vous prouveront une chose essentielle: leur différence n’est pas un frein, mais une véritable force.</sent>
+					</p>
+					<p>
+						<sent id="id_638">Une soirée 100% accessible:</sent>
+						<sent id="id_639">Accessibilité PMR, audiodescription, sous-titrage en direct, langue des signes, tout le monde pourra assister à cette soirée exceptionnelle.</sent>
+					</p>
+					<p><sent id="id_640">Informations pratiques:</sent></p>
+					<p><sent id="id_641">Date et heure: 9 juin 2026 - 20h</sent></p>
+					<p xml:lang="pt-BR">
+						<sent id="id_642">Lieu:</sent>
+						<sent id="id_643">Théâtre Mogador (25 rue de Mogador – 75009 Paris)</sent>
+					</p>
+					<p><sent id="id_644">Événement gratuit, inscription obligatoire sur le site</sent></p>
+					<p><a external="true" href="http://www.eventbrite.fr/"><sent id="id_645">http://www.eventbrite.fr/</sent></a>
+					</p>
+					<p><sent id="id_646">en utilisant le formulaire de recherche pour trouver l’événement.</sent></p>
+					<level3>
+						<h3><pagenum id="pagenum_119">119</pagenum><sent id="id_647">Pour en savoir plus sur ce concours</sent></h3>
+						<p>
+							<sent id="id_648">« Tous Éloquents » est organisé par l’association Éloquence de la Différence qui a pour slogan:</sent>
+							<sent id="id_649">« Réinventer l’éloquence pour accepter la différence. »</sent>
+						</p>
+						<p><sent id="id_650">Mounah (président fondateur de l’association) a grandi avec 5 troubles dont un bégaiement sévère et un autisme.</sent></p>
+						<p><pagenum id="pagenum_120">120</pagenum><sent id="id_651">En 2014, à 21 ans, il décide contre toute attente de s’inscrire au concours d’éloquence de son école de commerce.</sent> </p>
+						<p><sent id="id_652">Cette expérience crée un déclic: accepter son handicap pour s’accepter soi-même et le faire accepter aux autres.</sent></p>
+						<p><sent id="id_653">En 2019, en parallèle de son travail de consultant en IA, il crée le premier concours d’éloquence du Bégaiement.</sent></p>
+						<p><sent id="id_654">En 2022, Éloquence du Bégaiement s’étend sur tout le territoire, s’ouvre à d’autres handicaps et devient Éloquence de la Différence.</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_121">121</pagenum><sent id="id_655">Contacts</sent></h3>
+						<p><sent id="id_656">Pour en savoir plus et (pourquoi pas) vous inscrire au prochain concours:</sent></p>
+						<p><sent id="id_657">L'Éloquence de la Différence</sent></p>
+						<p><sent id="id_658">33 rue du Sergent Bauchat 75012 Paris</sent></p>
+						<p><sent id="id_659">Courriel: <a external="true" href="mailto:communication@eqdifference.org">communication@eqdifference.org</a></sent>
+						</p>
+						<p><sent id="id_660">Site internet: <a external="true" href="http://www.eqdifference.org">www.eqdifference.org</a></sent>
+						</p>
+						<p><sent id="id_661">(formulaire de contact en ligne).</sent></p>
+					</level3>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_122">122</pagenum>
+						<sent id="id_662">Exposition:</sent>
+						<sent id="id_663">L'aventure du braille, deux siècles d'innovations</sent>
+					</h2>
+					<p>
+						<sent id="id_664">NDLR: une bonne idée de sortie, à organiser en famille, entre amis, en groupe.</sent>
+						<sent id="id_665">Pour en savoir plus sur les pôles Lire Autrement de la ville de Paris, lisez l’article qui suit, qui leur est consacré.</sent>
+					</p>
+					<p><sent id="id_666">Du mardi 12 mai au dimanche 28 juin 2026</sent></p>
+					<p><sent id="id_667">Exposition conçue par le Pôle Lire Autrement de la médiathèque Marguerite Duras, en partenariat avec l'INSEI (Institut National Supérieur de Formation et de recherche pour l’Éducation Inclusive) et proposée dans le cadre du Mois parisien du handicap.</sent></p>
+					<level3>
+						<h3><pagenum id="pagenum_123">123</pagenum><sent id="id_668">Présentation</sent></h3>
+						<p>
+							<sent id="id_669">Cette exposition revient sur l'invention par un jeune garçon de 15 ans, Louis Braille, d'un procédé génial pour transformer lettres et chiffres en un système de points en relief, faciles à reconnaître par le toucher.</sent>
+							<sent id="id_670">Louis Braille a ainsi transformé la vie de nombreuses personnes aveugles à travers le monde.</sent>
+							<sent id="id_671">Ainsi, ceux qui étaient trop souvent exclus de la société et tenus à l’écart des nombreuses connaissances accessibles par la lecture, ont pu découvrir les livres, accéder à l’apprentissage, étendre leur culture ou composer de la musique.</sent>
+						</p>
+						<p><sent id="id_672">De la tablette à poinçon aux plages braille électroniques, cette exposition retrace deux siècles d’inventions et de développements du braille.</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_124">124</pagenum><sent id="id_673">Informations pratiques</sent></h3>
+						<p><pagenum id="pagenum_125">125</pagenum><sent id="id_674">Lieu:</sent></p>
+						<p><sent id="id_675">Médiathèque Marguerite Duras,</sent></p>
+						<p><sent id="id_676">115, rue de Bagnolet, Paris 20<sup>e</sup></sent>
+						</p>
+						<p><sent id="id_677">Tél: 01 55 25 49 10</sent></p>
+						<p><sent id="id_678">Courriel: mediatheque.marguerite-duras@paris.fr</sent></p>
+						<p><sent id="id_679">Entrée gratuite.</sent></p>
+						<p><sent id="id_680">Public: enfants, jeunes et adultes</sent></p>
+						<p><sent id="id_681">Site internet de l’INSEI:</sent></p>
+						<p><a external="true" href="https://www.insei.fr/"><sent id="id_682">https://www.insei.fr/</sent></a>
+						</p>
+					</level3>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_126">126</pagenum><sent id="id_683">Les pôles Lire Autrement à Paris</sent></h2>
+					<p>
+						<sent id="id_684">De nombreuses bibliothèques parisiennes proposent des livres en gros caractères et des livres sonores pour le public déficient visuel.</sent>
+						<sent id="id_685">Plus spécifiquement, les médiathèques Marguerite Duras (20<sup>e</sup>) et Marguerite Yourcenar (15<sup>e</sup> ) proposent, au sein de leur Pôle Lire Autrement, des services spécifiques aux déficients visuels</sent>
+					</p>
+					<level3>
+						<h3><pagenum id="pagenum_127">127</pagenum><sent id="id_686">Des collections adaptées</sent></h3>
+						<list start="91" type="ol">
+							<li><p><sent id="id_687">-Des livres audio,</sent></p>
+							</li>
+							<li><p><sent id="id_688">-Des livres audio Daisy,</sent></p>
+							</li>
+							<li><p><sent id="id_689">-Des DVD avec audiodescription,</sent></p>
+							</li>
+							<li><p><sent id="id_690">-Des livres en gros caractères,</sent></p>
+							</li>
+							<li><p><sent id="id_691">-Des livres tactiles et braille jeunesse,</sent></p>
+							</li>
+							<li><p><sent id="id_692">-Des documents tactiles pour adultes, majoritairement dans le domaine des arts.</sent></p>
+							</li>
+						</list>
+						<p><sent id="id_693">À noter: pour les personnes déficientes visuelles, sur présentation d’un justificatif du handicap, les emprunts de documents sont gratuits dans les bibliothèques.</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_128">128</pagenum><sent id="id_694">Les services des Pôles Lire Autrement</sent></h3>
+						<p>
+							<pagenum id="pagenum_129">129</pagenum><sent id="id_695">Les médiathèques Marguerite Duras et Marguerite Yourcenar offrent un espace « Lire Autrement » au service des déficients visuels.</sent>
+							<sent id="id_696">Les bibliothécaires vous y réservent un accueil personnalisé: ils sont à votre disposition pour vous guider et vous conseiller dans les rayons.</sent>
+							<sent id="id_697">Sur demande, ils peuvent vous accompagner depuis la station de métro ou l’arrêt de bus jusqu’à la bibliothèque.</sent>
+						</p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_130">130</pagenum><sent id="id_698">Les outils</sent></h3>
+						<p><sent id="id_699">Elles proposent également une palette d’outils informatiques adaptés:</sent></p>
+						<list start="97" type="ol">
+							<li><p><sent id="id_700">-Un télé-agrandisseur permettant de régler la luminosité, la couleur et la taille d’un document</sent></p>
+							</li>
+							<li><p><sent id="id_701">-La possibilité d'emprunter des lecteurs DAISY</sent></p>
+							</li>
+							<li><p><sent id="id_702">-Des tablettes</sent></p>
+							</li>
+						</list>
+						<p><sent id="id_703">Des bibliothécaires vous accompagnent dans la découverte de ces outils, sur rendez-vous.</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_131">131</pagenum><sent id="id_704">Les animations</sent></h3>
+						<p><sent id="id_705">Ces 2 médiathèques organisent également de nombreuses manifestations pour tous les âges, la plupart sont accessibles: des heures du conte, des ateliers multimédia des heures d’écoute musicale, des cafés littéraires, des conférences et des débats....</sent></p>
+						<p><sent id="id_706">Certaines activités sont spécifiquement conçues pour les aveugles et les malvoyants: conférences et ateliers multi sensoriels, accueil individualisé autour des outils multimédias…</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_132">132</pagenum><sent id="id_707">Coordonnées</sent></h3>
+						<p><sent id="id_708">Médiathèque Marguerite Yourcenar</sent> </p>
+						<p><sent id="id_709">41 rue d’Alleray 75015 Paris</sent> </p>
+						<p><sent id="id_710">tél.: 01 45 30 71 41</sent></p>
+						<p><sent id="id_711">courriel: <a external="true" href="file:///D:/Les%20aventuriers%20du%20braille/AVH%20imprimerie/Louis%20Braille/2026/3.%20384%20-%20mai%20juin%202026/mediatheque.marguerite-yourcenar@paris.fr">mediatheque.marguerite-yourcenar@paris.fr</a></sent>
+						</p>
+						<p><sent id="id_712">Médiathèque Marguerite Duras</sent> </p>
+						<p><sent id="id_713">115 rue de Bagnolet 75020 Paris</sent></p>
+						<p><sent id="id_714">tél.: 01 55 25 49 10</sent> </p>
+						<p><sent id="id_715">Courriel: <a external="true" href="file:///D:/Les%20aventuriers%20du%20braille/AVH%20imprimerie/Louis%20Braille/2026/3.%20384%20-%20mai%20juin%202026/mediatheque.marguerite-duras@paris.fr">mediatheque.marguerite-duras@paris.fr</a></sent>
+						</p>
+						<p><pagenum id="pagenum_133">133</pagenum><sent id="id_716">Site internet:</sent></p>
+						<p><a external="true" href="https://bibliotheques.paris.fr/poles-deficients-visuels.aspx"><sent id="id_717">https://bibliotheques.paris.fr/poles-deficients-visuels.aspx</sent></a>
+						</p>
+					</level3>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_134">134</pagenum><sent id="id_718">Ouverture d’une galerie tactile au musée des Abattoirs à Toulouse</sent></h2>
+					<p><sent id="id_719">Vingt ans après le début d’un partenariat avec l’Institut des Jeunes Aveugles de Toulouse qui a permis la mise en place d’ateliers et de visites hebdomadaires à destination des enfants non-voyants et malvoyants, le musée des Abattoirs a ouvert le 19 février, sa première galerie tactile.</sent></p>
+					<p>
+						<sent id="id_720">Quatre œuvres illustrant la diversité des collections sont désormais accessibles.</sent>
+						<sent id="id_721">Il s’agit de « Sans titre » (1959) de Louise Nevelson, « Petit ocre lacéré » (1964) d’Antoni Tàpies, « Géométree n°109 (Parjure n°1) » (1993) de François Morellet et « Dots Obsession » (1998) de Yayoi Kusama.</sent>
+					</p>
+					<p>
+						<sent id="id_722">Reproduites à échelle réduite, ces œuvres permettent de percevoir au toucher leur texture, leur composition et d’en saisir le propos artistique, adapté à une lecture tactile.</sent>
+						<sent id="id_723">Des enregistrements audio accompagnent la découverte de ces reproductions et présentent la démarche des artistes.</sent>
+						<sent id="id_724">Les légendes sont inscrites en braille à côté de chaque maquette.</sent>
+					</p>
+					<level3>
+						<h3><pagenum id="pagenum_135">135</pagenum><sent id="id_725">Les autres dispositifs proposés aux visiteurs déficients visuels</sent></h3>
+						<p><sent id="id_726">Des documents de présentation des Abattoirs en braille et en gros caractères sont disponibles sur demande à l’accueil du musée.</sent></p>
+						<p><sent id="id_727">Deux maquettes reprenant l’architecture des Abattoirs avec explications en braille sont disponibles au sous-sol à côté des vestiaires.</sent></p>
+						<p><sent id="id_728">Un dispositif tactile avec explications en braille et casques audio de La dépouille du Minotaure en costume d’Arlequin (1936) de Pablo Picasso est à disposition au sous-sol (niveau `-2).</sent></p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_136">136</pagenum><sent id="id_729">La visite tactile</sent></h3>
+						<p>
+							<sent id="id_730">La visite tactile est une approche différente des Abattoirs, une découverte sensorielle des œuvres.</sent>
+							<sent id="id_731">Pour plus d’informations, contacter l’Institut des Jeunes Aveugles de Toulouse:</sent>
+						</p>
+						<p><sent id="id_732">Courriel: <a external="true" href="file:///D:/Les%20aventuriers%20du%20braille/AVH%20imprimerie/Louis%20Braille/2026/3.%20384%20-%20mai%20juin%202026/accueil@ijatoulouse.org">accueil@ijatoulouse.org</a></sent>
+						</p>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_137">137</pagenum><sent id="id_733">Pour contacter le musée</sent></h3>
+						<p><sent id="id_734">Pour tous renseignements complémentaires, contactez Laurence Darrigrand, responsable accessibilité des Abattoirs:</sent></p>
+						<p>
+							<sent id="id_735">Courriel: <a external="true" href="file:///D:/Les%20aventuriers%20du%20braille/AVH%20imprimerie/Louis%20Braille/2026/3.%20384%20-%20mai%20juin%202026/ld@lesabattoirs.org%c2%a0">ld@lesabattoirs.org</a></sent>
+							<a external="true" href="file:///D:/Les%20aventuriers%20du%20braille/AVH%20imprimerie/Louis%20Braille/2026/3.%20384%20-%20mai%20juin%202026/ld@lesabattoirs.org%c2%a0"> </a>
+						</p>
+						<p><sent id="id_736">Les Abattoirs, Musée - Frac Occitanie Toulouse</sent></p>
+						<p><sent id="id_737">76 allées Charles de Fitte - 31300 Toulouse</sent></p>
+						<p><pagenum id="pagenum_138">138</pagenum><sent id="id_738">Tél. accueil: 05 34 51 10 60</sent></p>
+						<p><sent id="id_739">Site internet: <a external="true" href="http://www.lesabattoirs.org">http://www.lesabattoirs.org</a></sent>
+						</p>
+					</level3>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_139">139</pagenum><sent id="id_740">Emploi: travailler à l’université en étant non-voyant</sent></h1>
+				<p><sent id="id_741">Lu sur le site de l’université Gustave Eiffel de Champs-sur-Marne (77)</sent></p>
+				<p><a external="true" href="http://www.univ-gustave-eiffel.fr"><sent id="id_742">www.univ-gustave-eiffel.fr</sent></a>
+				</p>
+				<p><sent id="id_743">Publié le 14 janvier 2026</sent></p>
+				<p>
+					<sent id="id_744">À l’occasion de la journée mondiale du braille, célébrée le 4 janvier, nous avons souhaité donner la parole à un agent non-voyant de l’université, Christophe Phalipaud.</sent>
+					<sent id="id_745">À travers son témoignage, il partage son quotidien professionnel, les défis rencontrés et l’importance de l’accessibilité pour permettre à chacun de travailler dans des conditions adaptées.</sent>
+				</p>
+				<p>
+					<sent id="id_746">Travailler dans un environnement universitaire en étant non-voyant, c’est faire face chaque jour à des situations parfois complexes et souvent imprévues.</sent>
+					<sent id="id_747">Il faut anticiper, trouver des solutions, s’adapter en permanence pour que le travail puisse se faire dans de bonnes conditions.</sent>
+				</p>
+				<p><sent id="id_748">« Chaque journée est différente, il y a toujours quelque chose à régler, que ce soit un aménagement matériel ou une difficulté rencontrée par un collègue », explique-t-il.</sent></p>
+				<p>
+					<sent id="id_749">Chargé de mission accessibilité et prévention à l’université Gustave Eiffel, il œuvre pour que chacun puisse exercer ses missions dans des conditions adaptées.</sent>
+					<sent id="id_750">Son travail repose sur une collaboration constante avec de nombreux acteurs: collègues, services techniques, direction.</sent>
+					<sent id="id_751">« On n’est pas là pour se compliquer la vie les uns les autres, mais pour que chacun puisse faire son travail.</sent>
+					<sent id="id_752">Quand je repère un problème, je le signale et on cherche ensemble une solution », précise-t-il.</sent>
+					<sent id="id_753">Sa priorité reste la réactivité:</sent>
+					<sent id="id_754">« On n’a pas toujours le luxe d’attendre des semaines ou des mois.</sent>
+					<sent id="id_755">Quand un agent a besoin d’un matériel, il faut qu’il soit disponible rapidement, sinon tout se bloque. »</sent>
+				</p>
+				<p>
+					<sent id="id_756">L’accessibilité demeure un défi quotidien.</sent>
+					<pagenum id="pagenum_140">140</pagenum><sent id="id_757">Il souligne que de nombreux projets, qu’ils soient architecturaux ou numériques, sont encore pensés sans intégrer suffisamment les besoins des personnes en situation de handicap.</sent>
+					<sent id="id_758">« Parfois, ce sont des détails qui paraissent anodins, mais qui compliquent tout pour nous: un aménagement mal conçu, un logiciel inutilisable…</sent>
+					<sent id="id_759">Ce sont de petites choses, mais leur impact est énorme. »</sent>
+				</p>
+				<p>
+					<sent id="id_760">L’accessibilité numérique, en particulier, reste un chantier important.</sent>
+					<sent id="id_761">Certains outils et plateformes ne sont pas encore pleinement adaptés, même si des avancées sont en cours, notamment à travers l’élaboration du schéma directeur du handicap, pour rendre l’université progressivement plus accessible.</sent>
+				</p>
+				<p>
+					<sent id="id_762">Il évoque également les idées reçues et les incompréhensions qui persistent.</sent>
+					<sent id="id_763">Certains collègues perçoivent encore les aménagements comme des privilèges.</sent>
+					<sent id="id_764">« En réalité, les personnes qui ont réellement besoin d’aménagements sont souvent les moins visibles.</sent>
+					<sent id="id_765">Et il faut parfois rappeler que ces dispositifs ne sont pas des avantages, mais des conditions indispensables pour pouvoir travailler. »</sent>
+				</p>
+				<p>
+					<sent id="id_766">Malgré les obstacles, il conserve une énergie et un engagement forts.</sent>
+					<sent id="id_767">Chaque amélioration, même modeste, représente pour lui une avancée concrète vers une université plus inclusive.</sent>
+					<sent id="id_768">« On ne parle pas seulement de procédures ou de réglementation, mais de personnes et de missions à accomplir.</sent>
+					<sent id="id_769">Chaque aménagement compte, parce qu’il permet à quelqu’un de faire son travail correctement. »</sent>
+				</p>
+				<p>
+					<sent id="id_770">Son témoignage rappelle que le handicap n’est pas une limitation en soi, mais qu’il met en lumière les limites d’un environnement encore imparfaitement adapté.</sent>
+					<sent id="id_771">Il souligne surtout l’importance de la vigilance collective, de la coopération et de la sensibilisation pour construire une université réellement accessible à toutes et tous.</sent>
+				</p>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_141">141</pagenum><sent id="id_772">Lire ou relire</sent></h1>
+				<p><sent id="id_773">Dans notre numéro de novembre dernier, nous vous avons présenté l’ouvrage de Joël Hardy, « un héritage de Louis Braille ».</sent></p>
+				<p><sent id="id_774">Aux versions sur papier disponibles en librairie et en ligne, PDF disponible sur les sites spécialisés et braille (intégral et abrégé) disponibles au CTEB de Toulouse, s’ajoutent aujourd’hui les versions Daisy audio et braille numérique adaptées par notre médiathèque.</sent></p>
+				<p><sent id="id_775">Profitez-en pour découvrir cet ouvrage à la fois intéressant, instructif et émouvant.</sent></p>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_142">142</pagenum><sent id="id_776">Témoignage: un hommage aux lectrices et lecteurs</sent></h1>
+				<p>
+					<pagenum id="pagenum_143">143</pagenum><sent id="id_777">NDLR: c’est avec plaisir (et avec émotion) que nous partageons avec vous cet hommage rédigé par Jacques Semelin pour les lectrices et lecteurs qui nous donnent leur voix pour enregistrer des ouvrages, assister les étudiants ou professionnels pour la lecture de documents, et plus encore.</sent>
+					<sent id="id_778">Nous pouvons tous nous retrouver dans ces lignes; j’y associe tous les transcripteurs (qu’on a longtemps appelés « copistes » comme les moines du Moyen-Âge) qui ont passé des millions d’heures à écrire (à la tablette et au poinçon puis à la Perkins avant l’arrivée de l’informatique) toutes ces pages pour nous offrir des livres en braille; nous ne serions pas celles et ceux que nous sommes sans eux, leur générosité et leur persévérance.</sent>
+					<sent id="id_779">Ils méritent toute notre reconnaissance et notre respect.</sent>
+				</p>
+				<level2>
+					<h2><pagenum id="pagenum_144">144</pagenum><sent id="id_780">Hommage</sent></h2>
+					<p><sent id="id_781">Qu'il est loin ce temps où mes yeux commençaient à se brouiller et à ne plus pouvoir faire cette opération, apparemment si simple et merveilleuse: lire.</sent></p>
+					<p><sent id="id_782">Qu'il est loin ce temps où il m'a fallu difficilement – laborieusement - accepter l'assistance de cet autre, témoin de ma faiblesse avérée,</sent></p>
+					<p><sent id="id_783">Ce lecteur connu ou inconnu, qui est venu un jour me proposer son aide à mon domicile</sent></p>
+					<p><sent id="id_784">Ou enregistrer les si précieuses cassettes de ces livres dont j'ai voulu qu'ils continuent encore à me parler.</sent></p>
+					<p><sent id="id_785">Le savent-ils vraiment tous ceux dont j'ai ainsi écouté la voix un jour, des semaines ou plus?</sent></p>
+					<p><sent id="id_786">Leur service bénévole a été plus que vital dans la construction de mon identité, personnelle comme professionnelle.</sent></p>
+					<p><sent id="id_787">Combien de personnes m'ont ainsi donné de leur voix comme on donne de son sang?</sent></p>
+					<p><sent id="id_788">Car, je souhaite le dire avec force et simplicité:</sent></p>
+					<p><sent id="id_789">Cette voix de la lecture, c'est de la Vie à l'état pur,</sent></p>
+					<p><sent id="id_790">Pour celui dont le regard s’est obscurci.</sent></p>
+					<p><sent id="id_791">Combien donc m'ont donné de leur temps pour que les mots écrits m'atteignent encore?</sent></p>
+					<p><sent id="id_792">Je suis bien incapable de le dire.</sent></p>
+					<p>
+						<sent id="id_793">Des dizaines?</sent>
+						<sent id="id_794">Assurément.</sent>
+						<sent id="id_795">Une bonne centaine?</sent>
+						<pagenum id="pagenum_145">145</pagenum><sent id="id_796">Peut-être ou plus encore?</sent>
+					</p>
+					<p><sent id="id_797">Je me remémore leurs rencontres depuis les premiers temps de mon brouillard,</sent></p>
+					<p><sent id="id_798">Jeunes ou presque vieux, étudiants ou retraités précoces.</sent></p>
+					<p><sent id="id_799">Même s'ils sont loin aujourd'hui, ils restent toujours là, gravés dans ma mémoire.</sent></p>
+					<p><sent id="id_800">Je ressens encore leur présence à mes côtés,</sent></p>
+					<p><sent id="id_801">Je me souviens même parfois du timbre de leur voix.</sent></p>
+					<p><sent id="id_802">Au fil des années, cette chaîne de solidarité m'impressionne, m'émeut, m'oblige.</sent></p>
+					<p><sent id="id_803">Ah, chère lectrice, cher lecteur,</sent></p>
+					<p><sent id="id_804">Comment vous remercier de ce temps que vous passé à lire des livres - romans ou essais, manuels de ceci ou de cela, articles de journaux ou de revues,</sent></p>
+					<p><sent id="id_805">Qui tantôt vous intéressent, parfois vous indiffèrent, qui sait vous insupportent.</sent></p>
+					<p><sent id="id_806">Mais imaginez-vous le bien que vous prodiguez à celui qui ne voit pas en réalisant cette opération extraordinaire de faire parler les textes?</sent></p>
+					<p>
+						<sent id="id_807">Car les livres ne sont-ils pas des objets inertes?</sent>
+						<sent id="id_808">De simples tas de papiers?</sent>
+					</p>
+					<p><sent id="id_809">Que puis-je faire, moi, sinon de les soupeser?</sent></p>
+					<p>
+						<sent id="id_810">De caresser leur texture?</sent>
+						<sent id="id_811">d'entrouvrir leur feuillage?</sent>
+						<sent id="id_812">de respirer leur odeurs?</sent>
+					</p>
+					<p><sent id="id_813">Et j'enrage, oui, j'enrage, qu'en dépit de toutes ces tentatives d'approche,</sent></p>
+					<p><pagenum id="pagenum_146">146</pagenum><sent id="id_814">Ils restent muets, hostiles, impénétrables.</sent></p>
+					<p><sent id="id_815">Mais vous, chère lectrice, cher lecteur,</sent></p>
+					<p><sent id="id_816">Vous avez le don, vous avez la faculté, vous avez le pouvoir magique</sent></p>
+					<p><sent id="id_817">De faire parler ces fines feuilles de papier.</sent></p>
+					<p><sent id="id_818">À travers votre voix, c'est tout un univers de sensibilités, de pensées, de réalités, qui se découvre à mes oreilles</sent></p>
+					<p><sent id="id_819">À travers votre voix , c’est Un monde inconnu de syllabes qui ondule tout au long de cette rivière de sons, qui prend forme et fait sens</sent></p>
+					<p><sent id="id_820">Quel bonheur!</sent></p>
+					<p><sent id="id_821">Quel beau cadeau de mots, me faites-vous là!</sent></p>
+					<p><sent id="id_822">Chère lectrice, cher lecteur,</sent></p>
+					<p><sent id="id_823">Je vous dois beaucoup et c'est pourquoi j’ai tenu à vous rendre hommage.</sent></p>
+					<p><sent id="id_824">Si je vis aujourd'hui pour le savoir et par le savoir,</sent></p>
+					<p><sent id="id_825">C'est bel et bien grâce à vous,</sent></p>
+					<p><sent id="id_826">Grâce au fil invisible et solidaire de vos voix.</sent></p>
+					<p><sent id="id_827">Et je vous en remercie du fond du cœur.</sent></p>
+					<p><sent id="id_828">Jacques Semelin</sent></p>
+					<p><sent id="id_829">Ce texte, dont la rédaction a débuté dans les années 2000, a été revu et complété, mis en musique par Jacques Raulet et lu en public à l’occasion d’un évènement consacré aux aidants.</sent></p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_147">147</pagenum><sent id="id_830">Quelques mots sur l’auteur</sent></h2>
+					<p>
+						<sent id="id_831">Jacques Semelin est historien, chercheur, enseignant à Sciences-Po et auteur de nombreux ouvrages consacrés aux génocides, à la résistance (entre autres sujets).</sent>
+						<sent id="id_832">Nous le connaissons plus particulièrement pour ces deux livres consacrés à son expérience de la cécité, «J’arrive où je suis étranger » (Seuil 2007) et de «Je veux croire au soleil » (Les Arènes 2016).</sent>
+					</p>
+					<p><pagenum id="pagenum_148">148</pagenum><sent id="id_833">Voici une liste (non exhaustive) de ses ouvrages, adaptés sous différents formats par plusieurs bibliothèques et centres de transcription.</sent></p>
+					<level3>
+						<h3><pagenum id="pagenum_149">149</pagenum><sent id="id_834">En audio</sent></h3>
+						<level4>
+							<h4><pagenum id="pagenum_150">150</pagenum><sent id="id_835">Association des Donneurs de Voix:</sent></h4>
+							<p><sent id="id_836">Je veux croire au soleil</sent></p>
+							<p><sent id="id_837">J'arrive où je suis étranger</sent></p>
+							<p><sent id="id_838">AVH Éole:<br/>La survie des Juifs en France</sent>
+							</p>
+							<p><sent id="id_839">Je veux croire au soleil</sent></p>
+						</level4>
+						<level4>
+							<h4><pagenum id="pagenum_151">151</pagenum><sent id="id_840">BSR (bibliothèque suisse romande):</sent></h4>
+							<p><sent id="id_841">Une énigme française: pourquoi les trois quarts des Juifs en France n'ont pas été déportés</sent></p>
+							<p><sent id="id_842">La survie des Juifs en France: 1940-1944</sent></p>
+							<p><sent id="id_843">Purifier et détruire: usages politiques des massacres et génocides</sent></p>
+							<p><sent id="id_844">Je veux croire au soleil</sent></p>
+							<p><sent id="id_845">J'arrive où je suis étranger</sent></p>
+							<p><sent id="id_846">La liberté au bout des ondes: du coup de Prague à la chute du mur de Berlin</sent></p>
+							<p><sent id="id_847">La non-violence expliquée à mes filles</sent></p>
+						</level4>
+						<level4>
+							<h4><pagenum id="pagenum_152">152</pagenum><sent id="id_848">ECA (Enregistrements à la Carte pour Aveugles):</sent></h4>
+							<p><sent id="id_849">J’arrive où je suis étranger.</sent></p>
+						</level4>
+					</level3>
+					<level3>
+						<h3><pagenum id="pagenum_153">153</pagenum><sent id="id_850">En braille papier</sent></h3>
+						<level4>
+							<h4><pagenum id="pagenum_154">154</pagenum><sent id="id_851">Au CTEB de Toulouse, (livres vendus au prix librairie pour les particuliers):</sent></h4>
+							<p>
+								<sent id="id_852">Une énigme française:</sent>
+								<sent id="id_853">Pourquoi les trois-quarts des Juifs en France n’ont pas été déportés?</sent>
+							</p>
+							<p><sent id="id_854">Je veux croire au soleil.</sent></p>
+						</level4>
+					</level3>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_155">155</pagenum><sent id="id_855">Braille-actu: le Poinçon Magique version belge</sent></h1>
+				<p>
+					<sent id="id_856">En 2025, alors que le braille fêtait son bicentenaire, la Belgique est devenue le 3<sup>e</sup> pays après l’Allemagne et la France à reconnaître l’apprentissage et l’usage du braille comme élément emblématique du patrimoine culturel immatériel.</sent>
+					<sent id="id_857">Une demande désormais déposée à l’UNESCO.</sent>
+				</p>
+				<p><pagenum id="pagenum_156">156</pagenum><sent id="id_858">Pour célébrer cette reconnaissance, la Ligue Braille a organisé une dictée en braille, le samedi 28 mars 2026, de 14 à 15h, lors de la Foire du Livre de Bruxelles.</sent></p>
+				<p>
+					<sent id="id_859">Ci-dessous des extraits d’un message reçu de Mathilde Bouilliez, bibliothécaire du service culturel de la Ligue Braille, rendant compte de cette manifestation.</sent>
+					<sent id="id_860">Vous pourrez constater que, non seulement la ligue braille, mais aussi les organisateurs de la Foire du Livre ont eu le souci de faire au mieux pour les participants à cette dictée.</sent>
+				</p>
+				<p>
+					<sent id="id_861">« Concernant la dictée organisée à la Foire du Livre, elle a eu un franc succès, selon nos critères.</sent>
+					<sent id="id_862">Pour rappel, le but était de célébrer l’écriture braille et de sensibiliser le grand public à celle-ci, d’où l’idée d’organiser une dictée multi-publics, multi-outils.</sent>
+				</p>
+				<p><sent id="id_863">Nous avions demandé à la Foire de nous réserver un espace le plus isolé possible, pas trop grand, et c’est en effet ce que nous avons eu: une scène avec 30 places assises et un micro.</sent> <sent id="id_864">Des retours obtenus, le son était suffisamment qualitatif.</sent> </p>
+				<p>
+					<sent id="id_865">Pour le choix du texte, nous souhaitions aussi mettre en avant une autrice belge, avec laquelle nous avions déjà travaillé, et qui a sorti un livre récemment.</sent>
+					<sent id="id_866">Notre choix s’est porté sur Barbara Abel et son dernier roman « Ici s’arrête le monde ».</sent>
+				</p>
+				<p>
+					<sent id="id_867">Au vu du timing relativement court (50 minutes pour s’installer, dicter et ranger), l’extrait choisi faisait 2 paragraphes environ.</sent>
+					<sent id="id_868">Sur les feuilles en braille, cela revenait à 1 page et demie.</sent>
+				</p>
+				<p><sent id="id_869">L’ambiance sur scène était relativement détendue, le public voyant a rédigé au crayon, les braillistes à la machine Perkins (fournies par la Ligue); tout le monde a fait preuve de patience et de compréhension lorsqu’une machine ne fonctionnait pas comme prévu, qu’il fallait relire plusieurs fois la même phrase.</sent></p>
+				<p>
+					<sent id="id_870">Nous avons décidé qu’il n’y aurait pas de catégories séparées pour les voyants d’une part et les DV d’autre part.</sent>
+					<sent id="id_871">Dès lors, l’unique critère d’évaluation sera l’orthographe, pour tout le monde.</sent>
+				</p>
+				<p>
+					<sent id="id_872">En termes de participation, nous étions à pleine capacité, en fonction des ressources (matérielles, humaines, logistiques) disponibles.</sent>
+					<sent id="id_873">La scène était remplie à 100%, avec un public d’au moins 30 personnes. 7 de nos bénéficiaires y ont participé (5 braillistes, 2 malvoyants).</sent>
+					<sent id="id_874">Le public était majoritairement féminin, avec une plus grande proportion de trentenaires et de cinquantenaires.</sent>
+				</p>
+				<p>
+					<sent id="id_875">Prochaine étape, la cérémonie de remise de prix, où l’auteur du texte le mieux orthographié sera récompensé.</sent>
+					<pagenum id="pagenum_157">157</pagenum><sent id="id_876">Celle-ci se déroulera le 22 avril, en présence de Barbara Abel. »</sent>
+				</p>
+				<p>
+					<sent id="id_877">En tant que bibliothécaire, je ne peux que me réjouir de cet événement, car j’estime qu’il est grand temps de mettre en avant les aspects ludique et libérateur de l’écriture et de la lecture.</sent>
+					<sent id="id_878">J’espère que tout le monde retiendra ceci: que la culture peut être accessible à tout le monde, que chacune et chacun a sa place dans le paysage littéraire.</sent>
+				</p>
+				<p>
+					<sent id="id_879">Dans ce modeste compte-rendu, je tiens (encore) à remercier l’AVH et Françoise du soutien apporté lors de la réalisation de cette dictée.</sent>
+					<sent id="id_880">Sans ses retours précis et pointus, nous n’aurions pas eu tous les outils nécessaires pour organiser cet événement qui était une grande première pour nous.</sent>
+					<sent id="id_881">Alors, par ce compte-rendu je souhaite aussi transmettre toute ma reconnaissance pour ce pont qui a été créé entre la France et la Belgique! »</sent>
+				</p>
+				<p><sent id="id_882">Et, maintenant, place au texte dicté, extrait issu de « Ici s’arrête le monde » de Barbara Abel (une occasion de découvrir ce livre), pages 38-39.</sent></p>
+				<level2>
+					<h2><pagenum id="pagenum_158">158</pagenum><sent id="id_883">Texte de la dictée</sent></h2>
+					<p>
+						<sent id="id_884">Un grondement sourd se déploie tout autour, qui l’empêche d’achever sa phrase.</sent>
+						<sent id="id_885">Il s’amplifie de seconde en seconde, sature l’air, envahit bientôt l’espace.</sent>
+					</p>
+					<p><sent id="id_886">Autour de la table, on se fige, tous les sens aux aguets.</sent></p>
+					<p><sent id="id_887">Instinctivement, on lève la tête vers le haut.</sent></p>
+					<p>
+						<sent id="id_888">Le lampadaire tangue au plafond, tandis que les vitres vibrent sous la puissance du vrombissement.</sent>
+						<sent id="id_889">Pendant quelques instants, on cesse de respirer.</sent>
+					</p>
+					<p><sent id="id_890">Un fracas, bruit à nul autre pareil.</sent></p>
+					<p>
+						<sent id="id_891">Ça vient du dehors, pas tout près mais pas si loin non plus, une explosion, énorme, suivie d’un écho qui n’en finit pas.</sent>
+						<sent id="id_892">Le sol tremble ainsi que les murs, on dirait que la maison s’ébroue.</sent>
+						<sent id="id_893">Au même moment, tout s’éteint.</sent>
+						<sent id="id_894">La pénombre s’abat d’un coup, comme un rideau, l’appartement plongé dans le noir, c’est brutal, un assaut.</sent>
+						<pagenum id="pagenum_159">159</pagenum><sent id="id_895">Reste un halo de lumière en provenance des fenêtres.</sent>
+					</p>
+					<p><sent id="id_896">Tout le monde se raidit, en apnée.</sent></p>
+					<p>
+						<sent id="id_897">-Maman?</sent>
+						<sent id="id_898">appelle Marius.</sent>
+						<sent id="id_899">T’es où?</sent>
+					</p>
+					<p><sent id="id_900">L’éclairage public s’éteint à son tour.</sent></p>
+					<p><sent id="id_901">L’obscurité est maintenant totale.</sent></p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_160">160</pagenum><sent id="id_902">En conclusion</sent></h2>
+					<p><sent id="id_903">Nous ne pouvons que nous féliciter de cette initiative et nous ne manquerons pas de vous partager les noms des heureux gagnants!</sent></p>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_161">161</pagenum><sent id="id_904">Autonomie: un terminal de paiement tactile accessible: comment ça marche?</sent></h1>
+				<p><sent id="id_905">Par Pascale Isel</sent></p>
+				<p>
+					<sent id="id_906">Nous sommes nombreux à avoir été confrontés à cette situation: au moment du passage en caisse dans un magasin, pour payer l’addition au restaurant ou la course dans un taxi, l’appareil qu’on nous présente est tactile, aucune touche pour se repérer et rentrer le code de la carte bancaire…</sent>
+					<sent id="id_907">La solution?</sent>
+					<sent id="id_908">donner son code au commerçant, se faire accompagner à un distributeur pour retirer du liquide, payer en espèces si on en a et si elles sont acceptées, payer avec son smartphone si on dispose de cette fonctionnalité.</sent>
+					<sent id="id_909">De désagréable, cette situation peut devenir dangereuse: qui a entendu le code qu’on a dicté au commerçant?</sent>
+					<sent id="id_910">Qui peut garantir l’honnêteté du chauffeur à qui on a donné le code pour pouvoir rentrer chez soi?</sent>
+				</p>
+				<p><sent id="id_911">Nos banques nous répètent à longueur de spots publicitaires qu’il ne faut JAMAIS donner ses codes ou ses mots de passe; cette règle ne vaudrait-elle pas pour les clients déficients visuels?</sent></p>
+				<p>
+					<sent id="id_912">Vous avez pu lire dans ce numéro la tribune rédigée par Manuel Pereira concernant l’accessibilité des TPE (terminaux de paiement électronique) et des autres dispositifs mis en place par les banques et sociétés de commerce en ligne.</sent>
+					<sent id="id_913">Lors de la JETDV2025 de la FAAF (voir la rubrique « événement » dans ce numéro), une solution pour l’accessibilité d’un TPE a été présentée, voici comment cela fonctionne.</sent>
+				</p>
+				<level2>
+					<h2><pagenum id="pagenum_162">162</pagenum><sent id="id_914">Les critères pour une adaptation optimale</sent></h2>
+					<p><sent id="id_915">Des textes officiels encadrent ces dispositifs et définissent les normes techniques, en particulier le « bulletin 3 » publié en 2023 et mis à jour en 2025; tous les nouveaux appareils doivent répondre à ces normes pour être agréés par les banques.</sent></p>
+					<p><pagenum id="pagenum_163">163</pagenum><sent id="id_916">Les solutions d’accessibilité doivent répondre à plusieurs règles:</sent></p>
+					<list start="100" type="ol">
+						<li><p><sent id="id_917">-Être faciles à activer,</sent></p>
+						</li>
+						<li><p><sent id="id_918">-Permettre une utilisation rapide,</sent></p>
+						</li>
+						<li><p><sent id="id_919">-Être suffisamment fiables pour garantir un taux de réussite élevé lors de l’utilisation par les clients.</sent></p>
+						</li>
+					</list>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_164">164</pagenum><sent id="id_920">Pour les malvoyants</sent></h2>
+					<list start="103" type="ol">
+						<li><p><sent id="id_921">-La fonction d’accessibilité s’active en appuyant sur une icône clairement visible sur l’écran;</sent></p>
+						</li>
+						<li><p><sent id="id_922">-Il est alors possible de modifier le contraste de l’affichage et de choisir parmi différentes polices de caractères pour le clavier;</sent></p>
+						</li>
+						<li><p><sent id="id_923">-Le montant de la transaction est vocalisé;</sent></p>
+						</li>
+						<li><p><sent id="id_924">-Un tutoriel est disponible pour apprendre à utiliser le système;</sent></p>
+						</li>
+						<li><p><sent id="id_925">-Des vibrations sont émises lors de la saisie des chiffres;</sent></p>
+						</li>
+						<li><p><sent id="id_926">-La confirmation de la transaction est vocalisée.</sent></p>
+						</li>
+					</list>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_165">165</pagenum><sent id="id_927">Pour les non-voyants</sent></h2>
+					<list start="109" type="ol">
+						<li><p><sent id="id_928">-On lance l’accessibilité par une pression de plus de 3 secondes n’importe où sur l’écran;</sent></p>
+						</li>
+						<li><p><sent id="id_929">-Le montant est vocalisé;</sent></p>
+						</li>
+						<li><p><sent id="id_930">-À l’insertion de la carte, un écran spécifique apparaît;</sent></p>
+						</li>
+						<li><p><sent id="id_931">-Il est composé de 4 lignes de 3 touches, « 1 2 3 », « 4 5 6 », « 7 8 9 », « annulation 0 validation »;</sent></p>
+						</li>
+						<li><p><sent id="id_932">-Pour saisir les chiffres, on commence par poser le doigt à un endroit stratégique (par exemple en haut à gauche sur le chiffre 1), puis on déplace le doigt sur le clavier et à chaque fois qu’on arrive sur une touche, un bip et une vibration sont émis;</sent></p>
+						</li>
+						<li><p><sent id="id_933">-Pour valider le chiffre sélectionné, il suffit de taper deux fois n’importe où sur l’écran;</sent></p>
+						</li>
+						<li><p><sent id="id_934">-À la fin de la transaction, celle-ci est confirmée vocalement.</sent></p>
+						</li>
+					</list>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_166">166</pagenum><sent id="id_935">En conclusion</sent></h2>
+					<p><sent id="id_936">Ce dispositif a été homologué mais rien ne garantit qu’il sera utilisé pour tous les modèles de TPE; nous pouvons donc nous attendre à des systèmes différents selon le modèle utilisé par le commerçant; il faudra également penser à avoir toujours un casque pour le brancher sur les TPE, comme pour le retrait d’argent dans les distributeurs.</sent></p>
+					<p><pagenum id="pagenum_167">167</pagenum><sent id="id_937">Enfin, et ça n’est pas un détail, il faudra former les futurs utilisateurs, particulièrement les plus fragiles et les plus éloignés de ces technologies (les personnes qui perdent la vue tardivement, celles qui souffrent de difficultés motrices); une information des commerçants sur ces dispositifs est également indispensable.</sent></p>
+					<p><sent id="id_938">À ce propos, n’hésitez pas à demander aux commerçants qui vous présentent un terminal tactile, le cache en plastique disponible avec de nombreux modèles, qui permet grâce aux trous correspondants aux touches, de taper le code de façon autonome; s’ils ne l’ont pas, il faut les inciter à le réclamer à leur banque.</sent></p>
+					<p><sent id="id_939">Pour conclure, je serais tentée de conseiller à ceux qui le peuvent de privilégier le paiement par l’intermédiaire du smartphone, avec lequel on maîtrise la transaction du début à la fin; encore faut-il disposer d’un smartphone compatible sur lequel on peut installer l’application bancaire, que cette application soit accessible aux lecteurs d’écran, que notre banque propose cette option, et être suffisamment à l’aise et confiant pour franchir le pas vers la dématérialisation de la carte bancaire.</sent></p>
+					<p><sent id="id_940">On le voit bien, si des solutions efficaces se développent, on est encore loin d’une accessibilité universelle.</sent></p>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_168">168</pagenum><sent id="id_941">Informations et annonces</sent></h1>
+				<p><sent id="id_942">NDLR: les annonces figurant dans cette rubrique sont insérées à la demande et sous la seule responsabilité de leurs auteurs.</sent></p>
+				<level2>
+					<h2><pagenum id="pagenum_169">169</pagenum><sent id="id_943">À vendre</sent></h2>
+					<p>
+						<sent id="id_944">-À vendre: téléphone Olgaphone.</sent>
+						<sent id="id_945">Fait tout à la parole sous contrat d'abonnement avec Olgaphone (IA et synthèse vocale).</sent>
+					</p>
+					<p><sent id="id_946">Contacter madame Philippeau au: 06 83 11 08 92, Paris 18<sup>ème</sup>.</sent>
+					</p>
+					<p><sent id="id_947">-À vendre: télé-agrandisseur Vario Digital FHD de la marque Eschenbach; en excellent état, ayant très peu servi.</sent></p>
+					<p><sent id="id_948">Acheté 3 700 € en octobre 2023, proposé à 1 350 €.</sent></p>
+					<p><sent id="id_949">Contacter monsieur Franck Doucet:</sent></p>
+					<p><sent id="id_950">Tél: 06 60 90 30 70</sent></p>
+					<p><sent id="id_951">Courriel: <a external="true" href="file:///D:/Les%20aventuriers%20du%20braille/AVH%20imprimerie/Louis%20Braille/2026/3.%20384%20-%20mai%20juin%202026/franckdoucet@gmail.com">franckdoucet@gmail.com</a></sent>
+					</p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_170">170</pagenum><sent id="id_952">Recherche</sent></h2>
+					<p><sent id="id_953">Recherche un bloc-notes vocal, permettant la gestion d’un agenda et d’un carnet d’adresses (comme le VoiceMate qui n’existe plus aujourd’hui.)</sent></p>
+					<p><sent id="id_954">Contacter Mylène Castro au: 07 87 03 01 74.</sent></p>
+				</level2>
+			</level1>
+			<level1>
+				<h1><pagenum id="pagenum_171">171</pagenum><sent id="id_955">Service du Matériel Spécialisé</sent></h1>
+				<level2>
+					<h2><pagenum id="pagenum_172">172</pagenum><sent id="id_956">Nouveautés</sent></h2>
+					<p>
+						<sent id="id_957">14279 :</sent>
+						<sent id="id_958">Lampe XTremLite Advanced:</sent>
+						<sent id="id_959">Prix : 119 €</sent>
+					</p>
+					<p>
+						<pagenum id="pagenum_173">173</pagenum><sent id="id_960">14295 :</sent>
+						<sent id="id_961">Miroir deux faces x5 auto éclairant rechargeable:</sent>
+						<sent id="id_962">Prix : 159 €</sent>
+					</p>
+					<p>
+						<sent id="id_963">14300 :</sent>
+						<sent id="id_964">Suprem PocketLite ×2,5:</sent>
+						<sent id="id_965">Prix : 49 €</sent>
+					</p>
+					<p>
+						<sent id="id_966">14301 :</sent>
+						<sent id="id_967">Suprem PocketLite ×4:</sent>
+						<sent id="id_968">Prix : 49 €</sent>
+					</p>
+					<p>
+						<sent id="id_969">14302 :</sent>
+						<sent id="id_970">Suprem PocketLite ×6:</sent>
+						<sent id="id_971">Prix : 49 €</sent>
+					</p>
+					<p>
+						<sent id="id_972">14310 :</sent>
+						<sent id="id_973">Loupe de poche asphérique 34 mm 4×:</sent>
+						<sent id="id_974">Prix : 30 €</sent>
+					</p>
+					<p>
+						<sent id="id_975">14311 :</sent>
+						<sent id="id_976">Loupe de poche asphérique 34 mm 6×:</sent>
+						<sent id="id_977">Prix : 35 €</sent>
+					</p>
+					<p>
+						<pagenum id="pagenum_174">174</pagenum><sent id="id_978">14312 :</sent>
+						<sent id="id_979">Loupe de poche asphérique 30 mm 8×:</sent>
+						<sent id="id_980">Prix : 40 €</sent>
+					</p>
+					<p>
+						<sent id="id_981">14313 :</sent>
+						<sent id="id_982">Loupe de poche asphérique 30 mm 10×:</sent>
+						<sent id="id_983">Prix : 45 €</sent>
+					</p>
+					<p>
+						<sent id="id_984">14320 :</sent>
+						<sent id="id_985">Lunettes primastiques Andem +3.0:</sent>
+						<sent id="id_986">Prix : 169 €</sent>
+					</p>
+					<p>
+						<sent id="id_987">14321 :</sent>
+						<sent id="id_988">Lunettes primastiques Andem +4.0:</sent>
+						<sent id="id_989">Prix : 169 €</sent>
+					</p>
+					<p>
+						<sent id="id_990">14322 :</sent>
+						<sent id="id_991">Lunettes primastiques Andem +6.0:</sent>
+						<sent id="id_992">Prix : 169 €</sent>
+					</p>
+					<p>
+						<sent id="id_993">14323 :</sent>
+						<sent id="id_994">Lunettes primastiques Andem +8.0:</sent>
+						<sent id="id_995">Prix : 169 €</sent>
+					</p>
+					<p>
+						<pagenum id="pagenum_175">175</pagenum><sent id="id_996">14324 :</sent>
+						<sent id="id_997">Lunettes primastiques Andem +10.0:</sent>
+						<sent id="id_998">Prix : 169 €</sent>
+					</p>
+					<p>
+						<sent id="id_999">14325 :</sent>
+						<sent id="id_1000">Lunettes primastiques Andem +12.0:</sent>
+						<sent id="id_1001">Prix : 185 €</sent>
+					</p>
+					<p>
+						<sent id="id_1002">14371 :</sent>
+						<sent id="id_1003">Loupe réglette ×2 avec repère bleue 15 cm:</sent>
+						<sent id="id_1004">Prix : 19 €</sent>
+					</p>
+					<p>
+						<sent id="id_1005">14372 :</sent>
+						<sent id="id_1006">Loupe réglette ×2 avec repère bleue 21 cm:</sent>
+						<sent id="id_1007">Prix : 21 €</sent>
+					</p>
+					<p>
+						<sent id="id_1008">14375 :</sent>
+						<sent id="id_1009">Monoculaire 8×20:</sent>
+						<sent id="id_1010">Prix : 149 €</sent>
+					</p>
+					<p>
+						<sent id="id_1011">21213 :Indicateur de niveau de liquides vibrant:</sent>
+						<sent id="id_1012">Prix : 26,50 €</sent>
+					</p>
+					<p>
+						<sent id="id_1013">26592 :Loupe électronique Casa:</sent>
+						<pagenum id="pagenum_176">176</pagenum><sent id="id_1014">Prix : 380 €</sent>
+					</p>
+					<p>
+						<sent id="id_1015">43115 :Embout tournant pour cannes de couleur référence 43114:</sent>
+						<sent id="id_1016">Sur commande:</sent>
+						<sent id="id_1017">Prix : 15 €</sent>
+					</p>
+					<p>
+						<sent id="id_1018">-98200 :</sent>
+						<sent id="id_1019">Batterie pour Smartlux:</sent>
+						<sent id="id_1020">Selon l’année de vente - Prix : 70,00 €</sent>
+					</p>
+					<p>
+						<sent id="id_1021">-98201 :</sent>
+						<sent id="id_1022">Batterie pour Visolux:</sent>
+						<sent id="id_1023">Lot de 2 - Pour vente à partir de 06-21:</sent>
+						<sent id="id_1024">Prix : 115 €</sent>
+					</p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_177">177</pagenum><sent id="id_1025">Supressions</sent></h2>
+					<p>
+						<sent id="id_1026">21902:</sent>
+						<sent id="id_1027">Plateau anti-dérapant</sent>
+					</p>
+					<p>
+						<sent id="id_1028">31505:</sent>
+						<sent id="id_1029">Montre parlante + date homme acier brossé</sent>
+					</p>
+					<p>
+						<sent id="id_1030">78717:</sent>
+						<sent id="id_1031">CD le très chanceux M. Confetti:</sent>
+						<sent id="id_1032">Livre pour la jeunesse sur CD, en noir et en braille</sent>
+					</p>
+					<p>
+						<pagenum id="pagenum_178">178</pagenum><sent id="id_1033">98255:</sent>
+						<sent id="id_1034">Batterie pour Smartvision 2</sent>
+					</p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_179">179</pagenum><sent id="id_1035">Hausses de prix</sent></h2>
+					<p><sent id="id_1036">14655: les étiquettes pour clavier braille passe de 30 € à 33,90 €</sent></p>
+					<p><sent id="id_1037">20000: le mètre de couturière braille passe de 29 € à 30,90 €</sent></p>
+				</level2>
+				<level2>
+					<h2><pagenum id="pagenum_180">180</pagenum><sent id="id_1038">Informations Générales</sent></h2>
+					<p><sent id="id_1039">La nouvelle version des Brailliant ×20 et ×40 est la 2.6.</sent></p>
+				</level2>
+			</level1>
+		</bodymatter>
+	</book>
+</dtbook>

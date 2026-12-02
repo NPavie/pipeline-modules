@@ -356,3 +356,53 @@ parsed tree inside `clean.xpl`, before `pxi:dtbook-doctyping` (`cx:serialize="tr
 Tests: `clean.xprocspec` inline expectation and the `test_dtbook/output` expected resource were refreshed
 to the prefix-less form; `dtbook-cleaner.xprocspec` gained a regression assertion
 `count(//*[starts-with(name(),'dtb:')])=0` on the stored DTBook.
+
+## 9. Extension: BRF (ASCII braille) exports of the PEF files (implemented)
+
+Each PEF produced in the `p:for-each` (`${base}_NUM_INT.pef`, `${base}_NUM_ABR.pef`) is additionally
+converted into two BRF files, inside the same `p:try`/`p:catch` groups (a PEF failure skips its BRFs;
+a BRF failure is caught like any other error and does not stop the remaining outputs):
+
+- `${base}_NUM_INT_US.brf` / `${base}_NUM_ABR_US.brf` — US ASCII braille code, stored with
+  `p:store method="text" encoding="UTF-8"` (pure ASCII bytes, same as the `TextEncoder` output of the
+  reference implementation)
+- `${base}_NUM_INT_FR.brf` / `${base}_NUM_ABR_FR.brf` — FR ASCII braille code, stored with
+  `p:store method="text" encoding="windows-1252"` (same as `iconv` `win1252` in the reference
+  implementation)
+
+The conversion itself is a new XSLT 3.0 stylesheet, `src/main/resources/xml/pef-to-brf.xsl`, applied
+with `p:xslt` (parameter `target-code` = `us` | `fr`) on the in-memory PEF result of
+`px:dtbook-to-pef` (no reload from disk). It replicates the reference PEF→BRF logic exactly:
+
+- one CRLF-terminated line per `row` (all descendant rows of each `page`, in document order),
+  one form feed after each `page`, and a final CRLF at the end of the file;
+- every braille pattern (U+2800–U+283F) is mapped through an XSLT `map` holding the 64-entry US or
+  FR ASCII braille charmap; unmapped characters are dropped (same as the reference `charmap[c] || ''`).
+
+Implementation notes / gotchas found while porting:
+
+- The form feed (U+000C) is not a valid XML 1.0 character: it cannot be written as `&#xC;` in the
+  stylesheet, cannot be built with `codepoints-to-string(12)` (FOCH0001) and `unparsed-text` rejects it
+  (FOUT1190). Moreover `p:store` (Calabash 1.x) does **not** apply the XSLT `use-character-maps` of the
+  document it stores, so a serializer-level character map does not work through `p:store` either
+  (first attempt: the U+E000 placeholder leaked as UTF-8 bytes in the `_US` files and the
+  `windows-1252` store of the `_FR` files failed). The form feed is therefore read at runtime from the
+  XML 1.1 resource `brf-form-feed.xml` (`<ff>&#xC;</ff>`) via
+  `string(document('brf-form-feed.xml')/*)` — a pattern already used in the repo (e.g.
+  `document('i18n.xml')` in epub-utils). CRLF is built with `codepoints-to-string((13, 10))`
+  (CR/LF are valid XML chars).
+- `xsl:map-entry/@key` takes a plain XPath expression (not an AVT): keys are written as
+  `key="codepoints-to-string(8192+i)"`.
+- `map:get` 3-argument form does not exist in XPath 3.1: the row mapping uses
+  `if (map:contains($m,$c)) then map:get($m,$c) else ''`, and `let` cannot follow `for` in XPath 3.1
+  FLWOR expressions.
+- Verified standalone with Saxon 9.8: the stylesheet output is byte-identical to a reference
+  implementation of the TypeScript `pefToBrf` (US as UTF-8, FR re-encoded to windows-1252), including
+  CRLF/FF placement. Also cross-checked end-to-end: the 4 BRF files produced by the `mvn test` run are
+  byte-identical to the reference conversion of the PEFs produced in the same run.
+
+Tests: `dtbook-cleaner.xprocspec` asserts the existence of the 4 additional output files
+(`_NUM_INT_US.brf`, `_NUM_INT_FR.brf`, `_NUM_ABR_US.brf`, `_NUM_ABR_FR.brf`); like the PEFs they are
+not byte-compared. `mvn clean test`: 16/16 pass, BUILD SUCCESS.
+
+## 10. Renamed the script to dtbook-to-eole
