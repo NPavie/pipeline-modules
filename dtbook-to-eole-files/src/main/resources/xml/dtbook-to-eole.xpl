@@ -7,17 +7,15 @@
                 xmlns:cx="http://xmlcalabash.com/ns/extensions"
                 xmlns:xs="http://www.w3.org/2001/XMLSchema"
                 xmlns:d="http://www.daisy.org/ns/pipeline/data"
+                xmlns:dtb="http://www.daisy.org/z3986/2005/dtbook/"
                 xmlns:map="http://www.w3.org/2005/xpath-functions/map"
-                type="px:dtbook-cleaner.script" name="main"
+                type="px:dtbook-to-eole.script" name="main"
                 px:input-filesets="dtbook"
                 px:output-filesets="files">
 
 	<p:documentation xmlns="http://www.w3.org/1999/xhtml">
-		<h1 px:role="name">DTBook Cleaner</h1>
-		<p px:role="desc" xml:space="preserve">Cleanup a dtbook file</p>
-		<a px:role="homepage" href="http://daisy.github.io/pipeline/Get-Help/User-Guide/Scripts/dtbook-cleaner/">
-			Online documentation
-		</a>
+		<h1 px:role="name">DTBook to EOLE</h1>
+		<p px:role="desc" xml:space="preserve">Convertir un fichier DTBook en fichiers de distribution par la bibliotheque Eole de l'AVH</p>
 		<dl px:role="author">
 			<dt>Name:</dt>
 			<dd px:role="name">Nicolas Pavie</dd>
@@ -31,7 +29,7 @@
 	<p:input port="source" primary="true" px:media-type="application/x-dtbook+xml" sequence="true">
 		<p:documentation>
 			<h2 px:role="name">Input DTBook</h2>
-			<p px:role="desc" xml:space="preserve">The document you want to cleanup.</p>
+			<p px:role="desc" xml:space="preserve">The DTBook document you want to convert to Eole files</p>
 		</p:documentation>
 	</p:input>
 	<p:option name="result" required="true" px:output="result" px:type="anyDirURI">
@@ -45,68 +43,34 @@
 	    Options for to DTBook cleanup (options that are not exposed in the Word add-in are marked hidden)
 	-->
 
-	<p:option name="repair" select="true()" cx:as="xs:boolean">
+	<p:option name="braille" select="true()" cx:as="xs:boolean">
 		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
-			<h2 px:role="name">Repair the DTBook</h2>
-			<p px:role="desc" xml:space="preserve">Apply repair routines on the DTBook.</p>
+			<h2 px:role="name">Créer les fichiers brailles</h2>
+			<p px:role="desc">Génère les 4 fichiers brf pour la médiathèque</p>
 		</p:documentation>
 	</p:option>
-	<p:option name="tidy" select="true()" cx:as="xs:boolean">
-		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
-			<h2 px:role="name">Tidy up the DTBook</h2>
-			<p px:role="desc" xml:space="preserve">Apply tidying routines on the DTBook.</p>
-		</p:documentation>
-	</p:option>
-	<p:option name="simplifyHeadingLayout" select="false()" cx:as="xs:boolean" px:hidden="true">
-		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
-			<h2 px:role="name">Tidy - Simplify headings layout</h2>
-			<p px:role="desc" xml:space="preserve">Simplify the level structure
 
-Redundant level structure is sometimes used to mimic the original layout, but can pose a problem in
-some circumstances. By selecting this option the script simplifies the level structure by removing
-redundant levels (subordinate levels will be moved upwards). Note that the headings of the affected
-levels will also change, which will alter the appearance of the layout.</p>
-		</p:documentation>
-	</p:option>
-	<p:option name="externalizeWhitespace" select="false()" cx:as="xs:boolean" px:hidden="true">
+	<p:option name="mention-audio" select="'Acapela Group'" cx:as="xs:string">
 		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
-			<h2 px:role="name">Tidy - Externalize whitespaces</h2>
-			<p px:role="desc" xml:space="preserve">Externalize leading and trailing whitespace
-
-from em, strong, sub, sup, pagenum, noteref.</p>
+			<h2 px:role="name">Fournisseur de voix pour l'audio</h2>
+			<p px:role="desc">
+				Ajoute le fournisseur de voix audio au document pour la préparation audio.
+				Par défaut, ajoute 'Acapela Group'
+			</p>
 		</p:documentation>
 	</p:option>
+	
 	<p:option name="documentLanguage" select="''" px:hidden="true">
 		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
 			<h2 px:role="name">Tidy - Document language</h2>
 			<p px:role="desc">Set a document language</p>
 		</p:documentation>
 	</p:option>
-	<p:option name="narrator" select="false()" cx:as="xs:boolean">
-		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
-			<h2 px:role="name">Cleanup the document for audio synthesis</h2>
-			<p px:role="desc" xml:space="preserve">Apply cleaning routines on the document to prepare it for text-to-speech processes.</p>
-		</p:documentation>
-	</p:option>
+
 	<p:option name="publisher" select="''" cx:as="xs:string">
 		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
 			<h2 px:role="name">Narrator - Publisher</h2>
 			<p px:role="desc" xml:space="preserve">Publisher to be added as dc:Publisher if none is defined in the dtbook</p>
-		</p:documentation>
-	</p:option>
-	<p:option name="ApplySentenceDetection" select="true()" cx:as="xs:boolean">
-		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
-			<h2 px:role="name">Apply sentences detection</h2>
-			<p px:role="desc">Encapsulate sentences within the document</p>
-		</p:documentation>
-	</p:option>
-	<p:option name="WithDoctype" select="true()" cx:as="xs:boolean" px:hidden="true">
-		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
-			<h2 px:role="name">Include doctype in resulting DTBook(s)</h2>
-			<p px:role="desc" xml:space="preserve">Include doctype in resulting DTBook(s)
-
-The resulting DTBook will have a standard DTBook 2005-3 doctype, optionally with MathML declaration
-if MathML is present in the document.</p>
 		</p:documentation>
 	</p:option>
 
@@ -181,6 +145,14 @@ if MathML is present in the document.</p>
 	</p:import>
 
 
+	<p:variable name="repair" select="true()"/>
+	<p:variable name="tidy" select="true()"/>
+	<p:variable name="narrator" select="false()"/>
+	<p:variable name="simplifyHeadingLayout" select="true()"/>
+	<p:variable name="externalizeWhitespace" select="true()"/>
+	<p:variable name="ApplySentenceDetection" select="true()"/>
+	<p:variable name="WithDoctype" select="true()"/>
+
 	<!-- ******************************************************************* -->
 	<!-- DTBOOK CLEANUP: apply cleanup routines and optionally tag sentences -->
 	<!-- ******************************************************************* -->
@@ -205,7 +177,7 @@ if MathML is present in the document.</p>
 			<p:with-option name="publisher" select="$publisher"/>
 			<p:with-option name="ApplySentenceDetection" select="true()"/>
 			<p:with-option name="WithDoctype" select="$WithDoctype"/>
-			<p:with-option name="audio-mention" select="false()"/>
+			<p:with-option name="prepare-audio" select="false()"/>
 		</px:dtbook-clean>
 
 		<!-- Fileset + in-memory view of the cleaned DTBook, for the PEF outputs -->
@@ -225,104 +197,185 @@ if MathML is present in the document.</p>
 				<p:pipe step="dtbook" port="result.in-memory"/>
 			</p:input>
 		</px:dtbook-load>
+		<p:choose>
+			<p:when test="$braille">
+				<!-- PEF production, uncontracted French braille (NUM_INT) - an error must not stop the remaining steps -->
+				<p:try name="try-pef-int" px:message="Producing the NUM_INT PEF file (uncontracted braille)">
+					<p:group>
+						<p:output port="result" primary="true" sequence="true"/>
+						<!-- Medium for the PEF production: 30x28 pages, no duplex (maps the page-width/page-height/duplex options) -->
+						<p:variable name="medium"
+									select="pf:pef-assert-embossable(pf:css-parse-medium(('embossed AND (-daisy-format:pef)', map:merge((map:entry('device-width','30'), map:entry('device-height','28'), map:entry('duplex','false'), map:entry('-daisy-document-locale',(/*/@xml:lang,'und')[1]))))))">
+							<p:pipe step="load" port="result.in-memory"/>
+						</p:variable>
+						<px:dtbook-to-pef name="pef-int">
+							<p:input port="source.fileset">
+								<p:pipe step="load" port="result.fileset"/>
+							</p:input>
+							<p:input port="source.in-memory">
+								<p:pipe step="load" port="result.in-memory"/>
+							</p:input>
+							<p:with-option name="temp-dir" select="concat($temp-dir,'pef-int/')"/>
+							<p:with-option name="transform" select="'(liblouis-table:&quot;fr-bfu-comp6.utb&quot;)(translator:liblouis)(formatter:dotify)'"/>
+							<p:with-option name="parameters" select="'(hyphenation:&quot;auto&quot;)(line-spacing:&quot;single&quot;)(maximum-number-of-sheets:1000)(allow-volume-break-inside-leaf-section-factor:0)(prefer-volume-break-before-higher-level-factor:0)(notes-placement:&quot;end-of-book&quot;)'"/>
+							<p:with-option name="medium" select="$medium"/>
+						</px:dtbook-to-pef>
+						<!-- <p:store px:message="Storing the NUM_INT PEF file">
+							<p:input port="source">
+								<p:pipe step="pef-int" port="result"/>
+							</p:input>
+							<p:with-option name="href" select="concat(resolve-uri($result),$output-base,'_NUM_INT.pef')"/>
+						</p:store> -->
+						<!-- BRF outputs of the NUM_INT PEF: braille patterns converted to US / FR ASCII braille -->
+						<p:xslt name="brf-int-us" px:message="Converting the NUM_INT PEF to US BRF (US ASCII braille)">
+							<p:input port="source">
+								<p:pipe step="pef-int" port="result"/>
+							</p:input>
+							<p:input port="stylesheet">
+								<p:document href="pef-to-brf.xsl"/>
+							</p:input>
+							<p:input port="parameters">
+								<p:empty/>
+							</p:input>
+							<p:with-param name="target-code" select="'us'"/>
+						</p:xslt>
+						<p:store px:message="Storing the NUM_INT US BRF file" method="text" encoding="UTF-8">
+							<p:input port="source">
+								<p:pipe step="brf-int-us" port="result"/>
+							</p:input>
+							<p:with-option name="href" select="concat(resolve-uri($result),$output-base,'_NUM_INT_US.brf')"/>
+						</p:store>
+						<p:xslt name="brf-int-fr" px:message="Converting the NUM_INT PEF to FR BRF (FR ASCII braille)">
+							<p:input port="source">
+								<p:pipe step="pef-int" port="result"/>
+							</p:input>
+							<p:input port="stylesheet">
+								<p:document href="pef-to-brf.xsl"/>
+							</p:input>
+							<p:input port="parameters">
+								<p:empty/>
+							</p:input>
+							<p:with-param name="target-code" select="'fr'"/>
+						</p:xslt>
+						<p:store px:message="Storing the NUM_INT FR BRF file" method="text" encoding="windows-1252">
+							<p:input port="source">
+								<p:pipe step="brf-int-fr" port="result"/>
+							</p:input>
+							<p:with-option name="href" select="concat(resolve-uri($result),$output-base,'_NUM_INT_FR.brf')"/>
+						</p:store>
+						<p:identity name="pef-int-result">
+							<p:input port="source">
+								<p:pipe step="pef-int" port="result"/>
+							</p:input>
+						</p:identity>
+					</p:group>
+					<p:catch name="catch-int">
+						<p:output port="result" primary="true" sequence="true"/>
+						<p:identity name="catch-int-result">
+							<p:input port="source">
+								<p:empty/>
+							</p:input>
+						</p:identity>
+						<px:message severity="ERROR">
+							<p:input port="error">
+								<p:pipe step="catch-int" port="error"/>
+							</p:input>
+						</px:message>
+						<p:identity px:message="Failed to produce the NUM_INT PEF file, continuing with the remaining steps" px:message-severity="WARN"/>
+					</p:catch>
+				</p:try>
 
-		<!-- PEF production, uncontracted French braille (NUM_INT) - an error must not stop the remaining steps -->
-		<p:try name="try-pef-int" px:message="Producing the NUM_INT PEF file (uncontracted braille)">
-			<p:group>
-				<p:output port="result" primary="true" sequence="true"/>
-				<!-- Medium for the PEF production: 30x28 pages, no duplex (maps the page-width/page-height/duplex options) -->
-				<p:variable name="medium"
-				            select="pf:pef-assert-embossable(pf:css-parse-medium(('embossed AND (-daisy-format:pef)', map:merge((map:entry('device-width','30'), map:entry('device-height','28'), map:entry('duplex','false'), map:entry('-daisy-document-locale',(/*/@xml:lang,'und')[1]))))))">
-					<p:pipe step="load" port="result.in-memory"/>
-				</p:variable>
-				<px:dtbook-to-pef name="pef-int">
-					<p:input port="source.fileset">
-						<p:pipe step="load" port="result.fileset"/>
-					</p:input>
-					<p:input port="source.in-memory">
-						<p:pipe step="load" port="result.in-memory"/>
-					</p:input>
-					<p:with-option name="temp-dir" select="concat($temp-dir,'pef-int/')"/>
-					<p:with-option name="transform" select="'(liblouis-table:&quot;fr-bfu-comp6.utb&quot;)(translator:liblouis)(formatter:dotify)'"/>
-					<p:with-option name="parameters" select="'(hyphenation:&quot;auto&quot;)(line-spacing:&quot;single&quot;)(maximum-number-of-sheets:1000)(allow-volume-break-inside-leaf-section-factor:0)(prefer-volume-break-before-higher-level-factor:0)(notes-placement:&quot;end-of-book&quot;)'"/>
-					<p:with-option name="medium" select="$medium"/>
-				</px:dtbook-to-pef>
-				<p:store px:message="Storing the NUM_INT PEF file">
-					<p:input port="source">
-						<p:pipe step="pef-int" port="result"/>
-					</p:input>
-					<p:with-option name="href" select="concat(resolve-uri($result),$output-base,'_NUM_INT.pef')"/>
-				</p:store>
-				<p:identity name="pef-int-result">
-					<p:input port="source">
-						<p:pipe step="pef-int" port="result"/>
-					</p:input>
-				</p:identity>
-			</p:group>
-			<p:catch name="catch-int">
-				<p:output port="result" primary="true" sequence="true"/>
-				<p:identity name="catch-int-result">
-					<p:input port="source">
-						<p:empty/>
-					</p:input>
-				</p:identity>
-				<px:message severity="ERROR">
-					<p:input port="error">
-						<p:pipe step="catch-int" port="error"/>
-					</p:input>
-				</px:message>
-				<p:identity px:message="Failed to produce the NUM_INT PEF file, continuing with the remaining steps" px:message-severity="WARN"/>
-			</p:catch>
-		</p:try>
-
-		<!-- PEF production, contracted French braille (NUM_ABR) - an error must not stop the remaining steps -->
-		<p:try name="try-pef-abr" px:message="Producing the NUM_ABR PEF file (contracted braille)">
-			<p:group>
-				<p:output port="result" primary="true" sequence="true"/>
-				<!-- Medium for the PEF production: 30x28 pages, no duplex (maps the page-width/page-height/duplex options) -->
-				<p:variable name="medium"
-				            select="pf:pef-assert-embossable(pf:css-parse-medium(('embossed AND (-daisy-format:pef)', map:merge((map:entry('device-width','30'), map:entry('device-height','28'), map:entry('duplex','false'), map:entry('-daisy-document-locale',(/*/@xml:lang,'und')[1]))))))">
-					<p:pipe step="load" port="result.in-memory"/>
-				</p:variable>
-				<px:dtbook-to-pef name="pef-abr">
-					<p:input port="source.fileset">
-						<p:pipe step="load" port="result.fileset"/>
-					</p:input>
-					<p:input port="source.in-memory">
-						<p:pipe step="load" port="result.in-memory"/>
-					</p:input>
-					<p:with-option name="temp-dir" select="concat($temp-dir,'pef-abr/')"/>
-					<p:with-option name="transform" select="'(liblouis-table:&quot;fr-bfu-g2.ctb&quot;)(translator:liblouis)(formatter:dotify)'"/>
-					<p:with-option name="parameters" select="'(hyphenation:&quot;auto&quot;)(line-spacing:&quot;single&quot;)(maximum-number-of-sheets:1000)(allow-volume-break-inside-leaf-section-factor:0)(prefer-volume-break-before-higher-level-factor:0)(notes-placement:&quot;end-of-book&quot;)'"/>
-					<p:with-option name="medium" select="$medium"/>
-				</px:dtbook-to-pef>
-				<p:store px:message="Storing the NUM_ABR PEF file">
-					<p:input port="source">
-						<p:pipe step="pef-abr" port="result"/>
-					</p:input>
-					<p:with-option name="href" select="concat(resolve-uri($result),$output-base,'_NUM_ABR.pef')"/>
-				</p:store>
-				<p:identity name="pef-abr-result">
-					<p:input port="source">
-						<p:pipe step="pef-abr" port="result"/>
-					</p:input>
-				</p:identity>
-			</p:group>
-			<p:catch name="catch-abr">
-				<p:output port="result" primary="true" sequence="true"/>
-				<p:identity name="catch-abr-result">
-					<p:input port="source">
-						<p:empty/>
-					</p:input>
-				</p:identity>
-				<px:message severity="ERROR">
-					<p:input port="error">
-						<p:pipe step="catch-abr" port="error"/>
-					</p:input>
-				</px:message>
-				<p:identity px:message="Failed to produce the NUM_ABR PEF file, continuing with the remaining steps" px:message-severity="WARN"/>
-			</p:catch>
-		</p:try>
+				<!-- PEF production, contracted French braille (NUM_ABR) - an error must not stop the remaining steps -->
+				<p:try name="try-pef-abr" px:message="Producing the NUM_ABR PEF file (contracted braille)">
+					<p:group>
+						<p:output port="result" primary="true" sequence="true"/>
+						<!-- Medium for the PEF production: 30x28 pages, no duplex (maps the page-width/page-height/duplex options) -->
+						<p:variable name="medium"
+									select="pf:pef-assert-embossable(pf:css-parse-medium(('embossed AND (-daisy-format:pef)', map:merge((map:entry('device-width','30'), map:entry('device-height','28'), map:entry('duplex','false'), map:entry('-daisy-document-locale',(/*/@xml:lang,'und')[1]))))))">
+							<p:pipe step="load" port="result.in-memory"/>
+						</p:variable>
+						<px:dtbook-to-pef name="pef-abr">
+							<p:input port="source.fileset">
+								<p:pipe step="load" port="result.fileset"/>
+							</p:input>
+							<p:input port="source.in-memory">
+								<p:pipe step="load" port="result.in-memory"/>
+							</p:input>
+							<p:with-option name="temp-dir" select="concat($temp-dir,'pef-abr/')"/>
+							<p:with-option name="transform" select="'(liblouis-table:&quot;fr-bfu-g2.ctb&quot;)(translator:liblouis)(formatter:dotify)'"/>
+							<p:with-option name="parameters" select="'(hyphenation:&quot;auto&quot;)(line-spacing:&quot;single&quot;)(maximum-number-of-sheets:1000)(allow-volume-break-inside-leaf-section-factor:0)(prefer-volume-break-before-higher-level-factor:0)(notes-placement:&quot;end-of-book&quot;)'"/>
+							<p:with-option name="medium" select="$medium"/>
+						</px:dtbook-to-pef>
+						<!-- <p:store px:message="Storing the NUM_ABR PEF file">
+							<p:input port="source">
+								<p:pipe step="pef-abr" port="result"/>
+							</p:input>
+							<p:with-option name="href" select="concat(resolve-uri($result),$output-base,'_NUM_ABR.pef')"/>
+						</p:store> -->
+						<!-- BRF outputs of the NUM_ABR PEF: braille patterns converted to US / FR ASCII braille -->
+						<p:xslt name="brf-abr-us" px:message="Converting the NUM_ABR PEF to US BRF (US ASCII braille)">
+							<p:input port="source">
+								<p:pipe step="pef-abr" port="result"/>
+							</p:input>
+							<p:input port="stylesheet">
+								<p:document href="pef-to-brf.xsl"/>
+							</p:input>
+							<p:input port="parameters">
+								<p:empty/>
+							</p:input>
+							<p:with-param name="target-code" select="'us'"/>
+						</p:xslt>
+						<p:store px:message="Storing the NUM_ABR US BRF file" method="text" encoding="UTF-8">
+							<p:input port="source">
+								<p:pipe step="brf-abr-us" port="result"/>
+							</p:input>
+							<p:with-option name="href" select="concat(resolve-uri($result),$output-base,'_NUM_ABR_US.brf')"/>
+						</p:store>
+						<p:xslt name="brf-abr-fr" px:message="Converting the NUM_ABR PEF to FR BRF (FR ASCII braille)">
+							<p:input port="source">
+								<p:pipe step="pef-abr" port="result"/>
+							</p:input>
+							<p:input port="stylesheet">
+								<p:document href="pef-to-brf.xsl"/>
+							</p:input>
+							<p:input port="parameters">
+								<p:empty/>
+							</p:input>
+							<p:with-param name="target-code" select="'fr'"/>
+						</p:xslt>
+						<p:store px:message="Storing the NUM_ABR FR BRF file" method="text" encoding="windows-1252">
+							<p:input port="source">
+								<p:pipe step="brf-abr-fr" port="result"/>
+							</p:input>
+							<p:with-option name="href" select="concat(resolve-uri($result),$output-base,'_NUM_ABR_FR.brf')"/>
+						</p:store>
+						<p:identity name="pef-abr-result">
+							<p:input port="source">
+								<p:pipe step="pef-abr" port="result"/>
+							</p:input>
+						</p:identity>
+					</p:group>
+					<p:catch name="catch-abr">
+						<p:output port="result" primary="true" sequence="true"/>
+						<p:identity name="catch-abr-result">
+							<p:input port="source">
+								<p:empty/>
+							</p:input>
+						</p:identity>
+						<px:message severity="ERROR">
+							<p:input port="error">
+								<p:pipe step="catch-abr" port="error"/>
+							</p:input>
+						</px:message>
+						<p:identity px:message="Failed to produce the NUM_ABR PEF file, continuing with the remaining steps" px:message-severity="WARN"/>
+					</p:catch>
+				</p:try>
+				<p:sink/>
+			</p:when>
+			<p:otherwise>
+				<p:sink/>
+			</p:otherwise>
+		</p:choose>
 
 		<!-- Copying dtbook side resources (from the parsed input document, so that the resources are discovered) -->
 		<px:fileset-add-entry media-type="application/x-dtbook+xml" name="dtbook-res">
@@ -350,7 +403,7 @@ if MathML is present in the document.</p>
 				<p:pipe step="copy" port="result.in-memory"/>
 			</p:input>
 		</px:fileset-store>
-
+		
 		<!-- Clean again with the audio mention added: used for the DTBook, XHTML5 and HTML4 outputs -->
 		<px:dtbook-clean name="cleaned-audio">
 			<p:input port="source">
@@ -363,9 +416,11 @@ if MathML is present in the document.</p>
 			<p:with-option name="documentLanguage" select="$documentLanguage"/>
 			<p:with-option name="narrator" select="$narrator"/>
 			<p:with-option name="publisher" select="$publisher"/>
-			<p:with-option name="ApplySentenceDetection" select="true()"/>
+			<p:with-option name="ApplySentenceDetection" select="$ApplySentenceDetection"/>
 			<p:with-option name="WithDoctype" select="$WithDoctype"/>
-			<p:with-option name="audio-mention" select="true()"/>
+			<p:with-option name="prepare-audio" select="true()"/>
+			<p:with-option name="mention-audio" select="$mention-audio"/>
+			<p:with-option name="add-pages" select="true()"/>
 		</px:dtbook-clean>
 
 		<p:store name="store-final" px:message="Storing the updated DTBook ...">
@@ -411,6 +466,71 @@ if MathML is present in the document.</p>
 			<p:with-option name="temp-dir" select="concat($temp-dir,'dtbook-to-html/')"/>
 			<p:with-option name="validation" select="'off'"/>
 		</px:dtbook-to-html>
+		<!-- Normalize the heading levels of the XHTML5 file (the dtbook-to-html export starts at
+		     h3): each heading gets the rank of its nearest ancestor heading + 1, top-level headings
+		     become h1 -->
+		<p:xslt name="normalize-headings" px:message="Normalizing the heading levels of the XHTML5 file">
+			<p:input port="source">
+				<p:pipe step="to-xhtml" port="result.in-memory"/>
+			</p:input>
+			<p:input port="stylesheet">
+				<p:document href="normalize-heading-levels.xsl"/>
+			</p:input>
+			<p:input port="parameters">
+				<p:empty/>
+			</p:input>
+		</p:xslt>
+		<!-- Extract the DTBook metadata (head/meta) and copy it back into the HTML4 file head:
+		     the meta tag definition is the same in DTBook and HTML4 -->
+		<p:filter name="dtbook-metas" select="/dtb:dtbook/dtb:head/dtb:meta" px:message="Extracting the DTBook metadata">
+			<p:input port="source">
+				<p:pipe step="reload-final" port="result"/>
+			</p:input>
+		</p:filter>
+		<p:insert name="xhtml-with-metas" match="/*:html/*:head" position="last-child" px:message="Copying the DTBook metadata back into the XHTML5 head">
+			<p:input port="source">
+				<p:pipe step="normalize-headings" port="result"/>
+			</p:input>
+			<p:input port="insertion">
+				<p:pipe step="dtbook-metas" port="result"/>
+			</p:input>
+		</p:insert>
+		<!-- Rebuild the inserted meta elements in the namespace of the HTML document, dropping the
+		     namespace declarations inherited from the DTBook (e.g. xmlns:mml) -->
+		<p:xslt name="xhtml-final" px:message="Moving the copied DTBook metadata to the XHTML namespace">
+			<p:input port="source">
+				<p:pipe step="xhtml-with-metas" port="result"/>
+			</p:input>
+			<p:input port="stylesheet">
+				<p:inline exclude-inline-prefixes="#all">
+					<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="2.0"
+					                xmlns="http://www.w3.org/1999/xhtml"
+					                xpath-default-namespace="http://www.w3.org/1999/xhtml"
+					                exclude-result-prefixes="#all">
+						<xsl:template match="@*|node()">
+							<xsl:copy copy-namespaces="no">
+								<xsl:apply-templates select="@*|node()"/>
+							</xsl:copy>
+						</xsl:template>
+						<xsl:template match="head/*:meta[namespace-uri()='http://www.daisy.org/z3986/2005/dtbook/']">
+							<meta>
+								<xsl:copy-of select="@*"/>
+							</meta>
+						</xsl:template>
+					</xsl:stylesheet>
+				</p:inline>
+			</p:input>
+			<p:input port="parameters">
+				<p:empty/>
+			</p:input>
+		</p:xslt>
+		
+		<!-- <p:identity name="xhtml-final">
+			<p:input port="source">
+				<p:pipe step="normalize-headings" port="result"/>
+			</p:input>
+		</p:identity> -->
+
 		<!-- Store only the XHTML5 document (not the intermediary ZedAI files) -->
 		<px:fileset-filter name="xhtml-only" media-types="application/xhtml+xml">
 			<p:input port="source">
@@ -422,7 +542,7 @@ if MathML is present in the document.</p>
 				<p:pipe step="xhtml-only" port="result"/>
 			</p:input>
 			<p:input port="in-memory.in">
-				<p:pipe step="to-xhtml" port="result.in-memory"/>
+				<p:pipe step="xhtml-final" port="result"/>
 			</p:input>
 		</px:fileset-store>
 
@@ -437,17 +557,65 @@ if MathML is present in the document.</p>
 				<p:pipe step="reload-xhtml" port="result"/>
 			</p:input>
 		</px:html-downgrade>
-		<p:store px:message="Storing the HTML4 file">
+		<!-- Normalize the heading levels of the XHTML5 file (the dtbook-to-html export starts at
+		     h3): each heading gets the rank of its nearest ancestor heading + 1, top-level headings
+		     become h1 -->
+		<p:xslt name="normalize-headings-html" px:message="Normalizing the heading levels of the XHTML5 file">
 			<p:input port="source">
 				<p:pipe step="to-html4" port="result"/>
+			</p:input>
+			<p:input port="stylesheet">
+				<p:document href="normalize-heading-levels.xsl"/>
+			</p:input>
+			<p:input port="parameters">
+				<p:empty/>
+			</p:input>
+		</p:xslt>
+		<!-- TODO : générer un ncc.html à partir du html4 -->
+
+		<p:identity name="html-final">
+			<p:input port="source">
+				<p:pipe step="normalize-headings-html" port="result"/>
+			</p:input>
+		</p:identity>
+		
+
+		<p:store px:message="Storing the HTML4 file">
+			<p:input port="source">
+				<p:pipe step="html-final" port="result"/>
 			</p:input>
 			<p:with-option name="href" select="concat(resolve-uri($result),$output-base,'.html')"/>
 		</p:store>
 
+		<p:xslt name="generate-ncc" px:message="Generating the NCC file">
+			<p:input port="source">
+				<p:pipe step="reload-final" port="result"/>
+			</p:input>
+			<p:input port="stylesheet">
+				<p:document href="dtbook-to-ncc.xsl"/>
+			</p:input>
+			<p:input port="parameters">
+				<p:empty/>
+			</p:input>
+		</p:xslt>
+		<p:store px:message="Storing the fake NCC file">
+			<p:input port="source">
+				<p:pipe step="generate-ncc" port="result"/>
+			</p:input>
+			<p:with-option name="href" select="concat(resolve-uri($result),'ncc.html')"/>
+		</p:store>
+
+		<!-- traitement en epub3 (pour mediaoverlay) et daisy2.02 texte pre-synthese  annulé
+		   - le traitement coté pipeline s'avère assez couteux en temps supplémentaire
+		     Pour le moment, mon idée serait de générés le dtbook prêt pour synthèse audio (envoyé a mon programme de synthèse dtbook vers smil1+audio+ncc.html)
+		     Puis dans le smil 1 remplacer le lien xml dtbook vers le html correspondant
+			 Puis génération du ncc.html à partir des smils et du contenu html
+			 (récupérer les titres + les pages)
+		 -->
 		<!-- EPUB3 output, produced with the dtbook-to-epub3 script from the stored DTBook (with the audio
 		     mention). The script names the EPUB after the DTBook base name: ${base}.epub in the output folder.
 		     An error must not stop the remaining steps -->
-		<p:try name="try-epub" px:message="Producing the EPUB3 file">
+		<!-- <p:try name="try-epub" px:message="Producing the EPUB3 file">
 			<p:group>
 				<p:output port="result" primary="true" sequence="true"/>
 				<px:dtbook-to-epub3.script name="to-epub">
@@ -479,13 +647,13 @@ if MathML is present in the document.</p>
 				</px:message>
 				<p:identity px:message="Failed to produce the EPUB3 file, continuing with the remaining steps" px:message-severity="WARN"/>
 			</p:catch>
-		</p:try>
+		</p:try> -->
 
 		<!-- DAISY 2.02 output, produced with the epub3-to-daisy202 script from the EPUB3 file. The script
 		     stores the DAISY 2.02 file-set in a subfolder of its result folder named after the EPUB
 		     dc:identifier; that subfolder is copied to ${base}_daisy202 in the output folder.
 		     An error must not stop the remaining steps -->
-		<p:try name="try-daisy202" px:message="Producing the DAISY 2.02 file-set">
+		<!-- <p:try name="try-daisy202" px:message="Producing the DAISY 2.02 file-set">
 			<p:group>
 				<p:output port="result" primary="true" sequence="true"/>
 				<p:variable name="daisy202-temp" select="concat($temp-dir,'daisy202/')"/>
@@ -500,7 +668,6 @@ if MathML is present in the document.</p>
 						<p:pipe step="to-daisy202" port="validation-status"/>
 					</p:input>
 				</p:identity>
-				<!-- the DAISY 2.02 file-set has been stored in a single subfolder of $daisy202-temp -->
 				<p:directory-list name="daisy202-list" cx:depends-on="daisy202-done">
 					<p:with-option name="path" select="$daisy202-temp"/>
 				</p:directory-list>
@@ -509,7 +676,6 @@ if MathML is present in the document.</p>
 						<p:pipe step="daisy202-list" port="result"/>
 					</p:with-option>
 				</px:fileset-from-dir>
-				<!-- move the DAISY 2.02 file-set to ${base}_daisy202 in the output folder -->
 				<px:fileset-copy name="move-daisy202">
 					<p:input port="source.fileset">
 						<p:pipe step="daisy202-fileset" port="result"/>
@@ -544,11 +710,12 @@ if MathML is present in the document.</p>
 				</px:message>
 				<p:identity px:message="Failed to produce the DAISY 2.02 file-set, continuing with the remaining steps" px:message-severity="WARN"/>
 			</p:catch>
-		</p:try>
+		</p:try> -->
 
 		<p:sink>
 			<p:input port="source">
-				<p:pipe step="try-daisy202" port="result"/>
+				<p:pipe step="html-final" port="result"/>
+				<p:pipe step="generate-ncc" port="result"/>
 			</p:input>
 		</p:sink>
 	</p:for-each>

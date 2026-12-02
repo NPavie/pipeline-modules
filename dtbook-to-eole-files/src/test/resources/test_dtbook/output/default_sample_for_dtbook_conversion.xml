@@ -51,7 +51,7 @@
 		<meta name="schema:accessibilityHazard" content="none"/>
 	</head>
 	<book showin="blp">
-		<frontmatter><doctitle><sent id="id_1">Default word sample for docx-to-dtbook tests</sent></doctitle><docauthor><sent id="id_2">PAVIE Nicolas</sent></docauthor><level1 id="mentions_avh"><p id="mentions_legales"><sent id="legals_avh_1">Cette adaptation est réalisée et diffusée par l’Association Valentin Haüy dans le cadre de l’exception au droit d’auteur en faveur des personnes en situation de handicap prévue aux articles L. 122-5, L. 122-5-1 et L. 122-5-2 et R. 122-13 à 22 du code de la propriété intellectuelle.</sent><sent id="legals_avh_2">Cette adaptation ne peut être utilisée que par la personne qui l’a empruntée et ne doit en aucune manière être transmise à un tiers de quelque façon que ce soit.</sent></p><p id="mentions_audio"><sent id="legals_audio_1">Ce livre vous est lu par les voix d’Acapela Group.</sent></p></level1>
+		<frontmatter><doctitle id="doctitle"><pagenum id="pagenum_1">1</pagenum><sent id="id_1">Default word sample for docx-to-dtbook tests</sent></doctitle><docauthor><sent id="id_2">PAVIE Nicolas</sent></docauthor><level1 id="mentions_avh"><p id="mentions_legales"><sent id="legals_avh_1">Cette adaptation est réalisée et diffusée par l’Association Valentin Haüy dans le cadre de l’exception au droit d’auteur en faveur des personnes en situation de handicap prévue aux articles L. 122-5, L. 122-5-1 et L. 122-5-2 et R. 122-13 à 22 du code de la propriété intellectuelle.</sent><sent id="legals_avh_2">Cette adaptation ne peut être utilisée que par la personne qui l’a empruntée et ne doit en aucune manière être transmise à un tiers de quelque façon que ce soit.</sent></p><p id="mentions_audio"><sent id="legals_audio_1">Ce livre vous est lu par les voix d’Acapela Group.</sent></p></level1>
 			
 			
 		</frontmatter>
@@ -63,7 +63,7 @@
 				<p><sent id="id_6">This document includes a generated table of content</sent></p>
 			</level1>
 			<level1 class="print_toc">
-				<h1><sent id="id_7">Table des matières</sent></h1>
+				<h1><pagenum id="pagenum_2">2</pagenum><sent id="id_7">Table des matières</sent></h1>
 				<list type="pl">
 					<li>
 						<lic> <sent id="id_8">Text processing</sent></lic>
@@ -101,27 +101,27 @@
 			</level1>
 			<level1><p/></level1>
 			<level1>
-				<h1>  <sent id="id_24">Text processing</sent></h1>
+				<h1><pagenum id="pagenum_3">3</pagenum>  <sent id="id_24">Text processing</sent></h1>
 				<level2>
-					<h2>  <sent id="id_25">Text decorations</sent></h2>
+					<h2><pagenum id="pagenum_4">4</pagenum>  <sent id="id_25">Text decorations</sent></h2>
 					<p xml:lang="fr-FR"><sent id="id_26"><span xml:lang="en-US">Lorem <em>ipsum dolor sit amet,</em> consectetur adipiscing elit. </span>Suspendisse eros felis, blandit ac vestibulum eget, interdum eu odio.</sent> <sent id="id_27"><strong>Curabitur placerat sed urna</strong> eget vestibulum.</sent> <sent id="id_28">Etiam consectetur, enim dictum efficitur consequat, lacus elit ultricies orci, quis tincidunt tellus leo id massa.</sent> <sent id="id_29">Nulla ac tristique massa.</sent> <sent id="id_30">Fusce laoreet facilisis molestie.</sent> <sent id="id_31">Quisque rutrum, risus tincidunt aliquet varius<em>, diam <strong>ligula finibus</strong> metus,</em> non gravida augue justo non dui.</sent> <sent id="id_32">Donec maximus vel mi auctor eleifend.</sent> <sent id="id_33">Quisque sit amet massa vel ipsum consectetur fringilla.</sent> <sent id="id_34">Aliquam luctus elementum neque, <strong>sit amet <em>tristique urna</em> tempus id. Mauris vitae</strong> libero ut mi finibus malesuada sit amet <sup>eu tortor</sup>.</sent> <sent id="id_35">Vivamus <sub>eleifend fermentum</sub> rhoncus.</sent> <sent id="id_36">Fusce <sup>eleifend <strong>orci</strong> tempus</sup> libero fringilla, at gravida <sub>libero <em>vulputate</em>.</sub></sent> <sent id="id_37"><sub>Sed</sub> ac volutpat nisl.</sent> <sent id="id_38">Suspendisse sed ornare sem.</sent> </p>
 					<level3>
-						<h3 xml:lang="fr-FR">  <sent id="id_39">Page 2</sent></h3>
+						<h3 xml:lang="fr-FR"><pagenum id="pagenum_5">5</pagenum>  <sent id="id_39">Page 2</sent></h3>
 						<p/>
 					</level3>
 				</level2>
 				<level2>
-					<h2 xml:lang="fr-FR">  <sent id="id_40">Text alignment</sent></h2>
+					<h2 xml:lang="fr-FR"><pagenum id="pagenum_6">6</pagenum>  <sent id="id_40">Text alignment</sent></h2>
 					<p xml:lang="fr-FR"><sent id="id_41">Nullam sit amet arcu molestie, aliquet quam vitae, scelerisque mauris.</sent> <sent id="id_42">Duis orci tortor, eleifend a dui ut, bibendum ultricies est.</sent> <sent id="id_43">Pellentesque lacinia leo lacinia elit eleifend placerat.</sent> <sent id="id_44">Etiam justo tellus, rutrum in justo eu, laoreet porttitor urna.</sent> <sent id="id_45">Integer fringilla elit quis magna sollicitudin, eu cursus nisi consequat.</sent> <sent id="id_46">Suspendisse eget dolor cursus, vulputate nisl id, pharetra orci.</sent> <sent id="id_47">Morbi tincidunt convallis nulla sed mattis.</sent> <sent id="id_48">Donec ac eleifend nulla.</sent> <sent id="id_49">In consectetur augue nisi, eu vestibulum nisl pulvinar et.</sent></p>
-					<p xml:lang="fr-FR"><sent id="id_50">Nam volutpat molestie magna vitae porta.</sent> <sent id="id_51">Cras commodo neque ut nulla efficitur, sit amet dapibus massa mattis.</sent> <sent id="id_52">Aenean sit amet ante fringilla, auctor arcu ut, interdum velit.</sent> <sent id="id_53">Vestibulum porttitor quam a urna tempus bibendum.</sent> <sent id="id_54">Fusce orci augue, pharetra sit amet nisl dictum, dignissim finibus mauris.</sent> <span xml:lang="en-US"><sent id="id_55">Curabitur vestibulum accumsan leo.</sent> </span><sent id="id_56"><span xml:lang="en-US">Sed eget gravida tortor, at egestas massa. </span>Donec sit amet erat et diam commodo blandit non a velit.</sent> <sent id="id_57">Vivamus sit amet elementum ex.</sent> <sent id="id_58">Praesent consectetur, magna id luctus gravida, elit metus ullamcorper lorem, ut imperdiet eros ipsum id nulla.</sent> <sent id="id_59">Aenean sit amet maximus sapien.</sent> <sent id="id_60">Ut neque metus, consectetur eu metus nec, efficitur tincidunt lectus.</sent> <sent id="id_61">Donec sollicitudin, justo nec malesuada volutpat, nulla ante bibendum urna, id accumsan felis ante ut diam</sent><sent id="id_62"><noteref idref="#footnote-1" class="Footnote">1</noteref>.</sent> </p>
+					<p xml:lang="fr-FR"><sent id="id_50">Nam volutpat molestie magna vitae porta.</sent> <sent id="id_51">Cras commodo neque ut nulla efficitur, sit amet dapibus massa mattis.</sent> <sent id="id_52">Aenean sit amet ante fringilla, auctor arcu ut, interdum velit.</sent> <sent id="id_53">Vestibulum porttitor quam a urna tempus bibendum.</sent> <sent id="id_54">Fusce orci augue, pharetra sit amet nisl dictum, dignissim finibus mauris.</sent> <span xml:lang="en-US"><sent id="id_55">Curabitur vestibulum accumsan leo.</sent> </span><sent id="id_56"><span xml:lang="en-US">Sed eget gravida tortor, at egestas massa. </span>Donec sit amet erat et diam commodo blandit non a velit.</sent> <sent id="id_57">Vivamus sit amet elementum ex.</sent> <pagenum id="pagenum_7">7</pagenum><sent id="id_58">Praesent consectetur, magna id luctus gravida, elit metus ullamcorper lorem, ut imperdiet eros ipsum id nulla.</sent> <sent id="id_59">Aenean sit amet maximus sapien.</sent> <sent id="id_60">Ut neque metus, consectetur eu metus nec, efficitur tincidunt lectus.</sent> <sent id="id_61">Donec sollicitudin, justo nec malesuada volutpat, nulla ante bibendum urna, id accumsan felis ante ut diam</sent><sent id="id_62"><noteref idref="#footnote-1" class="Footnote">1</noteref>.</sent> </p>
 					<p xml:lang="fr-FR"><sent id="id_63">Sed faucibus metus tortor, non aliquam est malesuada quis.</sent> <sent id="id_64">Vivamus lobortis nibh et libero pharetra, eget blandit tellus suscipit.</sent> <sent id="id_65">Quisque congue mauris a dui congue placerat.</sent> <sent id="id_66">Nunc egestas nisi sit amet mi tempus vehicula eget eget libero.</sent> <sent id="id_67">Praesent ullamcorper lacus fringilla libero varius, ac lobortis tortor fringilla.</sent> <sent id="id_68">Sed tincidunt nulla ac augue ullamcorper viverra.</sent> <sent id="id_69">Vestibulum vestibulum, urna id consequat vehicula, eros ligula sollicitudin leo, non hendrerit nulla purus eget tellus.</sent> <sent id="id_70">Etiam id bibendum ante, quis dapibus massa.</sent> </p>
-					<p xml:lang="fr-FR"><sent id="id_71">Quisque id ultrices velit, ut lacinia lorem.</sent> <sent id="id_72">Phasellus a aliquam ex, vitae sodales odio.</sent> <sent id="id_73">Praesent pellentesque sapien quis commodo placerat.</sent> <sent id="id_74">Praesent vel lectus facilisis, eleifend eros vel, convallis metus.</sent> <sent id="id_75">Interdum et malesuada fames ac ante ipsum primis in faucibus.</sent> <sent id="id_76">Pellentesque pretium tincidunt diam ut aliquam.</sent> <sent id="id_77">Quisque cursus tortor laoreet, tristique lorem id, iaculis purus.</sent> <sent id="id_78">Fusce blandit turpis turpis, id vestibulum metus mattis in.</sent> <sent id="id_79">Maecenas tristique gravida lobortis.</sent> </p>
+					<p xml:lang="fr-FR"><sent id="id_71">Quisque id ultrices velit, ut lacinia lorem.</sent> <sent id="id_72">Phasellus a aliquam ex, vitae sodales odio.</sent> <sent id="id_73">Praesent pellentesque sapien quis commodo placerat.</sent> <sent id="id_74">Praesent vel lectus facilisis, eleifend eros vel, convallis metus.</sent> <sent id="id_75">Interdum et malesuada fames ac ante ipsum primis in faucibus.</sent> <pagenum id="pagenum_8">8</pagenum><sent id="id_76">Pellentesque pretium tincidunt diam ut aliquam.</sent> <sent id="id_77">Quisque cursus tortor laoreet, tristique lorem id, iaculis purus.</sent> <sent id="id_78">Fusce blandit turpis turpis, id vestibulum metus mattis in.</sent> <sent id="id_79">Maecenas tristique gravida lobortis.</sent> </p>
 					<note id="footnote-1" class="Footnote">
 						<p> <sent id="id_80">This is a simple footnote with some text and an abbreviation <abbr>etc.</abbr> and an acronym <acronym pronounce="no">T.T.</acronym> in a footnote.</sent></p>
 					</note>
 				</level2>
 				<level2>
-					<h2>  <sent id="id_81">Testing acronyms and abbreviations</sent></h2>
+					<h2><pagenum id="pagenum_9">9</pagenum>  <sent id="id_81">Testing acronyms and abbreviations</sent></h2>
 					<p><sent id="id_82">Let’s say I need to add the abbreviation <abbr>etc.</abbr> for example.</sent></p>
 					<p><sent id="id_83">Or I need to use <abbr>etal.</abbr> as a reference to an article.</sent></p>
 					<p><sent id="id_84">And then I use it again here: <abbr>etal.</abbr> and <abbr>etc.</abbr> .</sent></p>
@@ -129,7 +129,7 @@
 					<p><sent id="id_86">PRINT PAGE 3</sent></p>
 				</level2>
 				<level2>
-					<h2>  <sent id="id_87">Testing special blocks</sent></h2>
+					<h2><pagenum id="pagenum_10">10</pagenum>  <sent id="id_87">Testing special blocks</sent></h2>
 					<p><sent id="id_88">This is a paragraph</sent></p>
 					<sidebar xml:lang="fr-FR" render="optional">
 						<hd><sent id="id_89">This is a head for</sent></hd>
@@ -159,7 +159,7 @@
 						<li><p xml:lang="sv-SE"><sent id="id_103">With a list following for a bugfix evaluation</sent></p></li>
 						<li><p xml:lang="sv-SE"><sent id="id_104">blablabla</sent></p></li>
 					</list>
-					<p xml:lang="fr-FR"><sent id="id_105">Testing epigraphs :</sent></p>
+					<p xml:lang="fr-FR"><pagenum id="pagenum_11">11</pagenum><sent id="id_105">Testing epigraphs :</sent></p>
 					<epigraph xml:lang="fr-FR">
 						<p><sent id="id_106">This is a simple epigraph test that i’m writing.</sent></p>
 						<p><sent id="id_107">In creating, the only hard thing’s to begin : a grass blade’s no easier to make than an oak.</sent></p>
@@ -167,7 +167,7 @@
 					</epigraph>
 				</level2>
 				<level2>
-					<h2>  <sent id="id_109">Manually inserted breaks</sent></h2>
+					<h2><pagenum id="pagenum_12">12</pagenum>  <sent id="id_109">Manually inserted breaks</sent></h2>
 					<p><sent id="id_110">This is a first text<noteref idref="#footnote-2" class="Footnote">2</noteref> followed by a page break :</sent></p>
 					<p><sent id="id_111">This is a second text followed by a continous section break:</sent></p>
 					<p><sent id="id_112">This is a third text<noteref idref="#endnote-1" class="Endnote">1</noteref> followed by a section page break :</sent> </p>
@@ -178,9 +178,9 @@
 				</level2>
 			</level1>
 			<level1>
-				<h1>  <sent id="id_116">Eléments and objects</sent></h1>
+				<h1><pagenum id="pagenum_13">13</pagenum>  <sent id="id_116">Eléments and objects</sent></h1>
 				<level2>
-					<h2>  <sent id="id_117">Images</sent></h2>
+					<h2><pagenum id="pagenum_14">14</pagenum>  <sent id="id_117">Images</sent></h2>
 					<p><sent id="id_118">This an isolated image :</sent></p>
 					<p>
 						<imggroup>
@@ -212,7 +212,7 @@
 					<p><imggroup><img src="default_sample_for_dtbook_conversion-Shape10.png" alt="" id="Shape10"/></imggroup><sent id="id_132">Trying image groups with languages</sent></p>
 				</level2>
 				<level2>
-					<h2>  <sent id="id_133">Equations</sent></h2>
+					<h2><pagenum id="pagenum_15">15</pagenum>  <sent id="id_133">Equations</sent></h2>
 					<p><sent id="id_134">This a test<noteref idref="#endnote-2" class="Endnote">2</noteref> with an basic equation</sent></p>
 					<p xml:lang="fr-FR">
 						<mml:math xmlns:dtbook="http://www.daisy.org/z3986/2005/dtbook/" display="block" id="id_135">
@@ -268,7 +268,7 @@
 					</p>
 				</level2>
 				<level2>
-					<h2>  <sent id="id_137">Tables</sent></h2>
+					<h2><pagenum id="pagenum_16">16</pagenum>  <sent id="id_137">Tables</sent></h2>
 					<p><sent id="id_138">This is a table with a header row</sent></p>
 					<table border="1">
 						<tbody>
@@ -298,7 +298,7 @@
 							</tr>
 						</tbody>
 					</table>
-					<p><sent id="id_155">The same table with a caption</sent></p>
+					<p><pagenum id="pagenum_17">17</pagenum><sent id="id_155">The same table with a caption</sent></p>
 					<table border="1">
 						<tbody>
 							<tr>
@@ -331,7 +331,7 @@
 						<caption><sent id="id_172">This is a table with headers <em>entête</em> on row and column and several <em>langage</em> marked.</sent> </caption>
 						<tbody>
 							<tr>
-								<td><p><sent id="id_173">Header col 1</sent></p></td>
+								<td><p><pagenum id="pagenum_18">18</pagenum><sent id="id_173">Header col 1</sent></p></td>
 								<td><p><sent id="id_174">Header col 2</sent></p></td>
 								<td><p><sent id="id_175">Header col 2</sent></p></td>
 								<td><p><sent id="id_176">Header col 2</sent></p></td>
@@ -357,7 +357,7 @@
 							<tr>
 								<td><p><sent id="id_189">Header row 4</sent></p></td>
 								<td><p><sent id="id_190">cvb</sent></p></td>
-								<td><p><sent id="id_191">aa</sent></p></td>
+								<td><p><pagenum id="pagenum_19">19</pagenum><sent id="id_191">aa</sent></p></td>
 								<td><p> <sent id="id_192">zeza</sent></p></td>
 							</tr>
 						</tbody>

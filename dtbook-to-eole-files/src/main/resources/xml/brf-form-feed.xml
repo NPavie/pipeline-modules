@@ -1,0 +1,4 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<!-- A single form feed character (U+000C): not a valid XML 1.0 character, but XML 1.1
+     allows it as a character reference. Loaded with document() by pef-to-brf.xsl. -->
+<ff>&#xC;</ff>

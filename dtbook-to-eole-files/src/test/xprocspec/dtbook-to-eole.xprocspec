@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:description xmlns:x="http://www.daisy.org/ns/xprocspec"
+    xmlns:pxi="http://www.daisy.org/ns/pipeline/xproc/internal"
+    xmlns:px="http://www.daisy.org/ns/pipeline/xproc"
+     xmlns:cx="http://xmlcalabash.com/ns/extensions"
+    xmlns:d="http://www.daisy.org/ns/pipeline/data"
+    xmlns:c="http://www.w3.org/ns/xproc-step"
+    script="../../main/resources/xml/dtbook-to-eole.xpl">
+
+  <x:scenario label="test_dtbook">
+    <x:call step="px:dtbook-to-eole.script">
+        <x:input  port="source">
+            <x:document
+                type="file"
+                href="../resources/test_dtbook/input/default_sample_for_dtbook_conversion.xml"/>
+        </x:input>
+        <x:option name="result" select="concat($temp-dir,'test_dtbook/output/')"/>
+        <x:option name="temp-dir" select="concat($temp-dir,'test_dtbook/temp/')"/>
+        <x:option name="braille" select="false()" />
+    </x:call>
+    <x:context label="directory">
+        <x:document type="directory" base-uri="temp-dir" href="test_dtbook/output/"/>
+    </x:context>
+    <x:expect label="expected output files" type="xpath"
+              test="count(/*/*[@name='default_sample_for_dtbook_conversion.xml'])=1 and
+                    count(/*/*[@name='default_sample_for_dtbook_conversion.xhtml'])=1 and
+                    count(/*/*[@name='default_sample_for_dtbook_conversion.html'])=1 and
+                    count(/*/*[ends-with(@name,'.jpg') or ends-with(@name,'.png')])=9" equals="true()"/>
+    <x:context label="daisy202 directory">
+        <x:document type="directory" base-uri="temp-dir" href="test_dtbook/output/default_sample_for_dtbook_conversion_daisy202/"/>
+    </x:context>
+    <x:expect label="DAISY 2.02 file-set contains ncc.html" type="xpath"
+              test="count(/*/*[@name='ncc.html'])=1" equals="true()"/>
+    <x:context label="result">
+        <x:document type="file" base-uri="temp-dir" href="test_dtbook/output/default_sample_for_dtbook_conversion.xml"/>
+    </x:context>
+    <x:expect label="result" type="compare">
+        <x:document
+            type="file"
+            href="../resources/test_dtbook/output/default_sample_for_dtbook_conversion.xml"/>
+    </x:expect>
+    <x:expect label="audio mention present" type="xpath"
+              test="count(//*[@id='mentions_audio'])=1 and count(//*[@id='mentions_legales'])=1" equals="true()"/>
+    <x:expect label="no dtb-prefixed elements in the result" type="xpath"
+              test="count(//*[starts-with(name(),'dtb:')])=0" equals="true()"/>
+    <x:expect label="pagenum ids are unique, generated ones numbered 1..N" type="xpath"
+              test="count(//*:pagenum/@id)=count(distinct-values(//*:pagenum/@id)) and
+                    count(//*:pagenum[starts-with(@id,'pagenum_')][@id != concat('pagenum_',text())])=0 and
+                    max(//*:pagenum[starts-with(@id,'pagenum_')]/text())=count(//*:pagenum[starts-with(@id,'pagenum_')])" equals="true()"/>
+    <x:expect label="page 1 at the frontmatter doctitle, before its sentence" type="xpath"
+              test="name(//*:frontmatter/*:doctitle/*[1])='pagenum' and
+                    //*:frontmatter/*:doctitle/*[1]/@id='pagenum_1' and
+                    name(//*:frontmatter/*:doctitle/*[2])='sent'" equals="true()"/>
+    <x:expect label="every heading starts with a pagenum, before its sentence" type="xpath"
+              test="count(//*[self::*:h1 or self::*:h2 or self::*:h3 or self::*:h4 or self::*:h5 or self::*:h6][not(*[1][self::*:pagenum])])=0 and
+                    count(//*[self::*:h1 or self::*:h2 or self::*:h3 or self::*:h4 or self::*:h5 or self::*:h6][not(*[2][self::*:sent])])=0" equals="true()"/>
+    <x:context label="xhtml">
+        <x:document type="file" base-uri="temp-dir" href="test_dtbook/output/default_sample_for_dtbook_conversion.xhtml"/>
+    </x:context>
+    <x:expect label="XHTML5 heading levels normalized" type="xpath"
+              test="name((//*:h1|//*:h2|//*:h3|//*:h4|//*:h5|//*:h6)[1])='h1' and
+                    count(//*[self::*:h2|self::*:h3|self::*:h4|self::*:h5|self::*:h6]
+                          [empty(ancestor::*[self::*:section or self::*:article or self::*:aside or self::*:nav or self::*:body]
+                                            [not(. is parent::*)]
+                                            [* [self::*:h1 or self::*:h2 or self::*:h3 or self::*:h4 or self::*:h5 or self::*:h6]])])=0" equals="true()"/>
+    <x:context label="html4">
+        <x:document type="file" base-uri="temp-dir" href="test_dtbook/output/default_sample_for_dtbook_conversion.html"/>
+    </x:context>
+    <x:expect label="DTBook head/meta copied back into the HTML4 head" type="xpath"
+              test="count(/*:html/*:head/*:meta)=27 and
+                    count(/*:html/*:head/*:meta[@name='dc:Title' and @content='Default word sample for docx-to-dtbook tests'])=1 and
+                    count(/*:html/*:head/*:meta[@name='dtb:uid' and @content='7291720752806836017'])=1 and
+                    count(//*[namespace-uri()='http://www.daisy.org/z3986/2005/dtbook/'])=0 and
+                    count(//*/namespace::*[.='http://www.w3.org/1998/Math/MathML'])=0" equals="true()"/>
+    </x:scenario>
+
+    <x:scenario label="test_louis_braille">
+    <x:call step="px:dtbook-to-eole.script">
+        <x:input  port="source">
+            <x:document
+                type="file"
+                href="../resources/test_louis_braille/input/Louis_Braille_384_mai_juin_2026_Daisy.xml"/>
+        </x:input>
+        <x:option name="result" select="concat($temp-dir,'test_louis_braille/output/')"/>
+        <x:option name="temp-dir" select="concat($temp-dir,'test_louis_braille/temp/')"/>
+        <x:option name="braille" select="false()" />
+    </x:call>
+    <x:context label="directory">
+        <x:document type="directory" base-uri="temp-dir" href="test_louis_braille/output/"/>
+    </x:context>
+    <x:expect label="expected output files" type="xpath"
+              test="count(/*/*[@name='Louis_Braille_384_mai_juin_2026_Daisy.xml'])=1 and
+                    count(/*/*[@name='Louis_Braille_384_mai_juin_2026_Daisy.xhtml'])=1 and
+                    count(/*/*[@name='Louis_Braille_384_mai_juin_2026_Daisy.html'])=1 and
+                    count(/*/*[ends-with(@name,'.jpg') or ends-with(@name,'.png')])=9" equals="true()"/>
+    <x:context label="daisy202 directory">
+        <x:document type="directory" base-uri="temp-dir" href="test_louis_braille/output/Louis_Braille_384_mai_juin_2026_Daisy_daisy202/"/>
+    </x:context>
+    <x:expect label="DAISY 2.02 file-set contains ncc.html" type="xpath"
+              test="count(/*/*[@name='ncc.html'])=1" equals="true()"/>
+    <x:context label="result">
+        <x:document type="file" base-uri="temp-dir" href="test_louis_braille/output/Louis_Braille_384_mai_juin_2026_Daisy.xml"/>
+    </x:context>
+    <x:expect label="result" type="compare">
+        <x:document
+            type="file"
+            href="../resources/test_louis_braille/output/Louis_Braille_384_mai_juin_2026_Daisy.xml"/>
+    </x:expect>
+    <x:expect label="audio mention present" type="xpath"
+              test="count(//*[@id='mentions_audio'])=1 and count(//*[@id='mentions_legales'])=1" equals="true()"/>
+    <x:expect label="no dtb-prefixed elements in the result" type="xpath"
+              test="count(//*[starts-with(name(),'dtb:')])=0" equals="true()"/>
+    <x:context label="xhtml">
+        <x:document type="file" base-uri="temp-dir" href="test_louis_braille/output/Louis_Braille_384_mai_juin_2026_Daisy.xhtml"/>
+    </x:context>
+    <x:expect label="XHTML5 heading levels normalized" type="xpath"
+              test="name((//*:h1|//*:h2|//*:h3|//*:h4|//*:h5|//*:h6)[1])='h1' and
+                    count(//*[self::*:h2|self::*:h3|self::*:h4|self::*:h5|self::*:h6]
+                          [empty(ancestor::*[self::*:section or self::*:article or self::*:aside or self::*:nav or self::*:body]
+                                            [not(. is parent::*)]
+                                            [* [self::*:h1 or self::*:h2 or self::*:h3 or self::*:h4 or self::*:h5 or self::*:h6]])])=0" equals="true()"/>
+    <x:context label="html4">
+        <x:document type="file" base-uri="temp-dir" href="test_louis_braille/output/Louis_Braille_384_mai_juin_2026_Daisy.html"/>
+    </x:context>
+    <x:expect label="DTBook head/meta copied back into the HTML4 head" type="xpath"
+              test="count(/*:html/*:head/*:meta[@name='dc:Title' and @content='Louis Braille, mai-juin 2026'])=1 and
+                    count(/*:html/*:head/*:meta[@name='dtb:uid' and @content='3689402708780266596'])=1 and
+                    count(//*[namespace-uri()='http://www.daisy.org/z3986/2005/dtbook/'])=0 and
+                    count(//*/namespace::*[.='http://www.w3.org/1998/Math/MathML'])=0" equals="true()"/>
+    </x:scenario>
+
+
+</x:description>

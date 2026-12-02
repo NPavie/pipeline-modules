@@ -5,6 +5,7 @@
     xmlns:pxi="http://www.daisy.org/ns/pipeline/xproc/internal"
     xmlns:cx="http://xmlcalabash.com/ns/extensions"
     xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	xmlns:dtb="http://www.daisy.org/z3986/2005/dtbook/"
     type="px:dtbook-clean" name="main">
     <p:input port="source" px:media-type="application/x-dtbook+xml" sequence="false" primary="true">
         <p:documentation xmlns="http://www.w3.org/1999/xhtml">
@@ -77,12 +78,25 @@
 			<p px:role="desc">Encapsulate sentences within the document</p>
 		</p:documentation>
 	</p:option>
-	<p:option name="audio-mention" select="false()" cx:as="xs:boolean">
+	<p:option name="prepare-audio" select="false()" cx:as="xs:boolean">
 		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
-			<h2 px:role="name">Add the audio mention</h2>
-			<p px:role="desc" xml:space="preserve">Add the AVH audio mention (avh/mentions-audio.xsl) to the document.</p>
+			<h2 px:role="name">Prepare the dtbook for audio</h2>
+			<p px:role="desc" xml:space="preserve">Add the AVH audio mention (avh/prepare-audio.xsl) to the document and add required ids on first doctitle and headings.</p>
 		</p:documentation>
 	</p:option>
+	<p:option name="mention-audio" select="'Acapela Group'" cx:as="xs:string">
+		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
+			<h2 px:role="name">Fournisseur de voix</h2>
+			<p px:role="desc" xml:space="preserve">Ajoute la mention audio AVH au document. Par défaut, ajoute 'Acapela Group.'</p>
+		</p:documentation>
+	</p:option>
+	<p:option name="add-pages" select="false()" cx:as="xs:boolean">
+		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
+			<h2 px:role="name">Add the page numbers</h2>
+			<p px:role="desc" xml:space="preserve">Add the AVH page numbers (avh/add-pages.xsl) to the document.</p>
+		</p:documentation>
+	</p:option>
+	
 	<p:option name="WithDoctype" select="true()" cx:as="xs:boolean" px:hidden="true">
 		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
 			<h2 px:role="name">Include doctype in resulting DTBook(s)</h2>
@@ -140,6 +154,23 @@
     		<p:with-option name="narrator" select="$narrator"/>
     		<p:with-option name="publisher" select="$publisher"/>
     	</pxi:dtbook-fix>
+		<!-- add mentions legales -->
+		<p:xslt name="add-mentions-legales">
+			<p:input port="stylesheet"><p:document href="avh/mentions-legales.xsl"/></p:input>
+			<p:input port="parameters"><p:empty/></p:input>
+		</p:xslt>
+		<!-- add mentions audio -->
+		<p:choose>
+			<p:when test="$prepare-audio">
+				<p:xslt name="prepare-dtbook-for-audio">
+					<p:input port="stylesheet"><p:document href="avh/prepare-audio.xsl"/></p:input>
+					<p:with-param name="mention-audio" select="$mention-audio"/>
+				</p:xslt>
+			</p:when>
+			<p:otherwise>
+				<p:identity/>
+			</p:otherwise>
+		</p:choose>
     	<p:choose>
     		<p:when test="$ApplySentenceDetection">
     			<px:dtbook-break-detect/>
@@ -149,16 +180,11 @@
     			<p:identity/>
     		</p:otherwise>
     	</p:choose>
-		<!-- add mentions legales -->
-		<p:xslt name="add-mentions-legales">
-			<p:input port="stylesheet"><p:document href="avh/mentions-legales.xsl"/></p:input>
-			<p:input port="parameters"><p:empty/></p:input>
-		</p:xslt>
-		<!-- add mentions audio -->
+		
 		<p:choose>
-			<p:when test="$audio-mention">
-				<p:xslt name="add-mentions-audio">
-					<p:input port="stylesheet"><p:document href="avh/mentions-audio.xsl"/></p:input>
+			<p:when test="$add-pages"> 
+				<p:xslt name="add-pages-if-not-present">
+					<p:input port="stylesheet"><p:document href="avh/add-pages-if-not-present.xsl"/></p:input>
 					<p:input port="parameters"><p:empty/></p:input>
 				</p:xslt>
 			</p:when>
@@ -166,7 +192,6 @@
 				<p:identity/>
 			</p:otherwise>
 		</p:choose>
-
     	<p:choose>
     		<p:when test="$WithDoctype">
     			<!-- DTBook with doctype (result is serialized) -->

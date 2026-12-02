@@ -178,4 +178,46 @@
         </x:expect> -->
     </x:scenario>
 
+    <x:scenario label="Add page numbers">
+        <x:call step="px:dtbook-clean">
+            <x:input port="source">
+                <x:document type="inline">
+                    <dtbook xmlns="http://www.daisy.org/z3986/2005/dtbook/" version="2005-3">
+                        <head>
+                            <meta name="dc:Identifier" content="9780120348123" scheme="ean13"/>
+                        </head>
+                        <book>
+                            <frontmatter>
+                                <doctitle>Test pages</doctitle>
+                            </frontmatter>
+                            <bodymatter>
+                                <level1>
+                                    <h1>Chapter 1</h1>
+                                    <p>First sentence. Second sentence.</p>
+                                </level1>
+                                <level1>
+                                    <h1>Chapter 2</h1>
+                                    <p>Third sentence.</p>
+                                    <level2>
+                                        <h2>Subchapter</h2>
+                                        <p>Fourth sentence.</p>
+                                    </level2>
+                                </level1>
+                            </bodymatter>
+                        </book>
+                    </dtbook>
+                </x:document>
+            </x:input>
+            <x:option name="tidy" select="true()"/>
+            <x:option name="repair" select="true()"/>
+            <x:option name="narrator" select="false()"/>
+            <x:option name="ApplySentenceDetection" select="true()"/>
+            <x:option name="add-pages" select="true()"/>
+            <x:option name="WithDoctype" select="false()"/>
+        </x:call>
+        <!-- the result port is serialized text (see clean.xpl), so the pagenum structure is
+             asserted on the stored file in dtbook-to-eole.xprocspec; here we only check that
+             the step runs without errors with add-pages=true -->
+    </x:scenario>
+
 </x:description>
