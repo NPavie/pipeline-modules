@@ -24,20 +24,30 @@
 <dtbook xmlns="http://www.daisy.org/z3986/2005/dtbook/" xmlns:mml="http://www.w3.org/1998/Math/MathML" version="2005-3" xml:lang="en-US">
    <head>
       <meta name="dtb:uid" content="11"/>
+      <meta name="dc:Identifier" content="11"/>
       <meta name="dc:Title" content="Default word sample for docx-to-dtbook tests"/>
       <meta name="dc:Creator" content="PAVIE Nicolas"/>
       <meta name="dc:Publisher" content="Daisy consortium"/>
-      <meta name="dc:Subject" content="sample; subject;"/>
+      <meta name="dc:Subject" content="sample"/>
+      <meta name="dc:Subject" content="subject"/>
       <meta name="dc:Description" content="This is a sample document used to test if various errors are fixed."/>
-      <meta name="dc:Identifier" content="11"/>
       <meta name="dc:Language" content="en-US"/>
       <meta name="dc:Language" content="fr-FR"/>
       <meta name="dc:Language" content="sv-SE"/>
       <meta name="dc:Contributor" content="Test contributor"/>
       <meta name="dc:SourceDate" content="11/3/2025 12:00:00 AM"/>
       <meta name="dc:Rights" content="No copyright provided"/>
-      <meta name="dc:Source" content="No pagnination source provided"/>
+      <meta name="pageBreakSource" content="No pagnination source provided"/>
       <meta name="schema:accessibilitySummary" content="Summary of accessibility functions not provided in the sample. To be computed later."/>
+      <meta name="schema:accessibilityFeature" content="structuralNavigation"/>
+      <meta name="schema:accessibilityFeature" content="displayTransformability"/>
+      <meta name="schema:accessibilityFeature" content="readingOrder"/>
+      <meta name="schema:accessibilityFeature" content="unlocked"/>
+      <meta name="schema:accessibilityFeature" content="MathML"/>
+      <meta name="schema:accessMode" content="textual"/>
+      <meta name="schema:accessMode" content="visual"/>
+      <meta name="schema:accessModeSufficient" content="textual"/>
+      <meta name="schema:accessibilityHazard" content="none"/>
    </head>
    <book showin="blp">
       <frontmatter>
