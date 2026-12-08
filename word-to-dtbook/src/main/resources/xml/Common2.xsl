@@ -725,11 +725,11 @@
 	</xsl:template>
 	
 	<xsl:template name="recStart">
-		<xsl:param name="numStyle" as="element(w:lvl)?"/>
+		<xsl:param name="lvlElement" as="element(w:lvl)?"/>
 		<xsl:param name="level" as="xs:integer"/>
 		<xsl:choose>
-			<xsl:when test="$numStyle/w:start/@w:val">
-				<xsl:sequence select="d:sink(d:StartString($myObj,$level,$numStyle/w:start/@w:val))"/>
+			<xsl:when test="$lvlElement/w:start/@w:val">
+				<xsl:sequence select="d:sink(d:StartString($myObj,$level,$lvlElement/w:start/@w:val))"/>
 			</xsl:when>
 			<xsl:otherwise> <!-- Non incrementable lists -->
 				<xsl:sequence select="d:sink(d:StartString($myObj,$level,'0'))"/>
@@ -738,7 +738,7 @@
 		<xsl:if test="$level &gt; 0">
 			<xsl:variable name="dec" as="xs:integer" select="$level - 1"/>
 			<xsl:call-template name="recStart">
-				<xsl:with-param name="numStyle" select="$numStyle"/>
+				<xsl:with-param name="lvlElement" select="$lvlElement"/>
 				<xsl:with-param name="level" select="$dec"/>
 			</xsl:call-template>
 		</xsl:if>
