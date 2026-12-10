@@ -1,0 +1,9 @@
+[package]
+name = "acapela"
+version.workspace = true
+edition.workspace = true
+description = "Safe Rust wrapper around the Acapela TTS server client library (port of acapela.cpp)"
+
+[dependencies]
+nscube-sys.workspace = true
+tts-core.workspace = true

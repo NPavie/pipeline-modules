@@ -1,0 +1,9 @@
+[package]
+name = "lame-sys"
+version.workspace = true
+edition.workspace = true
+description = "Minimal raw FFI bindings to libmp3lame (functions used by the acapela MP3 encoder)"
+links = "mp3lame"
+build = "build.rs"
+
+[dependencies]

@@ -1,0 +1,16 @@
+[package]
+name = "elevenlabs"
+version.workspace = true
+edition.workspace = true
+description = "ElevenLabs online TTS engine producing synchronized MP3 + JSON/SMIL outputs compatible with acapela"
+
+[dependencies]
+base64.workspace = true
+dotenvy.workspace = true
+elevenlabs-rust-sdk.workspace = true
+tokio.workspace = true
+tts-core.workspace = true
+
+[dev-dependencies]
+roxmltree.workspace = true
+serde_json.workspace = true

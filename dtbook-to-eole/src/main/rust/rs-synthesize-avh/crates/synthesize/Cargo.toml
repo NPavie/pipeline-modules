@@ -1,0 +1,17 @@
+[package]
+name = "synthesize"
+version.workspace = true
+edition.workspace = true
+description = "CLI: synthesize a UTF-8 sentence file (plain text, JSON { id: sentence }, or DTBook XML) into MP3 + JSON/SMIL via Acapela (Linux) or ElevenLabs (Windows/Linux)"
+
+[[bin]]
+name = "synthesize"
+path = "src/main.rs"
+
+[dependencies]
+elevenlabs.workspace = true
+tokio.workspace = true
+tts-core.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+acapela.workspace = true

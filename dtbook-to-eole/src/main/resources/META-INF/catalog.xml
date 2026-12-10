@@ -6,5 +6,10 @@
        px:content-type="script"
        px:id="dtbook-to-eole"
   />
+  <uri name="http://www.daisy.org/pipeline/modules/dtbook-to-eole/word_to_eole.xpl"
+       uri="../xml/word-to-eole.xpl"
+       px:content-type="script"
+       px:id="word-to-eole"
+  />
   <uri name="http://www.daisy.org/pipeline/modules/dtbook-to-eole/library.xpl" uri="../xml/library.xpl"/>
 </catalog>

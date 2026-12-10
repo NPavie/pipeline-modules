@@ -1,0 +1,32 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/tts-core",
+    "crates/nscube-sys",
+    "crates/lame-sys",
+    "crates/acapela",
+    "crates/elevenlabs",
+    "crates/synthesize",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[workspace.dependencies]
+tts-core = { path = "crates/tts-core" }
+nscube-sys = { path = "crates/nscube-sys" }
+lame-sys = { path = "crates/lame-sys" }
+acapela = { path = "crates/acapela" }
+elevenlabs = { path = "crates/elevenlabs" }
+elevenlabs-rust-sdk = "1.0.0"
+dotenvy = "0.15"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+base64 = "0.22"
+mp3lame-encoder = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+roxmltree = { version = "0.21", default-features = false, features = ["std"] }
+
+[profile.release]
+lto = true

@@ -1,0 +1,11 @@
+[package]
+name = "tts-core"
+version.workspace = true
+edition.workspace = true
+description = "Engine-agnostic TTS domain types, input/DTBook parsing, JSON/SMIL output and cross-platform LAME MP3 encoding"
+
+[dependencies]
+mp3lame-encoder.workspace = true
+roxmltree.workspace = true
+serde.workspace = true
+serde_json.workspace = true

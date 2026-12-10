@@ -1,0 +1,9 @@
+[package]
+name = "nscube-sys"
+version.workspace = true
+edition.workspace = true
+description = "Raw FFI bindings to the Acapela nscube TTS client library (used subset of nscube.h)"
+links = "nscube"
+build = "build.rs"
+
+[dependencies]
