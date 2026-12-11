@@ -17,6 +17,7 @@
         <x:option name="result" select="concat($temp-dir,'test_dtbook/output/')"/>
         <x:option name="temp-dir" select="concat($temp-dir,'test_dtbook/temp/')"/>
         <x:option name="braille" select="false()" />
+        <x:option name="audio" select="false()" />
     </x:call>
     <x:context label="directory">
         <x:document type="directory" base-uri="temp-dir" href="test_dtbook/output/"/>
@@ -84,6 +85,7 @@
         <x:option name="result" select="concat($temp-dir,'test_louis_braille/output/')"/>
         <x:option name="temp-dir" select="concat($temp-dir,'test_louis_braille/temp/')"/>
         <x:option name="braille" select="false()" />
+        <x:option name="audio" select="false()" />
     </x:call>
     <x:context label="directory">
         <x:document type="directory" base-uri="temp-dir" href="test_louis_braille/output/"/>

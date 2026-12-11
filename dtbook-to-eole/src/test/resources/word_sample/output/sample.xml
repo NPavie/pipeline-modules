@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE dtbook PUBLIC '-//NISO//DTD dtbook 2005-3//EN' 'http://www.daisy.org/z3986/2005/dtbook-2005-3.dtd' [] >
+<dtbook xmlns="http://www.daisy.org/z3986/2005/dtbook/" version="2005-3" xml:lang="fr-FR">
+	<head>
+		<meta name="dtb:uid" content="4062589044761375330"/>
+		<meta name="dc:Identifier" content="urn:uuid:4062589044761375330"/>
+		<meta name="dtb:generator" content="DAISY Pipeline - Word to DTBook 1.1.4-SNAPSHOT"/>
+		<meta name="dc:Title" content="Louis Braille, mai-juin 2026"/>
+		<meta name="dc:Creator" content="Collectif sous la direction de Françoise Magna (directrice de publication) et Pascale Isel (superviseure)."/>
+		<meta name="dc:Date" content="2026-12-10"/>
+		<meta name="dc:Publisher" content="Association Valentin Haüy"/>
+		<meta name="dc:Description" content="Édité depuis 1929, le Louis Braille rend compte des actions menées par l’association Valentin Haüy. La revue s’intéresse à la situation sociale, professionnelle et l’autonomie des aveugles et malvoyants en France, en Europe et dans le monde. Elle annonce également les nouveaux articles en vente au Service du matériel spécialisé. Par ailleurs, elle présente les nouveaux livres audios et en braille disponibles à la médiathèque Valentin Haüy."/>
+		<meta name="dc:Source" content="urn:isbn:2650—4545"/>
+		<meta name="dc:Language" content="fr-FR"/>
+		<meta name="dc:Rights" content="Cette adaptation est réalisée et diffusée par l’Association Valentin Haüy dans le cadre de l’exception au droit d’auteur en faveur des personnes en situation de handicap prévue aux articles L. 122-5, L. 122-5-1 et L. 122-5-2 et R. 122-13 à 22 du code de la propriété intellectuelle. Cette adaptation ne peut être utilisée que par la personne qui l’a empruntée et ne doit en aucune manière être transmise à un tiers de quelque façon que ce soit. Ce livre vous est lu par les voix d’Acapela Group."/>
+		<meta name="schema:accessibilityFeature" content="structuralNavigation"/>
+		<meta name="schema:accessibilityFeature" content="displayTransformability"/>
+		<meta name="schema:accessibilityFeature" content="readingOrder"/>
+		<meta name="schema:accessibilityFeature" content="unlocked"/>
+		<meta name="schema:accessMode" content="textual"/>
+		<meta name="schema:accessModeSufficient" content="textual"/>
+		<meta name="schema:accessibilityHazard" content="none"/>
+	</head>
+	<book showin="blp">
+		<frontmatter><doctitle id="doctitle"><pagenum page="normal" id="pagenum_1">1</pagenum><sent id="id_1">Louis Braille, mai-juin 2026</sent></doctitle><docauthor><sent id="id_2">Collectif sous la direction de Françoise Magna (directrice de publication) et Pascale Isel (superviseure).</sent></docauthor><level1 id="mentions_avh"><p id="mentions_legales"><sent id="legals_avh_1">Cette adaptation est réalisée et diffusée par l’Association Valentin Haüy dans le cadre de l’exception au droit d’auteur en faveur des personnes en situation de handicap prévue aux articles L. 122-5, L. 122-5-1 et L. 122-5-2 et R. 122-13 à 22 du code de la propriété intellectuelle.</sent><sent id="legals_avh_2">Cette adaptation ne peut être utilisée que par la personne qui l’a empruntée et ne doit en aucune manière être transmise à un tiers de quelque façon que ce soit.</sent></p><p id="mentions_audio"><sent id="legals_audio_1">Ce livre vous est lu par les voix de Acapela Group.</sent></p></level1>
+			
+			
+		</frontmatter>
+		<bodymatter id="bodymatter_0001">
+			<level1>
+				<p><sent id="id_6">Le Louis Braille</sent></p>
+				<p><sent id="id_7">Mai-juin 2026</sent></p>
+				<p><sent id="id_8">N° C384 - 144<sup>ème</sup> année</sent></p>
+				<p><sent id="id_9">Revue éditée par l'association Valentin Haüy</sent></p>
+				<p><sent id="id_10">5 rue Duroc, 75343 Paris Cedex 07</sent></p>
+				<p><sent id="id_11">Tél.: 01 87 67 97 41</sent></p>
+				<p><sent id="id_12">Internet: <a external="true" href="https://www.avh.asso.fr/">https://www.avh.asso.fr/</a></sent></p>
+				<p><sent id="id_13">Courriel: <a external="true" href="mailto:abonnements@avh.asso.fr">abonnements@avh.asso.fr</a></sent></p>
+				<p><sent id="id_14">CCP:</sent> <sent id="id_15">Paris 283 14 G</sent></p>
+			</level1>
+			<level1>
+				<h1 id="part_1"><pagenum page="normal" id="pagenum_2">2</pagenum><sent id="id_16">Tarifs annuels:</sent></h1>
+				<p><sent id="id_17">Abonnement simple: 42 €</sent></p>
+				<p><sent id="id_18">Abonnement simple + calendrier: 45 €</sent></p>
+				<p><sent id="id_19">Abonnement couplé « papier-numérique » ou « papier-CD » + calendrier: 66 €</sent></p>
+				<p><sent id="id_20">Supports disponibles: braille abrégé, braille intégral, CD audio DAISY, courriel, gros caractères</sent></p>
+				<p><sent id="id_21">Directrice de la Publication:</sent> <sent id="id_22">Françoise MAGNA,</sent></p>
+				<p><sent id="id_23">Membre du conseil d’Administration</sent></p>
+				<p><sent id="id_24">Superviseure de la publication:</sent> <sent id="id_25">Pascale Isel</sent></p>
+			</level1>
+			<level1>
+				<h1 id="part_2"><pagenum page="normal" id="pagenum_3">3</pagenum><sent id="id_26">Pour contacter la rédaction</sent></h1>
+				<p><sent id="id_27">Par courrier:</sent></p>
+				<p><sent id="id_28">Association Valentin Haüy</sent></p>
+				<p><sent id="id_29">Service Abonnements, Le Louis Braille</sent></p>
+				<p><sent id="id_30">5 rue Duroc, 75343 Paris Cedex 07</sent></p>
+				<p><sent id="id_31">Par Email: <a external="true" href="mailto:lelouisbraille@avh.asso.fr">lelouisbraille@avh.asso.fr</a></sent></p>
+			</level1>
+			<level1>
+				<h1 id="part_3"><pagenum page="normal" id="pagenum_4">4</pagenum><sent id="id_32">Éditorial</sent></h1>
+				<p><sent id="id_33">Chères lectrices, chers lecteurs du Louis Braille,</sent></p>
+				<p><sent id="id_34">Les élections municipales étant passées, il est temps d’indiquer aux élus, anciens ou nouveaux, où trouver diverses informations en lien avec l’accessibilité.</sent> <sent id="id_35">N’hésitez pas à diffuser largement ce texte auprès de vos élus.</sent></p>
+				<p><sent id="id_36">Comme chaque année, c’est la période de la déclaration des revenus.</sent> <sent id="id_37">Mais cette année comporte une nouveauté qui vous est signalée dans un article à lire attentivement car vous êtes, peut-être, concerné(e).</sent></p>
+				<p><sent id="id_38">Vous apprendrez qu’un homme aveugle a reçu un prix Nobel de physique en 1912 grâce à une invention qui fut bien utile aux navigateurs…</sent> <sent id="id_39">et que, cette année, un jeune tunisien déficient visuel a été sacré champion du monde de calcul mental à Taïwan.</sent></p>
+				<p><sent id="id_40">Le concours annuel du « poinçon magique » organisé par l’AVH a inspiré nos amis belges à l’occasion de la Foire du livre à Bruxelles.</sent></p>
+				<p><sent id="id_41">Comme dans les numéros précédents, vous pourrez lire des articles sur la vie de l’AVH, et, en particulier, sur le centre Odette Witkowska qui fête ses dix ans, et sur ses bénévoles avec le témoignage de l’une d’entre eux.</sent></p>
+				<p><sent id="id_42">De même, ce numéro vous donne des idées de sorties culturelles, des informations pratiques, médicales et en lien avec l’accessibilité.</sent></p>
+				<p><sent id="id_43">Avec toute mon amitié,</sent></p>
+				<p><sent id="id_44">Françoise Magna</sent></p>
+			</level1>
+			<level1>
+				<h1 id="part_4"><pagenum page="normal" id="pagenum_5">5</pagenum><sent id="id_45">Vie de l’AVH</sent></h1>
+				<level2>
+					<h2 id="part_5"><pagenum page="normal" id="pagenum_6">6</pagenum><sent id="id_46">Le 17 mars, journée internationale du travail social</sent></h2>
+					<p><sent id="id_47">À l’occasion de la Journée internationale du travail social, l’association Valentin Haüy met en lumière le rôle essentiel de son service social.</sent></p>
+					<p><sent id="id_48">À travers le témoignage de Pauline Lafaurie, Conseillère en économie sociale et familiale et responsable du service social découvrez comment cet accompagnement permet aux personnes aveugles et malvoyantes de mieux comprendre leurs droits.</sent></p>
+					<level3>
+						<h3 id="part_6"><pagenum page="normal" id="pagenum_7">7</pagenum><sent id="id_49">Un accompagnement humain au cœur des parcours de vie</sent></h3>
+						<p><sent id="id_50">Le service social de l’association Valentin Haüy joue un rôle clé dans l’accompagnement des personnes aveugles ou malvoyantes.</sent> <sent id="id_51">Bien plus qu’un simple appui administratif, il offre un espace d’écoute, de compréhension et de construction.</sent></p>
+						<p><sent id="id_52">Comme l’explique Pauline Lafaurie, Conseillère en économie sociale et familiale et responsable du service social, cet accompagnement permet aux bénéficiaires de mettre des mots sur leur handicap, de mieux connaître leurs droits et de réaliser les démarches nécessaires pour y accéder.</sent></p>
+						<p><sent id="id_53">L’objectif est de permettre à chacun de construire un projet de vie adapté, autonome et digne, dans un contexte où les démarches administratives peuvent rapidement devenir un obstacle.</sent></p>
+					</level3>
+				</level2>
+			</level1>
+		</bodymatter>
+	</book>
+</dtbook>

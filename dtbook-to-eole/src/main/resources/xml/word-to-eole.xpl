@@ -94,11 +94,7 @@
 			<p px:role="desc">Image resampling targeted resolution in dpi (dot-per-inch)</p>
 		</p:documentation>
 	</p:option>
-	<p:option name="character-styles" select="false()" cx:as="xs:boolean">
-		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
-			<h2 px:role="name">Translate character styles</h2>
-		</p:documentation>
-	</p:option>
+	<!-- Possiblement a supprimer plus tard -->
 	<p:option name="footnotes-position" select="'end'">
 		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
 			<h2 px:role="name">Footnotes position</h2>
@@ -137,37 +133,13 @@
 	<!-- DTBook cleanup options, forwarded to both scripts                    -->
 	<!-- ******************************************************************* -->
 
-	<p:option name="repair" select="false()" cx:as="xs:boolean">
-		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
-			<h2 px:role="name">Repair the DTBook</h2>
-			<p px:role="desc" xml:space="preserve">Apply repair routines on the DTBook.</p>
-		</p:documentation>
-	</p:option>
-	<p:option name="tidy" select="false()" cx:as="xs:boolean">
-		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
-			<h2 px:role="name">Tidy up the DTBook</h2>
-			<p px:role="desc" xml:space="preserve">Apply tidying routines on the DTBook.</p>
-		</p:documentation>
-	</p:option>
-	<p:option name="simplifyHeadingLayout" select="false()" cx:as="xs:boolean" px:hidden="true"/>
-	<p:option name="externalizeWhitespace" select="false()" cx:as="xs:boolean" px:hidden="true"/>
 	<p:option name="documentLanguage" select="''" px:hidden="true">
 		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
 			<h2 px:role="name">Document language</h2>
 			<p px:role="desc">Set or change the document main language</p>
 		</p:documentation>
 	</p:option>
-	<p:option name="narrator" select="false()" cx:as="xs:boolean">
-		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
-			<h2 px:role="name">Cleanup the document for audio synthesis</h2>
-		</p:documentation>
-	</p:option>
-	<p:option name="ApplySentenceDetection" select="false()" cx:as="xs:boolean">
-		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
-			<h2 px:role="name">Apply sentences detection</h2>
-		</p:documentation>
-	</p:option>
-	<p:option name="WithDoctype" select="true()" cx:as="xs:boolean" px:hidden="true"/>
+
 
 	<!-- ******************************************************************* -->
 	<!-- Options forwarded to the dtbook-to-eole script (this module)        -->
@@ -177,6 +149,13 @@
 		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
 			<h2 px:role="name">Créer les fichiers brailles</h2>
 			<p px:role="desc">Génère les 4 fichiers brf pour la médiathèque</p>
+		</p:documentation>
+	</p:option>
+
+	<p:option name="audio" select="false()" cx:as="xs:boolean">
+		<p:documentation xmlns="http://www.w3.org/1999/xhtml">
+			<h2 px:role="name">Créer les fichiers audio</h2>
+			<p px:role="desc">Génère les fichiers audio pour la médiathèque (dossier Audio + version zip en M_filename.zip pour la médiathèque)</p>
 		</p:documentation>
 	</p:option>
 
@@ -221,7 +200,7 @@
 		<p:with-option name="pagination" select="$pagination"/>
 		<p:with-option name="image-size" select="$image-size"/>
 		<p:with-option name="dpi" select="$dpi"/>
-		<p:with-option name="character-styles" select="$character-styles"/>
+		<p:with-option name="character-styles" select="false()"/>
 		<p:with-option name="footnotes-position" select="$footnotes-position"/>
 		<p:with-option name="footnotes-level" select="$footnotes-level"/>
 		<p:with-option name="footnotes-numbering" select="$footnotes-numbering"/>
@@ -231,14 +210,14 @@
 		<p:with-option name="disableDateGeneration" select="$disableDateGeneration"/>
 		<p:with-option name="disableGeneratorGeneration" select="$disableGeneratorGeneration"/>
 		<p:with-option name="extract-shapes" select="$extract-shapes"/>
-		<p:with-option name="repair" select="$repair"/>
-		<p:with-option name="tidy" select="$tidy"/>
-		<p:with-option name="simplifyHeadingLayout" select="$simplifyHeadingLayout"/>
-		<p:with-option name="externalizeWhitespace" select="$externalizeWhitespace"/>
+		<p:with-option name="repair" select="false()"/>
+		<p:with-option name="tidy" select="false()"/>
+		<p:with-option name="simplifyHeadingLayout" select="false()"/>
+		<p:with-option name="externalizeWhitespace" select="false()"/>
 		<p:with-option name="language" select="$documentLanguage"/>
-		<p:with-option name="narrator" select="$narrator"/>
-		<p:with-option name="ApplySentenceDetection" select="$ApplySentenceDetection"/>
-		<p:with-option name="WithDoctype" select="$WithDoctype"/>
+		<p:with-option name="narrator" select="false()"/>
+		<p:with-option name="ApplySentenceDetection" select="false()"/>
+		<p:with-option name="WithDoctype" select="true()"/>
 		<p:with-option name="temp-dir" select="concat($temp-dir,'word-to-dtbook/temp/')"/>
 	</px:word-to-dtbook.script>
 
@@ -253,7 +232,7 @@
 				<p:pipe step="dtbook-list" port="result"/>
 			</p:iteration-source>
 			<p:load>
-				<p:with-option name="href" select="concat($dtbook-dir,@name)"/>
+				<p:with-option name="href" select="concat($dtbook-dir,/*/@name)"/>
 			</p:load>
 		</p:for-each>
 	</p:group>
@@ -271,6 +250,7 @@
 		<p:with-option name="braille" select="$braille"/>
 		<p:with-option name="mention-audio" select="$mention-audio"/>
 		<p:with-option name="documentLanguage" select="$documentLanguage"/>
+		<p:with-option name="audio" select="$audio"/>
 		<p:with-option name="publisher" select="$publisher"/>
 	</px:dtbook-to-eole.script>
 

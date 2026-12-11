@@ -12,8 +12,9 @@
                 xmlns:xs="http://www.w3.org/2001/XMLSchema"
                 xmlns:map="http://www.w3.org/2005/xpath-functions/map"
                 xmlns:brf="http://www.daisy.org/pipeline/modules/dtbook-cleaner/pef-to-brf"
+                xmlns:pef="http://www.daisy.org/ns/2008/pef"
                 exclude-result-prefixes="#all"
-                version="3.0">
+                version="2.0">
 
   <xsl:output method="text" indent="no"/>
 
@@ -168,7 +169,7 @@
 
   <!-- map each braille pattern of a PEF row to its ASCII braille character;
        characters with no mapping are dropped -->
-  <xsl:function name="brf:row" as="xs:string">
+  <!-- <xsl:function name="brf:row" as="xs:string">
     <xsl:param name="row" as="element()"/>
     <xsl:param name="charmap" as="map(xs:string, xs:string)"/>
     <xsl:sequence select="string-join(
@@ -177,7 +178,35 @@
                                     then map:get($charmap, codepoints-to-string($cp))
                                     else '',
                             '')"/>
-  </xsl:function>
+  </xsl:function> -->
+  
+  <xsl:template match="node()|@*">
+    <xsl:apply-templates select="node()|@*"/>
+  </xsl:template>
+
+  <xsl:template match="/"><xsl:apply-templates select="node()|@*"/></xsl:template>
+
+  <xsl:template match="pef:page">
+    <xsl:apply-templates select="node()|@*"/><xsl:value-of select="$form-feed"/>
+  </xsl:template>
+
+  <xsl:template match="pef:row">
+    <xsl:apply-templates select="text()" mode="convert"/><xsl:value-of select="$crlf"/>
+  </xsl:template>
+
+  <xsl:variable name="charmap" select="if ($target-code = 'fr') then $charmap-fr else $charmap-us"/>
+  <xsl:template match="text()" mode="convert">
+    <xsl:message select="concat('Converting text node to ASCII braille', .)"/>
+    <xsl:for-each select="string-to-codepoints(.)">
+      <xsl:variable name="cp" select="."/>
+      <xsl:if test="map:contains($charmap, codepoints-to-string($cp))">
+        <xsl:value-of select="map:get($charmap, codepoints-to-string($cp))"/>
+      </xsl:if>
+    </xsl:for-each>
+  </xsl:template>
+
+<!-- 
+
 
   <xsl:template match="/">
     <xsl:variable name="charmap" select="if ($target-code = 'fr') then $charmap-fr else $charmap-us"/>
@@ -190,6 +219,6 @@
                               || $form-feed,
                             '')
                       || $crlf"/>
-  </xsl:template>
+  </xsl:template> -->
 
 </xsl:stylesheet>

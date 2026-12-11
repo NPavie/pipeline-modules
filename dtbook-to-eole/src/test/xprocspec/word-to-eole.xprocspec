@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:description xmlns:x="http://www.daisy.org/ns/xprocspec"
+    xmlns:pxi="http://www.daisy.org/ns/pipeline/xproc/internal"
+    xmlns:px="http://www.daisy.org/ns/pipeline/xproc"
+     xmlns:cx="http://xmlcalabash.com/ns/extensions"
+    xmlns:d="http://www.daisy.org/ns/pipeline/data"
+    xmlns:c="http://www.w3.org/ns/xproc-step"
+    script="../../main/resources/xml/word-to-eole.xpl">
+    
+    <x:scenario label="test_sample-braille">
+    <x:call step="px:word-to-eole.script">
+        <x:option name="source" select="resolve-uri('../resources/word_sample/input/sample.docx')"/>
+        <x:option name="result" select="concat($temp-dir,'word_sample/output/')"/>
+        <x:option name="temp-dir" select="concat($temp-dir,'word_sample/temp/')"/>
+        <x:option name="braille" select="true()" />
+        <x:option name="audio" select="false()" />
+    </x:call>
+     <x:context label="directory">
+        <x:document type="directory" base-uri="temp-dir" href="word_sample/output/"/>
+    </x:context>
+    <x:expect label="expected output files" type="xpath"
+              test="count(/*/*[@name='sample.xml'])=1 and
+                    count(/*/*[@name='sample.xhtml'])=1 and
+                    count(/*/*[@name='sample_NUM_ABR_FR.brf'])=1 and
+                    count(/*/*[@name='sample_NUM_ABR_US.brf'])=1 and
+                    count(/*/*[@name='sample_NUM_INT_FR.brf'])=1 and
+                    count(/*/*[@name='sample_NUM_INT_US.brf'])=1 and
+                    count(/*/*[@name='sample.html'])=1" equals="true()"/>
+    </x:scenario>
+
+</x:description>
