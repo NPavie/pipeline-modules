@@ -58,7 +58,7 @@
                     <meta property="{@name}" content="{@content}"/>
                 </xsl:when>
                 <xsl:when test="@name='pageBreakSource'">
-                    <meta property="{@name}" content="{@content}"/>
+                    <meta property="a11y:{@name}" content="{@content}"/>
                 </xsl:when>
             </xsl:choose>
         </xsl:for-each>

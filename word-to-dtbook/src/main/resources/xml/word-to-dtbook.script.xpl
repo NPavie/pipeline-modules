@@ -72,12 +72,6 @@
 	</p:option>
 	<p:option name="version" select="'14'" px:hidden="true"/>
 
-	<!-- discarding math type equations preprocessing
-	<p:option name="MathML" select="map{'wdTextFrameStory':[],
-	                                    'wdFootnotesStory':[],
-	                                    'wdMainTextStory':[]
-	                                    }" />-->
-	<!-- cx:as="map(xs:string,xs:string*)" -->
 	<p:option name="MasterSub" px:hidden="true" select="false()" cx:as="xs:boolean"/>
 	<!-- from settings -->
 	<p:option name="pagination" select="'custom'">

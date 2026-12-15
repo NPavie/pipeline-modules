@@ -217,7 +217,7 @@ sheet modules) are available for use in Sass style sheets:
             <p:with-option name="parameters" select="($stylesheet-parameters,
                                                       map:merge((
                                                         for $page-width in $page-width return map:entry('page-width',$page-width),
-                                                        for $page-height in $page-width return map:entry('page-height',$page-height),
+                                                        for $page-height in $page-height return map:entry('page-height',$page-height),
                                                         for $duplex in $duplex return map:entry('duplex',$duplex),
                                                         for $saddle-stitch in $saddle-stitch return map:entry('saddle-stitch',$saddle-stitch),
                                                         map:entry('hyphenation-at-page-breaks',$hyphenation-at-page-breaks),

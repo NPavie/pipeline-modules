@@ -173,8 +173,10 @@ public abstract class WordBasedScript implements ScriptService<Script>, ScriptSe
 				    || "accept-revisions".equals(name)
 				    || "repair".equals(name)
 				    || "tidy".equals(name)
+					|| "narrator".equals(name)
 					|| "extract-shapes".equals(name)
 					|| "language".equals(name)
+					// TODO : add other word to dtbook options that might be missing in here
 				)
 					builder = builder.withOption(name, o);
 			}
@@ -182,7 +184,8 @@ public abstract class WordBasedScript implements ScriptService<Script>, ScriptSe
 			for (Script s : scriptChain) {
 				for (ScriptPort p : s.getInputPorts()) {
 					String name = p.getName();                     //  daisy3  |  daisy202  |  ebraille  |  epub3  |  html  |  mp3
-					if ("attach-stylesheet".equals(name))          //                          x
+					if ("attach-stylesheet".equals(name)           //							  x
+						|| "tts-config".equals(name)   )           //                                         x
 						builder = builder.withInputPort(name, p);
 				}
 				for (ScriptOption o : s.getOptions()) {
